@@ -1,0 +1,1546 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://Desvelao.github.io/hometown-heat/0.1/citygen/">
+      
+      
+        <link rel="prev" href="../packs/">
+      
+      
+        <link rel="next" href="../missions/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>Make cities with citygen - Hometown Heat</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#citygen-make-your-own-cities" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+      <div data-md-color-scheme="default" data-md-component="outdated" hidden>
+        
+      </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="Hometown Heat" class="md-header__button md-logo" aria-label="Hometown Heat" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Hometown Heat
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Make cities with citygen
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to the dark theme"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to the dark theme" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to the light theme"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to the light theme" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Hometown Heat" class="md-nav__button md-logo" aria-label="Hometown Heat" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Hometown Heat
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Play
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Play
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../manual/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Player manual
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../gameplay/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Gameplay guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../radio/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Radio and your own music
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../parents/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    For parents
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Create
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Create
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../packs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Content packs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Make cities with citygen
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Make cities with citygen
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What it does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#before-you-start" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Before you start
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#your-first-city" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Your first city
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#creating-a-map" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Creating a map
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#editing-the-map" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Editing the map
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Editing the map">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#points-of-interest" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Points of interest
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#adding-data-openstreetmap-lacks" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Adding data OpenStreetMap lacks
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#where-your-edits-go" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Where your edits go
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#missions-conversations-and-story" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Missions, conversations and story
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#commands" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Commands
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#map-data-and-credits" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Map data and credits
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../missions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Writing missions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../city_format/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    City package format
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../modding/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Modding and development
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../CHANGELOG/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Changelog
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Project
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Project
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../project/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Help and licence
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../development/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Building the game
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../third_party/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Third-party components
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What it does
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#before-you-start" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Before you start
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#your-first-city" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Your first city
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#creating-a-map" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Creating a map
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#editing-the-map" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Editing the map
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Editing the map">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#points-of-interest" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Points of interest
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#adding-data-openstreetmap-lacks" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Adding data OpenStreetMap lacks
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#where-your-edits-go" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Where your edits go
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#missions-conversations-and-story" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Missions, conversations and story
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#commands" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Commands
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#map-data-and-credits" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Map data and credits
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Troubleshooting
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="citygen-make-your-own-cities">citygen: make your own cities<a class="headerlink" href="#citygen-make-your-own-cities" title="Permanent link">&para;</a></h1>
+<p>citygen turns a piece of the real world, taken from <a href="https://www.openstreetmap.org">OpenStreetMap</a>, into a city the
+game can play, or lets you draw an invented one. It has a command line and a web editor, both running in Docker.</p>
+<h2 id="what-it-does">What it does<a class="headerlink" href="#what-it-does" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Generates roads (with widths, one-way streets and bridges), buildings with heights, parks, water, plazas,
+  railways, tram lines, trees, street lamps, awnings, zebra crossings and traffic lights.</li>
+<li>Finds places such as police stations, hospitals, fuel stations, shops and harbours, which missions use.</li>
+<li>Builds the road network the traffic and the police drive on.</li>
+<li>Lets you change anything, and keeps your changes when you download the map again.</li>
+<li>Writes and edits missions, conversations and their translations for the city.</li>
+</ul>
+<h2 id="before-you-start">Before you start<a class="headerlink" href="#before-you-start" title="Permanent link">&para;</a></h2>
+<p>You need Git, Docker with Compose and <code>make</code> on Linux, and a copy of the project. Nothing else is installed on your
+computer.</p>
+<div class="highlight"><pre><span></span><code>git<span class="w"> </span>clone<span class="w"> </span>&lt;the<span class="w"> </span>repository<span class="err">'</span>s<span class="w"> </span>URL&gt;<span class="w"> </span>game
+<span class="nb">cd</span><span class="w"> </span>game
+make<span class="w"> </span>image<span class="w">      </span><span class="c1"># once: builds the Docker images</span>
+</code></pre></div>
+<h2 id="your-first-city">Your first city<a class="headerlink" href="#your-first-city" title="Permanent link">&para;</a></h2>
+<ol>
+<li>
+<p>Generate a neighbourhood, by name or by a box of coordinates (<code>south,west,north,east</code> in degrees). This is the
+   only step that needs the network.</p>
+<div class="highlight"><pre><span></span><code>make<span class="w"> </span>tool<span class="w"> </span><span class="nv">ARGS</span><span class="o">=</span><span class="s2">"build --bbox 41.3995,2.1520,41.4075,2.1625 --id gracia --name Gracia"</span>
+</code></pre></div>
+</li>
+<li>
+<p>Open it in the editor at <a href="http://localhost:8765">http://localhost:8765</a>:</p>
+<div class="highlight"><pre><span></span><code>make<span class="w"> </span>citygen-edit<span class="w"> </span><span class="nv">CITY</span><span class="o">=</span>gracia
+</code></pre></div>
+</li>
+<li>
+<p>Play it (Linux with X11):</p>
+<div class="highlight"><pre><span></span><code>make<span class="w"> </span>play<span class="w"> </span><span class="nv">CITY</span><span class="o">=</span>gracia
+</code></pre></div>
+</li>
+</ol>
+<p>The city is the folder <code>cities/gracia/</code>, and the game lists it on the title screen when you run it from the sources.
+To give it to somebody else, put it in a <a href="../packs/">content pack</a>.</p>
+<div class="admonition tip">
+<p class="admonition-title">How big?</p>
+<p>A square of about 1 km plays well. The limit is 0.2 degrees a side (about 20 km), and a few kilometres is
+already heavy for a phone.</p>
+</div>
+<h2 id="creating-a-map">Creating a map<a class="headerlink" href="#creating-a-map" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>You want</th>
+<th>Command</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A real place by name</td>
+<td><code>build --city "Gràcia, Barcelona" --id gracia</code></td>
+</tr>
+<tr>
+<td>A real area by coordinates</td>
+<td><code>build --bbox S,W,N,E --id gracia</code></td>
+</tr>
+<tr>
+<td>A whole city from a <a href="https://download.geofabrik.de">Geofabrik</a> extract</td>
+<td><code>build --geofabrik europe/spain/cataluna --city "Gràcia, Barcelona" --id gracia</code></td>
+</tr>
+<tr>
+<td>Your own <code>.osm</code>, <code>.osm.pbf</code> or Overpass JSON file</td>
+<td><code>build --osm-file area.osm.pbf --bbox S,W,N,E --id gracia</code></td>
+</tr>
+<tr>
+<td>An invented city, drawn by hand, offline</td>
+<td><code>build --bbox S,W,N,E --id mytown --blank</code></td>
+</tr>
+</tbody>
+</table>
+<p>Run each as <code>make tool ARGS="..."</code>. The id is lowercase letters, digits, <code>-</code> and <code>_</code>.</p>
+<p>In the editor, the <strong>New area</strong> tab does the same: search a place, drag a rectangle (or take the current view), give
+it a name and an id, and press <strong>Generate city</strong>. It always creates a new city. The area of an existing city does not
+change, because your points of interest are placed relative to it.</p>
+<p><code>build</code> keeps what it downloaded in <code>cities/&lt;id&gt;/source/</code>. Run it again to rebuild offline, or with <code>--refresh</code> to
+download again. Your edits are kept.</p>
+<h2 id="editing-the-map">Editing the map<a class="headerlink" href="#editing-the-map" title="Permanent link">&para;</a></h2>
+<p>Open the <strong>Map</strong> tab. Click a road, building or area to change its kind, height, width or name, or to delete it.
+Then <strong>Save</strong> and <strong>Export</strong>: the game only sees exported changes.</p>
+<table>
+<thead>
+<tr>
+<th>Task</th>
+<th>How</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Draw a road, building or area</td>
+<td><strong>Draw road / building / area</strong>, click the corners, double-click or Enter to finish. Backspace removes the last corner, Esc cancels. A building can be two clicks (a rectangle).</td>
+</tr>
+<tr>
+<td>Place corners freely</td>
+<td>Hold Alt. Otherwise corners snap to nearby corners, and roads snap to other roads to make junctions.</td>
+</tr>
+<tr>
+<td>Reshape</td>
+<td>Select it and drag the square handles. Drag a small round handle to add a corner, right-click a corner to remove it. <strong>Reset shape</strong> restores a generated one.</td>
+</tr>
+<tr>
+<td>One-way streets and bridges</td>
+<td>Checkboxes on a road; <strong>Reverse direction</strong> flips a one-way.</td>
+</tr>
+<tr>
+<td>Width of every road</td>
+<td>The <strong>Road width</strong> slider, 50 % to 200 %.</td>
+</tr>
+<tr>
+<td>Remove everything in a zone</td>
+<td><strong>Block area</strong>, click the corners, <strong>Finish</strong>.</td>
+</tr>
+<tr>
+<td>Start point</td>
+<td><strong>Set spawn</strong>, click the map. Drag the arrow to adjust it.</td>
+</tr>
+<tr>
+<td>Jumps</td>
+<td><strong>Add ramp</strong>.</td>
+</tr>
+<tr>
+<td>Trees, lamps, awnings, lanterns, crossings</td>
+<td>Turn on the <strong>Props</strong> layer; <strong>Add prop</strong>, or select one to move, change or delete it.</td>
+</tr>
+<tr>
+<td>Traffic lights and crossings</td>
+<td><strong>Auto-place traffic lights</strong> and <strong>Auto-place crosswalks</strong>, or add and remove them one by one.</td>
+</tr>
+<tr>
+<td>Trace real streets</td>
+<td><strong>OSM background</strong> (online), or <strong>Aerial photo</strong> (Spain only, adds the PNOA credit).</td>
+</tr>
+</tbody>
+</table>
+<p>Undo is Ctrl+Z, save is Ctrl+S. The <strong>Find</strong> view of the sidebar searches places, characters, props and ramps, and
+draws a mission's route with distances and time limits.</p>
+<h3 id="points-of-interest">Points of interest<a class="headerlink" href="#points-of-interest" title="Permanent link">&para;</a></h3>
+<p>Missions and jobs look for places by type, so give your city the ones you need. Use <strong>Add POI</strong>, or:</p>
+<div class="highlight"><pre><span></span><code>make<span class="w"> </span>tool<span class="w"> </span><span class="nv">ARGS</span><span class="o">=</span><span class="s2">"poi add gracia --type safehouse --name Home --at 120,-40 --price 3000 --slots 2"</span>
+make<span class="w"> </span>tool<span class="w"> </span><span class="nv">ARGS</span><span class="o">=</span><span class="s2">"poi list gracia"</span>
+</code></pre></div>
+<p>Positions are metres from the centre of the area: <code>x</code> to the east, <code>z</code> to the south. <code>poi move</code> and <code>poi remove</code> take
+the id that <code>poi list</code> shows.</p>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Used for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>police</code>, <code>hospital</code></td>
+<td>where you come back after being busted or wasted, and vehicle jobs</td>
+</tr>
+<tr>
+<td><code>safehouse</code></td>
+<td>saving, garage and wardrobe; <code>price</code> 0 means yours from the start</td>
+</tr>
+<tr>
+<td><code>respray</code></td>
+<td>losing the police, upgrades</td>
+</tr>
+<tr>
+<td><code>shop</code>, <code>toyshop</code>, <code>dealer</code></td>
+<td>weapons, remote-control toys, cars</td>
+</tr>
+<tr>
+<td><code>payphone</code></td>
+<td>missions that ring</td>
+</tr>
+<tr>
+<td><code>fire_station</code>, <code>fuel</code>, <code>market</code>, <code>harbour</code>, <code>garage</code>, <code>bar</code>, <code>butcher</code>, <code>farm</code></td>
+<td>missions and jobs</td>
+</tr>
+</tbody>
+</table>
+<p>Any other lowercase word is your own type.</p>
+<h3 id="adding-data-openstreetmap-lacks">Adding data OpenStreetMap lacks<a class="headerlink" href="#adding-data-openstreetmap-lacks" title="Permanent link">&para;</a></h3>
+<p>These are optional, for a city that is already built, and your edits are kept.</p>
+<div class="highlight"><pre><span></span><code>make<span class="w"> </span>tool<span class="w"> </span><span class="nv">ARGS</span><span class="o">=</span><span class="s2">"import gracia catastro --municipality 14007"</span><span class="w">   </span><span class="c1"># Spain: buildings from the Catastro</span>
+make<span class="w"> </span>tool<span class="w"> </span><span class="nv">ARGS</span><span class="o">=</span><span class="s2">"import gracia places"</span><span class="w">                          </span><span class="c1"># shops and places from Overture Maps</span>
+make<span class="w"> </span>tool<span class="w"> </span><span class="nv">ARGS</span><span class="o">=</span><span class="s2">"import gracia places --remove"</span><span class="w">                 </span><span class="c1"># undo an import</span>
+</code></pre></div>
+<p>The Catastro code is the one in its INSPIRE download list. Imported places get category names only, never business
+names, and add no police, hospitals or respray shops.</p>
+<h3 id="where-your-edits-go">Where your edits go<a class="headerlink" href="#where-your-edits-go" title="Permanent link">&para;</a></h3>
+<p>Generated files (<code>city.json</code>, <code>chunks/</code>, <code>graph.json</code>) are never edited by hand. Your changes are in
+<code>cities/&lt;id&gt;/overrides.json</code>, applied on top of the downloaded data on every export, so keep that file. The
+<a href="../city_format/">city package format</a> describes the output.</p>
+<h2 id="missions-conversations-and-story">Missions, conversations and story<a class="headerlink" href="#missions-conversations-and-story" title="Permanent link">&para;</a></h2>
+<p>The other tabs of the editor work on <a href="../missions/">mission packs</a>: generic ones from <code>missions/</code>, and the city's own
+in <code>cities/&lt;city&gt;/missions/</code>.</p>
+<table>
+<thead>
+<tr>
+<th>Tab</th>
+<th>What you do there</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Missions</strong></td>
+<td>Create a pack and crews; a form per mission with its objectives, places (ringed on the map), rewards and fail conditions.</td>
+</tr>
+<tr>
+<td><strong>Conversations</strong></td>
+<td>Lines, moods, choices, conditions and effects. <strong>▶ Play</strong> runs one in the browser.</td>
+</tr>
+<tr>
+<td><strong>Story</strong></td>
+<td>The pack as a graph of what unlocks what, with the problems it finds.</td>
+</tr>
+<tr>
+<td><strong>Translations</strong></td>
+<td>The pack's texts beside their translation, with what is still missing.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Play here</strong> gives you a <code>make play</code> command that starts the game at a spot (<code>--at=x,z</code>) or in a mission
+(<code>--mission=&lt;id&gt;</code>). Nothing is saved in such a run.</p>
+<h2 id="commands">Commands<a class="headerlink" href="#commands" title="Permanent link">&para;</a></h2>
+<p>All run as <code>make tool ARGS="&lt;command&gt;"</code>. <code>--root &lt;folder&gt;</code> before the command works on cities somewhere else than
+<code>cities/</code>, such as a pack's. <code>--help</code> works on each.</p>
+<table>
+<thead>
+<tr>
+<th>Command</th>
+<th>Does</th>
+<th>Options</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>build</code></td>
+<td>OpenStreetMap to a city</td>
+<td><code>--city</code> or <code>--bbox</code>, <code>--id</code>, <code>--name</code>, <code>--osm-file</code>, <code>--geofabrik</code>, <code>--refresh</code>, <code>--force</code>, <code>--blank</code></td>
+</tr>
+<tr>
+<td><code>export &lt;id&gt;</code></td>
+<td>applies your edits and writes the city (offline)</td>
+<td></td>
+</tr>
+<tr>
+<td><code>import &lt;id&gt; catastro\|places</code></td>
+<td>adds data, then rebuilds</td>
+<td><code>--municipality</code>, <code>--remove</code></td>
+</tr>
+<tr>
+<td><code>poi list\|add\|move\|remove &lt;id&gt;</code></td>
+<td>points of interest</td>
+<td><code>--type</code>, <code>--name</code>, <code>--at</code>, <code>--price</code>, <code>--slots</code></td>
+</tr>
+<tr>
+<td><code>spawn &lt;id&gt;</code></td>
+<td>moves the start point</td>
+<td><code>--at x,z</code>, <code>--heading</code> (0 = north, positive turns left)</td>
+</tr>
+<tr>
+<td><code>signals &lt;id&gt;</code></td>
+<td>traffic lights at busy junctions</td>
+<td><code>--min-degree</code>, <code>--min-width</code>, <code>--spacing</code>, <code>--max</code>, <code>--clear</code>, <code>--dry-run</code></td>
+</tr>
+<tr>
+<td><code>crosswalks &lt;id&gt;</code></td>
+<td>zebra crossings at junctions</td>
+<td>the same as <code>signals</code></td>
+</tr>
+<tr>
+<td><code>edit [&lt;id&gt;]</code></td>
+<td>the web editor</td>
+<td><code>--host</code>, <code>--port</code>, <code>--missions</code></td>
+</tr>
+<tr>
+<td><code>validate &lt;folder&gt;</code></td>
+<td>checks a city and its missions</td>
+<td></td>
+</tr>
+<tr>
+<td><code>bruma</code>, <code>testtown</code></td>
+<td>rewrite the bundled city and the test map</td>
+<td><code>--out</code></td>
+</tr>
+</tbody>
+</table>
+<p>After <code>poi</code>, <code>spawn</code>, <code>signals</code> or <code>crosswalks</code>, run <code>export</code>.</p>
+<h2 id="map-data-and-credits">Map data and credits<a class="headerlink" href="#map-data-and-credits" title="Permanent link">&para;</a></h2>
+<p>OpenStreetMap data is under the <a href="https://www.openstreetmap.org/copyright">ODbL</a>. The game shows "© OpenStreetMap
+contributors" for every city made from it, and each imported source adds its own credit. Keep them if you share a
+city. Before sharing one with Catastro data, read its licence: the download feed allows free use with credit, but the
+service metadata asks for authorisation to redistribute modified data.</p>
+<h2 id="troubleshooting">Troubleshooting<a class="headerlink" href="#troubleshooting" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Problem</th>
+<th>Try</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>"has edits (overrides.json) made for another area"</td>
+<td>Build with the same <code>--bbox</code>, or use another <code>--id</code>. <code>--force</code> moves every edit.</td>
+</tr>
+<tr>
+<td>"area too large"</td>
+<td>Pick a smaller box.</td>
+</tr>
+<tr>
+<td>The download fails</td>
+<td>OpenStreetMap's servers can be busy: try again, or use <code>--geofabrik</code> or <code>--osm-file</code>.</td>
+</tr>
+<tr>
+<td>A mission pack does not fit the city</td>
+<td>The <strong>Missions</strong> tab says which place is missing; add it as a point of interest. A blank city also needs roads.</td>
+</tr>
+<tr>
+<td>The game shows the old map</td>
+<td>Press <strong>Export</strong> in the editor.</td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["content.code.copy", "navigation.sections"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": {"provider": "mike"}}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
