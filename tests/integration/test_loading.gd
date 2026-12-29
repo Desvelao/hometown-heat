@@ -43,7 +43,9 @@ func _run() -> void:
 	var broken := LoadingScreen.new()
 	root.add_child(broken)
 	broken.change_scene("res://scenes/no_such_scene.tscn")
-	for n in 30:
+	# By time, not frames: headless frames are uncapped and can all pass before the loading thread has failed.
+	var deadline := Time.get_ticks_msec() + 20000
+	while is_instance_valid(broken) and Time.get_ticks_msec() < deadline:
 		await process_frame
 	check(not is_instance_valid(broken), "the loading screen goes away when loading fails")
 
