@@ -1,5 +1,5 @@
 # Runtime dependencies of citygen, pinned.
-shapely==2.1.1
+shapely==2.2.0
 osmium==4.0.2
 # `citygen import`: Catastro coordinates to lat/lon, Overture downloads.
 pyproj==3.8.0
