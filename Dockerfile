@@ -1,5 +1,5 @@
 # Godot 4.7.2 with export templates, Android SDK, JDK and a debug keystore (pinned image).
-FROM barichello/godot-ci:4.7.2
+FROM barichello/godot-ci:4.8
 
 # python3: scripts/app_props.py (with Pillow and fontTools: scripts/make_icon.py). xvfb + mesa + X libs: rendering tests and the editor (make editor).
 RUN apt-get update && apt-get install -y --no-install-recommends \
