@@ -1,0 +1,40 @@
+{
+  "id": "molino_3",
+  "crew": "molino",
+  "title": "Smoke on the Stubble",
+  "giver": "boss",
+  "requires": {
+    "done": [
+      "molino_2"
+    ]
+  },
+  "objectives": [
+    {
+      "type": "get_car",
+      "class": "firetruck",
+      "place": {
+        "anchor": "fire"
+      },
+      "text": "Take the fire truck from the station"
+    },
+    {
+      "type": "fire",
+      "place": {
+        "anchor": "farm_huerta"
+      },
+      "count": 3,
+      "seconds": 150,
+      "text": "Put out the burning cars by La Huerta"
+    }
+  ],
+  "fail_if": [
+    "wasted",
+    "busted"
+  ],
+  "reward": {
+    "money": 1400,
+    "respect": {
+      "molino": 10
+    }
+  }
+}

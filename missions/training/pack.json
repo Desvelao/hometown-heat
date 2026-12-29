@@ -1,0 +1,10 @@
+{
+  "id": "training",
+  "title": "Driving School",
+  "kind": "generic",
+  "description": "Nine lessons with Coach Nina: the basic controls first, then handbrake turns, drifting, tailing and losing the police. Plays on any map with roads.",
+  "crews": [
+    {"id": "academy", "name": "Rev Academy", "boss": "Coach Nina", "color": "#ffc400", "portrait": {"initials": "CN", "color": "#ffc400"}, "home": ["garage", "fuel", "respray"]}
+  ],
+  "side_jobs": []
+}

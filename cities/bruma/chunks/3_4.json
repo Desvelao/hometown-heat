@@ -1,0 +1,153 @@
+{
+ "roads": [
+  {
+   "kind": "street",
+   "width": 10.0,
+   "points": [
+    [
+     40.0,
+     384.0
+    ],
+    [
+     40.0,
+     390.0
+    ]
+   ],
+   "name": "Calle Mayor"
+  },
+  {
+   "kind": "street",
+   "width": 10.0,
+   "points": [
+    [
+     200.0,
+     384.0
+    ],
+    [
+     200.0,
+     390.0
+    ]
+   ],
+   "name": "Ribera Oeste"
+  },
+  {
+   "kind": "avenue",
+   "width": 14.0,
+   "points": [
+    [
+     0.0,
+     390.0
+    ],
+    [
+     40.0,
+     390.0
+    ]
+   ],
+   "name": "Paseo Mar\u00edtimo"
+  },
+  {
+   "kind": "avenue",
+   "width": 14.0,
+   "points": [
+    [
+     40.0,
+     390.0
+    ],
+    [
+     200.0,
+     390.0
+    ]
+   ],
+   "name": "Paseo Mar\u00edtimo"
+  },
+  {
+   "kind": "avenue",
+   "width": 14.0,
+   "points": [
+    [
+     200.0,
+     390.0
+    ],
+    [
+     256.0,
+     390.0
+    ]
+   ],
+   "name": "Paseo Mar\u00edtimo",
+   "bridge": true
+  }
+ ],
+ "buildings": [],
+ "ramps": [],
+ "areas": [
+  {
+   "kind": "water",
+   "polygon": [
+    [
+     256.0,
+     640.0
+    ],
+    [
+     256.0,
+     430.0
+    ],
+    [
+     0.0,
+     430.0
+    ],
+    [
+     0.0,
+     640.0
+    ]
+   ]
+  },
+  {
+   "kind": "water",
+   "polygon": [
+    [
+     225.0,
+     430.0
+    ],
+    [
+     256.0,
+     430.0
+    ],
+    [
+     256.0,
+     384.0
+    ],
+    [
+     225.0,
+     384.0
+    ]
+   ]
+  }
+ ],
+ "props": [
+  {
+   "type": "lamp",
+   "position": [
+    57.5,
+    398.0
+   ],
+   "heading_deg": -0.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    127.5,
+    398.0
+   ],
+   "heading_deg": -0.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    217.5,
+    398.0
+   ],
+   "heading_deg": -0.0
+  }
+ ],
+ "rails": []
+}

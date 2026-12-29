@@ -1,0 +1,75 @@
+{
+  "output": "models/comic3d/van.glb",
+  "forward": "-Z",
+  "slots": [
+    {
+      "name": "paint",
+      "preview": "#f2f0ea"
+    },
+    {
+      "name": "cabin",
+      "preview": "#b5b4af"
+    },
+    {
+      "name": "glass",
+      "preview": "#5fd3ff"
+    },
+    {
+      "name": "tyre",
+      "preview": "#1c1c1c"
+    },
+    {
+      "name": "lamp",
+      "preview": "#fff6c8"
+    },
+    {
+      "name": "trim",
+      "preview": "#3a3d44"
+    },
+    {
+      "name": "accent",
+      "preview": "#9aa0a8"
+    },
+    {
+      "name": "tail",
+      "preview": "#ff2d55"
+    }
+  ],
+  "budgets": {
+    "max_triangles": 800,
+    "max_surfaces": 1,
+    "floor_tolerance": 0.02,
+    "width": [
+      1.98,
+      2.02
+    ],
+    "height": [
+      2.18,
+      2.24
+    ],
+    "depth": [
+      5.180000000000001,
+      5.22
+    ]
+  },
+  "review": {
+    "turntable": [
+      "front",
+      "three_quarter",
+      "side",
+      "back",
+      "top"
+    ],
+    "target_camera": {
+      "pitch_deg": 76,
+      "distance": 43.3,
+      "fov_deg": 50,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "crop": 200,
+      "zoom": 2
+    }
+  }
+}

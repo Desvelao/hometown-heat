@@ -1,0 +1,36 @@
+{
+  "id": "toy_2",
+  "crew": "hobby",
+  "title": "Special Delivery",
+  "giver": "boss",
+  "requires": {
+    "done": [
+      "toy_1"
+    ]
+  },
+  "objectives": [
+    {
+      "type": "rc_deliver",
+      "item": "parcel",
+      "return": true,
+      "place": {
+        "road": {
+          "min": 35,
+          "max": 60
+        }
+      },
+      "time": 120,
+      "text": "Drive the parcel to the mark and back to you"
+    }
+  ],
+  "fail_if": [
+    "busted",
+    "wasted"
+  ],
+  "reward": {
+    "money": 400,
+    "respect": {
+      "hobby": 5
+    }
+  }
+}

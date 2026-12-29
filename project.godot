@@ -1,0 +1,66 @@
+; Engine configuration file.
+; config/name and config/version are written by scripts/app_props.py from app.properties and
+; CHANGELOG.md: change them there, not here.
+config_version=5
+
+[application]
+config/app_id="io.github.desvelao.citymissions"
+
+config/name="Hometown Heat"
+config/version="0.1.0"
+run/main_scene="res://scenes/title.tscn"
+config/features=PackedStringArray("4.7", "Forward Plus")
+config/icon="res://icon.svg"
+config/quit_on_go_back=false
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=4
+
+[input_devices]
+
+pointing/emulate_touch_from_mouse=true
+; touches stay touches, so a joystick and buttons can be held at the same time
+pointing/emulate_mouse_from_touch=false
+; tilt steering: off by default, and Input.get_accelerometer() then always reads zero on phones
+sensors/enable_accelerometer=true
+
+[internationalization]
+
+locale/translations=PackedStringArray("res://i18n/ui.en.translation", "res://i18n/ui.es.translation")
+locale/fallback="en"
+
+[physics]
+
+common/physics_interpolation=true
+
+[rendering]
+
+textures/vram_compression/import_etc2_astc=true
+renderer/rendering_method="forward_plus"
+renderer/rendering_method.mobile="mobile"
+; emulator builds (make emulator): emulators only have software Vulkan, which cannot present frames
+renderer/rendering_method.emulator="gl_compatibility"
+
+[shader_globals]
+
+occlusion_focus={
+"type": "vec3",
+"value": Vector3(0, 0, 0)
+}
+toon_halftone={
+"type": "float",
+"value": 1.0
+}
+wet={
+"type": "float",
+"value": 0.0
+}
+night={
+"type": "float",
+"value": 0.0
+}

@@ -1,0 +1,10 @@
+{
+  "id": "dockside_2", "crew": "dockside", "title": "Shadow", "giver": "boss",
+  "requires": {"done": ["dockside_1"]},
+  "objectives": [
+    {"type": "tail", "class": "van", "place": {"road": {"min": 35, "max": 60}}, "seconds": 60, "min": 12, "max": 70, "text": "Tail the van. Not too close!"},
+    {"type": "goto", "place": {"crew_home": "dockside"}, "radius": 8, "text": "Report back to Big Tano"}
+  ],
+  "fail_if": ["busted", "wasted"],
+  "reward": {"money": 1500, "respect": {"dockside": 10, "velvet": -5}}
+}

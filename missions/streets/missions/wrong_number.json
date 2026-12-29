@@ -1,0 +1,13 @@
+{
+  "id": "wrong_number", "crew": "", "title": "Wrong Number", "giver": "payphone",
+  "requires": {},
+  "objectives": [
+    {"type": "all_of", "text": "Meet the three crews", "objectives": [
+      {"type": "goto", "place": {"crew_home": "velvet"}, "radius": 8, "text": "Meet Mama Rosa of the Velvet Wheels"},
+      {"type": "goto", "place": {"crew_home": "dockside"}, "radius": 8, "text": "Meet Big Tano of the Dockside Union"},
+      {"type": "goto", "place": {"crew_home": "neon"}, "radius": 8, "text": "Meet Vex of the Neon Saints"}
+    ]}
+  ],
+  "fail_if": ["busted", "wasted"],
+  "reward": {"money": 250}
+}

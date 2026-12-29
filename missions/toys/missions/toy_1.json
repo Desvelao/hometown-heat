@@ -1,0 +1,26 @@
+{
+  "id": "toy_1",
+  "crew": "hobby",
+  "title": "Toy Cars",
+  "giver": "boss",
+  "requires": {},
+  "objectives": [
+    {
+      "type": "rc_race",
+      "checkpoints": 4,
+      "radius": 40,
+      "time": 90,
+      "text": "Drive the RC car through every gate: {accelerate} {brake} {steer_left} {steer_right}"
+    }
+  ],
+  "fail_if": [
+    "busted",
+    "wasted"
+  ],
+  "reward": {
+    "money": 300,
+    "respect": {
+      "hobby": 5
+    }
+  }
+}

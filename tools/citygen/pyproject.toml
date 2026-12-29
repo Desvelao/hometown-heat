@@ -1,0 +1,11 @@
+[project]
+name = "citygen"
+version = "0.1.0"
+description = "citygen: OpenStreetMap to city packages for the game"
+requires-python = ">=3.12"
+
+[project.scripts]
+citygen = "citygen.cli:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]

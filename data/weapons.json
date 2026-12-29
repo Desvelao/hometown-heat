@@ -1,0 +1,16 @@
+[
+  {"id": "fist", "name": "Fists", "damage": 25, "range": 1.8, "rate": 0.45, "ammo": -1, "accuracy": 1.0, "melee": true},
+  {"id": "pistol", "name": "Pistol", "price": 200, "damage": 34, "range": 28, "rate": 0.35, "ammo": 48, "accuracy": 0.9, "held": [
+    {"size": [0.1, 0.13, 0.36], "at": [0, -0.02, -0.14], "color": "#2b2f3a"},
+    {"size": [0.08, 0.17, 0.09], "at": [0, -0.11, -0.01], "color": "#8a5a2b"}]},
+  {"id": "smg", "name": "SMG", "price": 500, "damage": 18, "range": 24, "rate": 0.09, "ammo": 180, "accuracy": 0.75, "held": [
+    {"size": [0.13, 0.15, 0.52], "at": [0, -0.02, -0.18], "color": "#3a3d44"},
+    {"size": [0.08, 0.26, 0.1], "at": [0, -0.18, -0.2], "color": "#1c1c1c"},
+    {"size": [0.07, 0.07, 0.14], "at": [0, 0.0, -0.49], "color": "#c9ced6"}]},
+  {"id": "blaster", "name": "Water blaster", "price": 60, "rating": "toy", "effect": "splash", "pow": "SPLASH!", "damage": 1, "range": 14, "rate": 0.3, "ammo": 80, "accuracy": 1.0, "held": [
+    {"size": [0.12, 0.14, 0.34], "at": [0, -0.02, -0.14], "color": "#1e90ff"},
+    {"size": [0.09, 0.16, 0.09], "at": [0, -0.11, -0.01], "color": "#ffd400"}]},
+  {"id": "foam", "name": "Foam launcher", "price": 90, "rating": "toy", "effect": "splash", "pow": "POOF!", "damage": 1, "range": 18, "rate": 0.6, "ammo": 40, "accuracy": 1.0, "held": [
+    {"size": [0.14, 0.14, 0.5], "at": [0, -0.02, -0.18], "color": "#ff7a3d"},
+    {"size": [0.1, 0.1, 0.12], "at": [0, 0.0, -0.46], "color": "#7ed957"}]}
+]

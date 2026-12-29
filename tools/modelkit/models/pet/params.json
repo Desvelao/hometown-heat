@@ -1,0 +1,11 @@
+{
+  "body_z": 0.34,
+  "body_radii": [0.16, 0.3, 0.15],
+  "head_y": -0.36,
+  "head_z": 0.5,
+  "head_radius": 0.14,
+  "leg_x": 0.09,
+  "leg_y": 0.18,
+  "leg_top": 0.3,
+  "leg_radius": 0.052
+}

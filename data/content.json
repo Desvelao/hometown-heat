@@ -1,0 +1,34 @@
+{
+  "order": ["weapons", "melee", "people_harm", "car_taking", "police", "car_wrecks", "crime_missions", "explosives", "wording"],
+  "toggles": {
+    "weapons": ["none", "toy", "real"],
+    "melee": ["off", "push", "full"],
+    "people_harm": ["dodge", "tumble", "knock"],
+    "car_taking": ["borrow", "parked_only", "full"],
+    "police": ["off", "tag", "chase", "full"],
+    "car_wrecks": ["breakdown", "full"],
+    "crime_missions": ["off", "mild", "all"],
+    "explosives": ["off", "on"],
+    "wording": ["kid", "full"]
+  },
+  "presets": {
+    "little": {"weapons": "none", "melee": "off", "people_harm": "dodge", "car_taking": "borrow", "police": "off", "car_wrecks": "breakdown", "crime_missions": "off", "explosives": "off", "wording": "kid"},
+    "junior": {"weapons": "toy", "melee": "push", "people_harm": "tumble", "car_taking": "parked_only", "police": "tag", "car_wrecks": "breakdown", "crime_missions": "mild", "explosives": "off", "wording": "kid"},
+    "teen": {"weapons": "real", "melee": "full", "people_harm": "knock", "car_taking": "full", "police": "chase", "car_wrecks": "full", "crime_missions": "all", "explosives": "on", "wording": "full"},
+    "full": {"weapons": "real", "melee": "full", "people_harm": "knock", "car_taking": "full", "police": "full", "car_wrecks": "full", "crime_missions": "all", "explosives": "on", "wording": "full"}
+  },
+  "labels": {"weapons": "WEAPONS", "melee": "FIGHTING", "people_harm": "PEOPLE", "car_taking": "TAKING CARS", "police": "POLICE",
+    "car_wrecks": "CAR WRECKS", "crime_missions": "CRIME MISSIONS", "explosives": "EXPLOSIVES", "wording": "WORDING"},
+  "profile_labels": {"little": "LITTLE (ABOUT 5)", "junior": "JUNIOR (ABOUT 10)", "teen": "TEEN (ABOUT 15)", "full": "FULL", "custom": "CUSTOM"},
+  "age_order": ["little", "junior", "teen", "full"],
+  "objective_rating": {
+    "mild": ["wreck", "tail", "chase", "escape", "survive", "defend", "shake", "rivals", "crack"],
+    "all": ["hit", "rampage", "clear", "ambush", "rc_bomb"]
+  },
+  "needs_police": ["escape", "survive", "shake"],
+  "kid_text": {
+    "WASTED!": "OOPS!",
+    "BUSTED!": "CAUGHT!",
+    "WANTED!": "ATTENTION!"
+  }
+}

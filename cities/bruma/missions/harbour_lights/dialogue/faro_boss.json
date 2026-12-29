@@ -1,0 +1,199 @@
+{
+  "id": "faro_boss",
+  "speaker": {
+    "name": "Nora",
+    "portrait": {
+      "initials": "NV",
+      "color": "#1e90ff"
+    }
+  },
+  "nodes": {
+    "start": {
+      "lines": [
+        {
+          "text": "So you're the new driver. I'm Nora. The bar is mine, the gossip is free.",
+          "mood": "happy"
+        },
+        {
+          "text": "Port Bruma is small. Do right by people and they remember.",
+          "mood": "neutral"
+        }
+      ],
+      "choices": [
+        {
+          "text": "Need a hand?",
+          "if": {
+            "not_done": [
+              "faro_1"
+            ]
+          },
+          "next": "faro_1"
+        },
+        {
+          "text": "What else is there?",
+          "if": {
+            "not_done": [
+              "faro_2"
+            ],
+            "done": [
+              "faro_1"
+            ]
+          },
+          "next": "faro_2"
+        },
+        {
+          "text": "Anyone need a lift?",
+          "if": {
+            "not_done": [
+              "faro_3"
+            ],
+            "done": [
+              "faro_2"
+            ]
+          },
+          "next": "faro_3"
+        },
+        {
+          "text": "You look worried.",
+          "if": {
+            "not_done": [
+              "faro_4"
+            ],
+            "done": [
+              "faro_3"
+            ]
+          },
+          "next": "faro_4"
+        },
+        {
+          "text": "Just passing by.",
+          "do": [
+            {
+              "end": true
+            }
+          ]
+        }
+      ]
+    },
+    "faro_1": {
+      "lines": [
+        {
+          "text": "My order is still sitting at the fish market. Van, keys, you. Off you go.",
+          "mood": "neutral"
+        }
+      ],
+      "choices": [
+        {
+          "text": "I'm in.",
+          "do": [
+            {
+              "start_mission": "faro_1"
+            },
+            {
+              "end": true
+            }
+          ]
+        },
+        {
+          "text": "Not now.",
+          "do": [
+            {
+              "end": true
+            }
+          ]
+        }
+      ]
+    },
+    "faro_2": {
+      "lines": [
+        {
+          "text": "Half the street borrows from my storeroom. Today they get it back. Three crates, three doors.",
+          "mood": "smug"
+        }
+      ],
+      "choices": [
+        {
+          "text": "I'm in.",
+          "do": [
+            {
+              "start_mission": "faro_2"
+            },
+            {
+              "end": true
+            }
+          ]
+        },
+        {
+          "text": "Not now.",
+          "do": [
+            {
+              "end": true
+            }
+          ]
+        }
+      ]
+    },
+    "faro_3": {
+      "lines": [
+        {
+          "text": "My niece Iris is on the late ferry. Get her to the villa, and drive like someone's aunt is watching.",
+          "mood": "serious"
+        }
+      ],
+      "choices": [
+        {
+          "text": "I'm in.",
+          "do": [
+            {
+              "start_mission": "faro_3"
+            },
+            {
+              "end": true
+            }
+          ]
+        },
+        {
+          "text": "Not now.",
+          "do": [
+            {
+              "end": true
+            }
+          ]
+        }
+      ]
+    },
+    "faro_4": {
+      "lines": [
+        {
+          "text": "Someone took the old lens out of the lighthouse. A grey sedan was seen at the fish market.",
+          "mood": "angry"
+        },
+        {
+          "text": "Follow it, find out where it goes, then stop it. Gently. That lens is glass.",
+          "mood": "serious"
+        }
+      ],
+      "choices": [
+        {
+          "text": "I'm in.",
+          "do": [
+            {
+              "start_mission": "faro_4"
+            },
+            {
+              "end": true
+            }
+          ]
+        },
+        {
+          "text": "Not now.",
+          "do": [
+            {
+              "end": true
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

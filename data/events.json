@@ -1,0 +1,58 @@
+{
+  "delay": {"few": [150, 300], "normal": [70, 150], "many": [30, 70]},
+  "events": {
+    "mugging": {
+      "handler": "runner", "weight": 3, "needs": {"people_harm": "knock", "crime_missions": "mild"}, "replace": "snatch",
+      "text": "SOMEONE IS BEING ROBBED!", "item": "BAG", "victim_falls": true, "join": true,
+      "reward": 150, "loot": 120, "cooldown": 240, "timeout": 120
+    },
+    "snatch": {
+      "handler": "runner", "replacement": true, "needs": {}, "replace": null,
+      "text": "A PRANKSTER TOOK SOMEONE'S HAT!", "item": "HAT", "tag": true, "join": false,
+      "reward": 60, "cooldown": 240, "timeout": 120
+    },
+    "police_chase": {
+      "handler": "chase", "weight": 2, "needs": {"police": "tag"}, "replace": "race",
+      "text": "POLICE CHASE NEARBY!", "reward": 300, "assist": 100, "cooldown": 300, "timeout": 150
+    },
+    "shop_robbery": {
+      "handler": "robbery", "weight": 2, "needs": {"weapons": "real", "crime_missions": "all", "people_harm": "knock"}, "replace": "shoplifter",
+      "text": "A SHOP IS BEING ROBBED!", "item": "LOOT", "robbers": 2, "join": true, "armed": true,
+      "reward": 120, "loot": 200, "cooldown": 360, "timeout": 150, "at": "shop"
+    },
+    "shoplifter": {
+      "handler": "runner", "replacement": true, "needs": {"crime_missions": "mild"}, "replace": null,
+      "text": "STOP THE SHOPLIFTER!", "item": "BAG", "tag": true, "join": false,
+      "reward": 80, "cooldown": 360, "timeout": 120, "at": "shop"
+    },
+    "race": {
+      "handler": "race", "weight": 2, "needs": {}, "replace": null,
+      "text": "A STREET RACE IS ABOUT TO START!", "racers": 2, "checkpoints": 4, "spacing": 120,
+      "reward": 400, "cooldown": 300, "timeout": 180, "when": {"min_density": 0.2}
+    },
+    "crash": {
+      "handler": "crash", "weight": 2, "needs": {"car_wrecks": "full"}, "replace": "breakdown",
+      "text": "A CRASH! SOMEONE IS HURT.", "cars": 2, "to": "hospital", "join": true, "rescue": "ambulance",
+      "reward": 250, "loot": 80, "cooldown": 300, "timeout": 180
+    },
+    "breakdown": {
+      "handler": "crash", "replacement": true, "needs": {}, "replace": null,
+      "text": "A CAR BROKE DOWN. THE DRIVER NEEDS A LIFT.", "cars": 1, "to": "garage", "join": false, "rescue": "tow",
+      "reward": 120, "cooldown": 300, "timeout": 180
+    },
+    "gang_fight": {
+      "handler": "fight", "weight": 1, "needs": {"weapons": "real", "crime_missions": "all", "people_harm": "knock"}, "replace": "splash_fight",
+      "text": "GANG FIGHT ON THE CORNER!", "side": 3, "weapon": "pistol", "hits": 1, "respect": 5,
+      "reward": 300, "cooldown": 420, "timeout": 120, "when": {"time": "night"}
+    },
+    "splash_fight": {
+      "handler": "fight", "replacement": true, "needs": {"weapons": "toy"}, "replace": null,
+      "text": "A WATER BALLOON FIGHT! JOIN IN!", "side": 3, "weapon": "blaster", "hits": 2,
+      "reward": 100, "cooldown": 420, "timeout": 120
+    },
+    "lost_pet": {
+      "handler": "pet", "weight": 2, "needs": {}, "replace": null,
+      "text": "A PET RAN OFF! CATCH IT ON FOOT.", "reward": 60, "cooldown": 240, "timeout": 120
+    }
+  }
+}

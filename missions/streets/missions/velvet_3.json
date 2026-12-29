@@ -1,0 +1,56 @@
+{
+  "id": "velvet_3",
+  "crew": "velvet",
+  "title": "Showroom",
+  "giver": "boss",
+  "requires": {
+    "done": [
+      "velvet_2"
+    ]
+  },
+  "objectives": [
+    {
+      "type": "get_car",
+      "class": "sports",
+      "place": {
+        "type": [
+          "shop"
+        ],
+        "fallback": [
+          "fuel",
+          "road"
+        ],
+        "pick": "far"
+      },
+      "text": "Lift the sports car outside the showroom"
+    },
+    {
+      "type": "escape",
+      "stars": 1,
+      "text": "The alarm went off: lose the cops"
+    },
+    {
+      "type": "deliver",
+      "place": {
+        "crew_home": "velvet"
+      },
+      "min_condition": 0.7,
+      "text": "Bring it to the garage, no scratches"
+    }
+  ],
+  "fail_if": [
+    "car_destroyed",
+    "busted",
+    "wasted"
+  ],
+  "reward": {
+    "money": 2000,
+    "respect": {
+      "velvet": 10
+    }
+  },
+  "bonus": {
+    "money": 400,
+    "min_condition": 0.95
+  }
+}

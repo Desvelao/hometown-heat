@@ -1,0 +1,11 @@
+{
+  "id": "velvet_2", "crew": "velvet", "title": "Hot Seat", "giver": "boss",
+  "requires": {"done": ["velvet_1"]},
+  "objectives": [
+    {"type": "get_car", "class": "police", "place": {"type": ["police"], "fallback": ["hospital", "road"], "pick": "nearest"}, "text": "Take a police car"},
+    {"type": "escape", "stars": 2, "text": "Lose the cops"},
+    {"type": "deliver", "place": {"crew_home": "velvet"}, "min_condition": 0.3, "text": "Drop the car at the garage"}
+  ],
+  "fail_if": ["car_destroyed", "busted", "wasted"],
+  "reward": {"money": 1500, "respect": {"velvet": 10, "neon": -5}}
+}

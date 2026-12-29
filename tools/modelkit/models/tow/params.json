@@ -1,0 +1,12 @@
+{
+  "size": [2.2, 2.6, 6.6],
+  "belt": 0.48,
+  "nose_drop": 0.12,
+  "cabin": [0.05, 0.13, 0.36, 0.39],
+  "tumblehome": 0.1,
+  "windows": 1,
+  "wheel_radius": 0.45,
+  "axle_front": 1.15,
+  "axle_rear": 1.35,
+  "extras": ["tow"]
+}

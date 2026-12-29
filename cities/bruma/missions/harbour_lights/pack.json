@@ -1,0 +1,106 @@
+{
+  "id": "harbour_lights",
+  "title": "Harbour Lights",
+  "kind": "city:bruma",
+  "primary": true,
+  "description": "Nora from Bar El Faro and Old Teo from the El Molino farm: eight jobs around Port Bruma.",
+  "crews": [
+    {
+      "id": "faro",
+      "name": "Bar El Faro",
+      "boss": "Nora",
+      "color": "#1e90ff",
+      "portrait": {
+        "initials": "NV",
+        "color": "#1e90ff"
+      },
+      "anchor": "bar_faro",
+      "home": [
+        "bar"
+      ]
+    },
+    {
+      "id": "molino",
+      "name": "El Molino",
+      "boss": "Old Teo",
+      "color": "#5a8f29",
+      "portrait": {
+        "initials": "TE",
+        "color": "#5a8f29"
+      },
+      "anchor": "farm_molino",
+      "home": [
+        "farm"
+      ]
+    }
+  ],
+  "side_jobs": [
+    {
+      "id": "side_catch",
+      "title": "Fresh Catch",
+      "giver": "phone",
+      "repeat": true,
+      "objectives": [
+        {
+          "type": "goto",
+          "place": {
+            "anchor": "docks"
+          },
+          "radius": 8,
+          "need_car": true,
+          "text": "Load up at the fish market"
+        },
+        {
+          "type": "multi_drop",
+          "place": {
+            "type": [
+              "bar",
+              "market",
+              "shop"
+            ],
+            "fallback": [
+              "road"
+            ],
+            "pick": "random"
+          },
+          "count": 3,
+          "min_condition": 0.5,
+          "time": 220,
+          "text": "Deliver the catch while it's fresh"
+        }
+      ],
+      "reward": {
+        "money": 450
+      }
+    },
+    {
+      "id": "side_cabs",
+      "title": "Town Taxi",
+      "giver": "phone",
+      "repeat": true,
+      "objectives": [
+        {
+          "type": "passenger",
+          "place": {
+            "road": {
+              "min": 80,
+              "max": 220
+            }
+          },
+          "to": {
+            "road": {
+              "min": 250,
+              "max": 500
+            }
+          },
+          "name": "Lalo",
+          "min_condition": 0.6,
+          "text": "Drive Lalo where he needs to go"
+        }
+      ],
+      "reward": {
+        "money": 400
+      }
+    }
+  ]
+}

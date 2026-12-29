@@ -1,0 +1,115 @@
+{
+  "id": "streets",
+  "title": "Streets",
+  "kind": "generic",
+  "description": "Three crews fight over the city. Works on any map with roads: every place has a road fallback.",
+  "crews": [
+    {"id": "velvet", "name": "Velvet Wheels", "boss": "Mama Rosa", "color": "#ff2d55", "portrait": {"initials": "MR", "color": "#ff2d55"}, "home": ["garage", "respray", "fuel"]},
+    {"id": "dockside", "name": "Dockside Union", "boss": "Big Tano", "color": "#2ec4b6", "portrait": {"initials": "BT", "color": "#2ec4b6"}, "home": ["harbour", "market", "shop", "hospital"]},
+    {"id": "neon", "name": "Neon Saints", "boss": "Vex", "color": "#8f5cff", "portrait": {"initials": "VX", "color": "#8f5cff"}, "home": ["shop", "fuel", "police", "hospital"]}
+  ],
+  "payphone_dialogue": "payphone",
+  "side_jobs": [
+    {"id": "side_race", "title": "Street Race", "giver": "phone", "repeat": true,
+     "objectives": [{"type": "race", "checkpoints": 5, "spacing": 110, "time": "auto", "text": "Hit every checkpoint before the clock runs out"}],
+     "reward": {"money": 400}},
+    {"id": "side_delivery", "title": "Courier", "giver": "phone", "repeat": true,
+     "objectives": [
+       {"type": "goto", "place": {"road": {"min": 80, "max": 220}}, "radius": 7, "need_car": true, "text": "Pick up the parcel"},
+       {"type": "deliver", "place": {"road": {"min": 250, "max": 450}}, "min_condition": 0.5, "time": "auto", "text": "Deliver the parcel"}
+     ],
+     "reward": {"money": 350}},
+    {"id": "side_wreck", "title": "Repo Man", "giver": "phone", "repeat": true,
+     "objectives": [{"type": "wreck", "class": "sedan", "place": {"road": {"min": 90, "max": 200}}, "text": "Wreck the deadbeat's sedan"}],
+     "reward": {"money": 500}},
+    {"id": "side_survive", "title": "Heat Magnet", "giver": "phone", "repeat": true,
+     "objectives": [
+       {"type": "survive", "stars": 2, "seconds": 60, "text": "Stay free until the clock runs out"}],
+     "reward": {"money": 600}},
+    {"id": "side_collect", "title": "Lost Luggage", "giver": "phone", "repeat": true,
+     "objectives": [
+       {"type": "collect", "place": {"road": {"min": 60, "max": 250}}, "count": 4, "time": 150, "text": "Pick up the scattered bags"}],
+     "reward": {"money": 450}},
+    {"id": "side_drops", "title": "Night Rounds", "giver": "phone", "repeat": true,
+     "objectives": [
+       {"type": "multi_drop", "place": {"road": {"min": 100, "max": 350}}, "count": 3, "min_condition": 0.4, "text": "Drop a parcel at every address"}],
+     "reward": {"money": 550}},
+    {"id": "side_wait", "title": "Stakeout", "giver": "phone", "repeat": true,
+     "objectives": [
+       {"type": "wait", "place": {"road": {"min": 100, "max": 250}}, "seconds": 20, "text": "Keep watch on this spot"}],
+     "reward": {"money": 300}},
+    {"id": "side_hit", "title": "Old Debt", "giver": "phone", "repeat": true,
+     "objectives": [
+       {"type": "hit", "place": {"road": {"min": 90, "max": 220}}, "name": "Slippery Sam", "flees": true, "text": "Teach Slippery Sam a lesson"}],
+     "reward": {"money": 500}},
+    {"id": "side_rampage", "title": "Bad Day", "giver": "phone", "repeat": true,
+     "objectives": [
+       {"type": "rampage", "count": 5, "what": "any", "time": 120, "text": "Make some noise"}],
+     "reward": {"money": 500}},
+    {"id": "side_stunt", "title": "Sideways", "giver": "phone", "repeat": true,
+     "objectives": [
+       {"type": "stunt", "amount": 150, "unit": "metres", "time": 120, "text": "Drift to impress the crowd"}],
+     "reward": {"money": 400}},
+    {"id": "side_service", "title": "Fresh Paint", "giver": "phone", "repeat": true,
+     "objectives": [
+       {"type": "service", "service": "respray", "time": 150, "text": "Take a car to the respray shop"}],
+     "reward": {"money": 350}},
+    {"id": "side_taxi", "title": "Fare Game", "giver": "phone", "repeat": true,
+     "objectives": [
+       {"type": "passenger", "place": {"road": {"min": 80, "max": 200}}, "to": {"road": {"min": 250, "max": 450}}, "name": "Lola", "min_condition": 0.6, "text": "Drive Lola where she needs to go"}],
+     "bonus": {"money": 200, "min_condition": 0.95},
+     "reward": {"money": 500}},
+    {"id": "side_escort", "title": "Slow Freight", "giver": "phone", "repeat": true,
+     "objectives": [
+       {"type": "escort", "class": "van", "place": {"road": {"min": 60, "max": 150}}, "to": {"road": {"min": 300, "max": 500}}, "waves": 1, "per_wave": 2, "text": "See the van safely across town"}],
+     "reward": {"money": 800}},
+    {"id": "side_chase", "title": "Cold Feet", "giver": "phone", "repeat": true,
+     "objectives": [
+       {"type": "chase", "class": "sedan", "place": {"road": {"min": 90, "max": 200}}, "text": "Box the runaway in without wrecking the car"}],
+     "reward": {"money": 700}},
+    {"id": "side_rivals", "title": "Grudge Race", "giver": "phone", "repeat": true,
+     "objectives": [
+       {"type": "rivals", "checkpoints": 5, "spacing": 110, "rivals": 2, "need_car": true, "text": "Beat the other drivers to the finish"}],
+     "reward": {"money": 700}},
+    {"id": "side_shake", "title": "Unwanted Company", "giver": "phone", "repeat": true,
+     "objectives": [
+       {"type": "shake", "class": "sedan", "distance": 90, "seconds": 8, "text": "Lose the car that is following you"}],
+     "reward": {"money": 500}},
+    {"id": "side_ambush", "title": "Road Toll", "giver": "phone", "repeat": true,
+     "objectives": [
+       {"type": "ambush", "class": "van", "place": {"road": {"min": 120, "max": 250}}, "cars": 3, "text": "Stop the convoy and take the van"},
+       {"type": "deliver", "place": {"road": {"min": 200, "max": 400}}, "text": "Drive the van to the drop"}],
+     "fail_if": ["car_destroyed"],
+     "reward": {"money": 900}},
+    {"id": "side_breakin", "title": "Back Door", "giver": "phone", "repeat": true,
+     "objectives": [
+       {"type": "crack", "kind": "lock", "difficulty": 1, "place": {"road": {"min": 80, "max": 220}}, "text": "Pick the lock of the back door"},
+       {"type": "goto", "place": {"road": {"min": 150, "max": 300}}, "radius": 8, "text": "Slip away with the goods"}],
+     "fail_if": ["busted", "wasted"],
+     "reward": {"money": 600}},
+    {"id": "side_safe", "title": "Combination", "giver": "phone", "repeat": true,
+     "objectives": [
+       {"type": "crack", "kind": "safe", "difficulty": 2, "place": {"road": {"min": 100, "max": 250}}, "text": "Crack the safe"},
+       {"type": "escape", "stars": 2, "text": "The alarm is ringing: lose the police"}],
+     "fail_if": ["busted", "wasted"],
+     "reward": {"money": 1000}}
+  ],
+  "job_templates": [
+    {"id": "parcels", "title": "Parcel Run", "giver": "phone", "repeat": true,
+     "objectives": [
+       {"type": "multi_drop", "place": {"road": {"min": 100, "max": 400}}, "count": [2, 4], "min_condition": 0.4, "text": "Drop a parcel at every address"}],
+     "reward": {"money": [300, 600]}},
+    {"id": "scavenge", "title": "Scavenger Hunt", "giver": "phone", "repeat": true,
+     "objectives": [
+       {"type": "collect", "place": {"road": {"min": 60, "max": 300}}, "count": [3, 6], "time": [120, 200], "text": "Pick up the scattered bags"}],
+     "reward": {"money": [300, 500]}},
+    {"id": "hot", "title": "Hot Potato", "giver": "phone", "repeat": true,
+     "objectives": [
+       {"type": "survive", "stars": [1, 3], "seconds": [45, 90], "text": "Stay free until the clock runs out"}],
+     "reward": {"money": [400, 800]}},
+    {"id": "sprint", "title": "Sprint", "giver": "phone", "repeat": true,
+     "objectives": [
+       {"type": "race", "checkpoints": [3, 7], "spacing": 110, "time": "auto", "text": "Hit every checkpoint before the clock runs out"}],
+     "reward": {"money": [300, 500]}}
+  ]
+}

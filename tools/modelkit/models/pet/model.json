@@ -1,0 +1,24 @@
+{
+  "output": "models/comic3d/pet.glb",
+  "forward": "-Z",
+  "slots": [
+    {"name": "fur", "preview": "#c8893a"},
+    {"name": "collar", "preview": "#ff2d55"},
+    {"name": "unused", "preview": "#2b3a67"},
+    {"name": "patch", "preview": "#f4e3c1"},
+    {"name": "dark", "preview": "#1c1c1c"}
+  ],
+  "budgets": {
+    "max_triangles": 1100,
+    "max_bones": 8,
+    "max_surfaces": 1,
+    "height": [0.55, 0.75],
+    "depth": [0.8, 1.1],
+    "floor_tolerance": 0.02,
+    "animations": ["idle", "trot", "run"]
+  },
+  "review": {
+    "frames": 6,
+    "target_camera": {"pitch_deg": 76, "distance": 30.0, "fov_deg": 50, "resolution": [1920, 1080], "crop": 72, "zoom": 8}
+  }
+}

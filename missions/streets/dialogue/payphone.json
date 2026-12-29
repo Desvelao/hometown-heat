@@ -1,0 +1,40 @@
+{
+  "id": "payphone",
+  "speaker": {"name": "A voice", "portrait": {"initials": "??", "color": "#2b2f3a"}},
+  "nodes": {
+    "start": {
+      "lines": [{"text": "*ring ring*", "mood": "neutral"}],
+      "choices": [
+        {"text": "Answer", "if": {"not_done": ["wrong_number"]}, "next": "intro"},
+        {"text": "Answer", "if": {"done": ["wrong_number"], "not_done": ["finale"], "any_respect_at_least": 40}, "next": "finale"},
+        {"text": "Let it ring", "do": [{"end": true}]}
+      ]
+    },
+    "intro": {
+      "lines": [
+        {"text": "You're new in town. Good. New faces are cheap.", "mood": "neutral"},
+        {"text": "Three crews run these streets. Velvet Wheels, Dockside Union, Neon Saints.", "mood": "neutral"},
+        {"text": "Go say hello. Whoever likes you first, wins you.", "mood": "smug"}
+      ],
+      "choices": [
+        {"text": "Where do I find them?", "do": [{"start_mission": "wrong_number"}, {"end": true}]},
+        {"text": "Wrong number.", "do": [{"end": true}]}
+      ]
+    },
+    "finale": {
+      "lines": [
+        {"text": "Word is you've made friends. Time to pick a side.", "mood": "neutral"},
+        {"text": "Whoever you choose gets the city. The others get nothing.", "mood": "serious"}
+      ],
+      "choices": [
+        {"text": "Velvet Wheels.", "do": [{"respect": {"velvet": 50, "dockside": -20, "neon": -20}}, {"money": 5000}, {"mark_done": "finale"}], "next": "end_velvet"},
+        {"text": "Dockside Union.", "do": [{"respect": {"dockside": 50, "velvet": -20, "neon": -20}}, {"money": 5000}, {"mark_done": "finale"}], "next": "end_dockside"},
+        {"text": "Neon Saints.", "do": [{"respect": {"neon": 50, "velvet": -20, "dockside": -20}}, {"money": 5000}, {"mark_done": "finale"}], "next": "end_neon"},
+        {"text": "Not yet.", "do": [{"end": true}]}
+      ]
+    },
+    "end_velvet": {"lines": [{"text": "Mama Rosa sends her love. Every car in town is yours now.", "mood": "smug"}], "choices": [{"text": "[Hang up]", "do": [{"end": true}]}]},
+    "end_dockside": {"lines": [{"text": "Big Tano owns the docks, and now he owns you. Congratulations.", "mood": "smug"}], "choices": [{"text": "[Hang up]", "do": [{"end": true}]}]},
+    "end_neon": {"lines": [{"text": "Vex says the streets are yours after midnight. And before.", "mood": "smug"}], "choices": [{"text": "[Hang up]", "do": [{"end": true}]}]}
+  }
+}

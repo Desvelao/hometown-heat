@@ -1,0 +1,44 @@
+{
+  "id": "neon_4",
+  "crew": "neon",
+  "title": "Final Lap",
+  "giver": "boss",
+  "requires": {
+    "done": [
+      "neon_3"
+    ]
+  },
+  "objectives": [
+    {
+      "type": "rivals",
+      "checkpoints": 8,
+      "spacing": 140,
+      "rivals": 3,
+      "need_car": true,
+      "text": "The big race: every checkpoint"
+    },
+    {
+      "type": "wreck",
+      "class": "sports",
+      "place": {
+        "road": {
+          "min": 80,
+          "max": 180
+        }
+      },
+      "text": "The sore loser wants a rematch. Wreck him.",
+      "checkpoint": true
+    }
+  ],
+  "fail_if": [
+    "busted",
+    "wasted"
+  ],
+  "reward": {
+    "money": 3000,
+    "respect": {
+      "neon": 15,
+      "dockside": -10
+    }
+  }
+}

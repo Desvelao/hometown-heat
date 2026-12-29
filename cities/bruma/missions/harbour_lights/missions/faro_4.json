@@ -1,0 +1,53 @@
+{
+  "id": "faro_4",
+  "crew": "faro",
+  "title": "The Missing Lens",
+  "giver": "boss",
+  "requires": {
+    "done": [
+      "faro_3"
+    ]
+  },
+  "objectives": [
+    {
+      "type": "tail",
+      "class": "sedan",
+      "place": {
+        "anchor": "docks"
+      },
+      "seconds": 40,
+      "min": 10,
+      "max": 70,
+      "text": "Follow the grey sedan without being seen"
+    },
+    {
+      "type": "chase",
+      "class": "sedan",
+      "place": {
+        "road": {
+          "min": 90,
+          "max": 200
+        }
+      },
+      "text": "Box the sedan in without wrecking it"
+    },
+    {
+      "type": "goto",
+      "place": {
+        "crew_home": "faro"
+      },
+      "radius": 8,
+      "text": "Bring the lighthouse lens to Nora"
+    }
+  ],
+  "fail_if": [
+    "wasted",
+    "busted"
+  ],
+  "reward": {
+    "money": 2000,
+    "respect": {
+      "faro": 10
+    }
+  }
+}

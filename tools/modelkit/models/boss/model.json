@@ -1,0 +1,65 @@
+{
+  "output": "models/comic3d/boss.glb",
+  "forward": "-Z",
+  "slots": [
+    {
+      "name": "skin",
+      "preview": "#e0ac69"
+    },
+    {
+      "name": "shirt",
+      "preview": "#f4f4f4"
+    },
+    {
+      "name": "trousers",
+      "preview": "#1d2a4a"
+    },
+    {
+      "name": "hair",
+      "preview": "#151515"
+    },
+    {
+      "name": "shoes",
+      "preview": "#3b2417"
+    },
+    {
+      "name": "accent",
+      "preview": "#ffc400"
+    }
+  ],
+  "budgets": {
+    "max_triangles": 1400,
+    "max_bones": 16,
+    "max_surfaces": 1,
+    "height": [
+      1.65,
+      1.75
+    ],
+    "floor_tolerance": 0.02,
+    "animations": [
+      "idle",
+      "walk",
+      "run",
+      "down",
+      "ride",
+      "stand"
+    ]
+  },
+  "review": {
+    "frames": 6,
+    "once": [
+      "down"
+    ],
+    "target_camera": {
+      "pitch_deg": 76,
+      "distance": 43.3,
+      "fov_deg": 50,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "crop": 72,
+      "zoom": 6
+    }
+  }
+}

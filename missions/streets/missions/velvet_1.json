@@ -1,0 +1,10 @@
+{
+  "id": "velvet_1", "crew": "velvet", "title": "Shopping List", "giver": "boss",
+  "requires": {"done": ["wrong_number"]},
+  "objectives": [
+    {"type": "get_car", "class": "sports", "place": {"road": {"min": 150, "max": 350}}, "text": "Steal the sports car on Mama Rosa's list"},
+    {"type": "deliver", "place": {"crew_home": "velvet"}, "min_condition": 0.6, "text": "Bring it to the garage in one piece"}
+  ],
+  "fail_if": ["car_destroyed", "busted", "wasted"],
+  "reward": {"money": 1000, "respect": {"velvet": 10}}
+}

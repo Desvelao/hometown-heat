@@ -1,0 +1,65 @@
+{
+  "output": "models/comic3d/spark.glb",
+  "forward": "-Z",
+  "slots": [
+    {
+      "name": "skin",
+      "preview": "#ffdbac"
+    },
+    {
+      "name": "shirt",
+      "preview": "#7ed957"
+    },
+    {
+      "name": "trousers",
+      "preview": "#3f3f46"
+    },
+    {
+      "name": "hair",
+      "preview": "#c4481f"
+    },
+    {
+      "name": "shoes",
+      "preview": "#1c1c1c"
+    },
+    {
+      "name": "accent",
+      "preview": "#ff4fd8"
+    }
+  ],
+  "budgets": {
+    "max_triangles": 1400,
+    "max_bones": 16,
+    "max_surfaces": 1,
+    "height": [
+      1.65,
+      1.75
+    ],
+    "floor_tolerance": 0.02,
+    "animations": [
+      "idle",
+      "walk",
+      "run",
+      "down",
+      "ride",
+      "stand"
+    ]
+  },
+  "review": {
+    "frames": 6,
+    "once": [
+      "down"
+    ],
+    "target_camera": {
+      "pitch_deg": 76,
+      "distance": 43.3,
+      "fov_deg": 50,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "crop": 72,
+      "zoom": 6
+    }
+  }
+}

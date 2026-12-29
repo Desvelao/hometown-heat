@@ -1,0 +1,47 @@
+{
+  "id": "velvet_4",
+  "crew": "velvet",
+  "title": "Chop Shop",
+  "giver": "boss",
+  "requires": {
+    "done": [
+      "velvet_3"
+    ]
+  },
+  "objectives": [
+    {
+      "type": "clear",
+      "place": {
+        "type": [
+          "garage"
+        ],
+        "fallback": [
+          "fuel",
+          "road"
+        ],
+        "pick": "far"
+      },
+      "hostiles": 4,
+      "text": "Clear out the rival chop shop"
+    },
+    {
+      "type": "goto",
+      "place": {
+        "crew_home": "velvet"
+      },
+      "radius": 8,
+      "text": "Tell Mama Rosa it's done"
+    }
+  ],
+  "fail_if": [
+    "busted",
+    "wasted"
+  ],
+  "reward": {
+    "money": 3000,
+    "respect": {
+      "velvet": 15,
+      "neon": -10
+    }
+  }
+}

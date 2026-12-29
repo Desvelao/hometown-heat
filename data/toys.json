@@ -1,0 +1,16 @@
+{
+  "vehicles": [
+    {"id": "rc", "name": "RC car", "price": 400},
+    {"id": "drone", "name": "Drone", "price": 900, "health": 30}
+  ],
+  "parts": [
+    {"id": "battery", "name": "Big battery", "price": 250, "kinds": ["rc", "drone"], "battery": 1.5},
+    {"id": "antenna", "name": "Long antenna", "price": 300, "kinds": ["rc", "drone"], "range": 1.4},
+    {"id": "motor", "name": "Speed motor", "price": 350, "kinds": ["rc", "drone"], "speed": 1.35},
+    {"id": "armour", "name": "Toy armour", "price": 300, "kinds": ["rc", "drone"], "health": 2.0},
+    {"id": "charge", "name": "Self-destruct charge", "price": 500, "kinds": ["rc", "drone"], "slot": "payload", "weapon": true},
+    {"id": "bombs", "name": "Bomb dropper", "price": 800, "kinds": ["drone"], "slot": "payload", "weapon": true, "bombs": 2},
+    {"id": "gun", "name": "Toy gun", "price": 900, "kinds": ["rc", "drone"], "weapon": true, "rating": "toy", "rounds": 30}
+  ],
+  "gun": {"id": "toygun", "name": "Toy gun", "damage": 14, "range": 35, "rate": 0.2, "accuracy": 0.8}
+}

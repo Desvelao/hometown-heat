@@ -1,0 +1,1969 @@
+{
+ "roads": [
+  {
+   "kind": "street",
+   "width": 10.0,
+   "points": [
+    [
+     -240.0,
+     128.0
+    ],
+    [
+     -240.0,
+     200.0
+    ]
+   ],
+   "name": "Calle del Reloj"
+  },
+  {
+   "kind": "street",
+   "width": 10.0,
+   "points": [
+    [
+     -240.0,
+     200.0
+    ],
+    [
+     -240.0,
+     300.0
+    ]
+   ],
+   "name": "Calle del Reloj"
+  },
+  {
+   "kind": "street",
+   "width": 10.0,
+   "points": [
+    [
+     -240.0,
+     300.0
+    ],
+    [
+     -240.0,
+     384.0
+    ]
+   ],
+   "name": "Calle del Reloj"
+  },
+  {
+   "kind": "avenue",
+   "width": 14.0,
+   "points": [
+    [
+     -120.0,
+     128.0
+    ],
+    [
+     -120.0,
+     200.0
+    ]
+   ],
+   "name": "Avenida del Faro"
+  },
+  {
+   "kind": "avenue",
+   "width": 14.0,
+   "points": [
+    [
+     -120.0,
+     200.0
+    ],
+    [
+     -120.0,
+     300.0
+    ]
+   ],
+   "name": "Avenida del Faro"
+  },
+  {
+   "kind": "avenue",
+   "width": 14.0,
+   "points": [
+    [
+     -120.0,
+     300.0
+    ],
+    [
+     -120.0,
+     384.0
+    ]
+   ],
+   "name": "Avenida del Faro"
+  },
+  {
+   "kind": "street",
+   "width": 10.0,
+   "points": [
+    [
+     -256.0,
+     200.0
+    ],
+    [
+     -240.0,
+     200.0
+    ]
+   ],
+   "name": "Calle de las Redes"
+  },
+  {
+   "kind": "street",
+   "width": 10.0,
+   "points": [
+    [
+     -240.0,
+     200.0
+    ],
+    [
+     -120.0,
+     200.0
+    ]
+   ],
+   "name": "Calle de las Redes"
+  },
+  {
+   "kind": "street",
+   "width": 10.0,
+   "points": [
+    [
+     -120.0,
+     200.0
+    ],
+    [
+     0.0,
+     200.0
+    ]
+   ],
+   "name": "Calle de las Redes"
+  },
+  {
+   "kind": "street",
+   "width": 10.0,
+   "points": [
+    [
+     -256.0,
+     300.0
+    ],
+    [
+     -240.0,
+     300.0
+    ]
+   ],
+   "name": "Calle Salazones"
+  },
+  {
+   "kind": "street",
+   "width": 10.0,
+   "points": [
+    [
+     -240.0,
+     300.0
+    ],
+    [
+     -120.0,
+     300.0
+    ]
+   ],
+   "name": "Calle Salazones"
+  },
+  {
+   "kind": "street",
+   "width": 10.0,
+   "points": [
+    [
+     -120.0,
+     300.0
+    ],
+    [
+     0.0,
+     300.0
+    ]
+   ],
+   "name": "Calle Salazones"
+  },
+  {
+   "kind": "path",
+   "width": 4.0,
+   "points": [
+    [
+     -256.0,
+     250.0
+    ],
+    [
+     -240.0,
+     250.0
+    ]
+   ],
+   "name": "Pasaje del Gato"
+  }
+ ],
+ "buildings": [
+  {
+   "kind": "commercial",
+   "height": 14.9,
+   "footprint": [
+    [
+     -231.0,
+     109.0
+    ],
+    [
+     -199.67,
+     109.0
+    ],
+    [
+     -199.67,
+     148.0
+    ],
+    [
+     -231.0,
+     148.0
+    ]
+   ]
+  },
+  {
+   "kind": "commercial",
+   "height": 20.5,
+   "footprint": [
+    [
+     -195.67,
+     109.0
+    ],
+    [
+     -166.33,
+     109.0
+    ],
+    [
+     -166.33,
+     148.0
+    ],
+    [
+     -195.67,
+     148.0
+    ]
+   ]
+  },
+  {
+   "kind": "office",
+   "height": 23.2,
+   "footprint": [
+    [
+     -162.33,
+     109.0
+    ],
+    [
+     -131.0,
+     109.0
+    ],
+    [
+     -131.0,
+     148.0
+    ],
+    [
+     -162.33,
+     148.0
+    ]
+   ]
+  },
+  {
+   "kind": "office",
+   "height": 18.1,
+   "footprint": [
+    [
+     -231.0,
+     152.0
+    ],
+    [
+     -199.67,
+     152.0
+    ],
+    [
+     -199.67,
+     191.0
+    ],
+    [
+     -231.0,
+     191.0
+    ]
+   ]
+  },
+  {
+   "kind": "office",
+   "height": 26.6,
+   "footprint": [
+    [
+     -195.67,
+     152.0
+    ],
+    [
+     -166.33,
+     152.0
+    ],
+    [
+     -166.33,
+     191.0
+    ],
+    [
+     -195.67,
+     191.0
+    ]
+   ]
+  },
+  {
+   "kind": "office",
+   "height": 27.4,
+   "footprint": [
+    [
+     -162.33,
+     152.0
+    ],
+    [
+     -131.0,
+     152.0
+    ],
+    [
+     -131.0,
+     191.0
+    ],
+    [
+     -162.33,
+     191.0
+    ]
+   ]
+  },
+  {
+   "kind": "residential",
+   "height": 10.3,
+   "footprint": [
+    [
+     -231.0,
+     209.0
+    ],
+    [
+     -208.0,
+     209.0
+    ],
+    [
+     -208.0,
+     248.0
+    ],
+    [
+     -231.0,
+     248.0
+    ]
+   ]
+  },
+  {
+   "kind": "residential",
+   "height": 10.8,
+   "footprint": [
+    [
+     -204.0,
+     209.0
+    ],
+    [
+     -183.0,
+     209.0
+    ],
+    [
+     -183.0,
+     248.0
+    ],
+    [
+     -204.0,
+     248.0
+    ]
+   ]
+  },
+  {
+   "kind": "residential",
+   "height": 12.0,
+   "footprint": [
+    [
+     -179.0,
+     209.0
+    ],
+    [
+     -158.0,
+     209.0
+    ],
+    [
+     -158.0,
+     248.0
+    ],
+    [
+     -179.0,
+     248.0
+    ]
+   ]
+  },
+  {
+   "kind": "residential",
+   "height": 14.1,
+   "footprint": [
+    [
+     -231.0,
+     252.0
+    ],
+    [
+     -208.0,
+     252.0
+    ],
+    [
+     -208.0,
+     291.0
+    ],
+    [
+     -231.0,
+     291.0
+    ]
+   ]
+  },
+  {
+   "kind": "commercial",
+   "height": 8.3,
+   "footprint": [
+    [
+     -204.0,
+     252.0
+    ],
+    [
+     -183.0,
+     252.0
+    ],
+    [
+     -183.0,
+     291.0
+    ],
+    [
+     -204.0,
+     291.0
+    ]
+   ]
+  },
+  {
+   "kind": "residential",
+   "height": 10.0,
+   "footprint": [
+    [
+     -179.0,
+     252.0
+    ],
+    [
+     -158.0,
+     252.0
+    ],
+    [
+     -158.0,
+     291.0
+    ],
+    [
+     -179.0,
+     291.0
+    ]
+   ]
+  },
+  {
+   "kind": "commercial",
+   "height": 14.9,
+   "footprint": [
+    [
+     -154.0,
+     252.0
+    ],
+    [
+     -131.0,
+     252.0
+    ],
+    [
+     -131.0,
+     291.0
+    ],
+    [
+     -154.0,
+     291.0
+    ]
+   ]
+  },
+  {
+   "kind": "residential",
+   "height": 11.6,
+   "footprint": [
+    [
+     -231.0,
+     309.0
+    ],
+    [
+     -208.0,
+     309.0
+    ],
+    [
+     -208.0,
+     342.0
+    ],
+    [
+     -231.0,
+     342.0
+    ]
+   ]
+  },
+  {
+   "kind": "residential",
+   "height": 8.9,
+   "footprint": [
+    [
+     -204.0,
+     309.0
+    ],
+    [
+     -183.0,
+     309.0
+    ],
+    [
+     -183.0,
+     342.0
+    ],
+    [
+     -204.0,
+     342.0
+    ]
+   ]
+  },
+  {
+   "kind": "commercial",
+   "height": 10.4,
+   "footprint": [
+    [
+     -179.0,
+     309.0
+    ],
+    [
+     -158.0,
+     309.0
+    ],
+    [
+     -158.0,
+     342.0
+    ],
+    [
+     -179.0,
+     342.0
+    ]
+   ]
+  },
+  {
+   "kind": "commercial",
+   "height": 7.6,
+   "footprint": [
+    [
+     -154.0,
+     309.0
+    ],
+    [
+     -131.0,
+     309.0
+    ],
+    [
+     -131.0,
+     342.0
+    ],
+    [
+     -154.0,
+     342.0
+    ]
+   ]
+  },
+  {
+   "kind": "residential",
+   "height": 7.2,
+   "footprint": [
+    [
+     -231.0,
+     346.0
+    ],
+    [
+     -208.0,
+     346.0
+    ],
+    [
+     -208.0,
+     379.0
+    ],
+    [
+     -231.0,
+     379.0
+    ]
+   ]
+  },
+  {
+   "kind": "commercial",
+   "height": 7.5,
+   "footprint": [
+    [
+     -204.0,
+     346.0
+    ],
+    [
+     -183.0,
+     346.0
+    ],
+    [
+     -183.0,
+     379.0
+    ],
+    [
+     -204.0,
+     379.0
+    ]
+   ]
+  },
+  {
+   "kind": "commercial",
+   "height": 9.4,
+   "footprint": [
+    [
+     -179.0,
+     346.0
+    ],
+    [
+     -158.0,
+     346.0
+    ],
+    [
+     -158.0,
+     379.0
+    ],
+    [
+     -179.0,
+     379.0
+    ]
+   ]
+  },
+  {
+   "kind": "commercial",
+   "height": 10.7,
+   "footprint": [
+    [
+     -154.0,
+     346.0
+    ],
+    [
+     -131.0,
+     346.0
+    ],
+    [
+     -131.0,
+     379.0
+    ],
+    [
+     -154.0,
+     379.0
+    ]
+   ]
+  },
+  {
+   "kind": "residential",
+   "height": 14.5,
+   "footprint": [
+    [
+     -109.0,
+     209.0
+    ],
+    [
+     -83.0,
+     209.0
+    ],
+    [
+     -83.0,
+     248.0
+    ],
+    [
+     -109.0,
+     248.0
+    ]
+   ]
+  },
+  {
+   "kind": "commercial",
+   "height": 14.4,
+   "footprint": [
+    [
+     -79.0,
+     209.0
+    ],
+    [
+     -55.0,
+     209.0
+    ],
+    [
+     -55.0,
+     248.0
+    ],
+    [
+     -79.0,
+     248.0
+    ]
+   ]
+  },
+  {
+   "kind": "residential",
+   "height": 9.1,
+   "footprint": [
+    [
+     -51.0,
+     209.0
+    ],
+    [
+     -27.0,
+     209.0
+    ],
+    [
+     -27.0,
+     248.0
+    ],
+    [
+     -51.0,
+     248.0
+    ]
+   ]
+  },
+  {
+   "kind": "residential",
+   "height": 12.5,
+   "footprint": [
+    [
+     -23.0,
+     209.0
+    ],
+    [
+     1.0,
+     209.0
+    ],
+    [
+     1.0,
+     248.0
+    ],
+    [
+     -23.0,
+     248.0
+    ]
+   ]
+  },
+  {
+   "kind": "residential",
+   "height": 14.0,
+   "footprint": [
+    [
+     -109.0,
+     252.0
+    ],
+    [
+     -83.0,
+     252.0
+    ],
+    [
+     -83.0,
+     291.0
+    ],
+    [
+     -109.0,
+     291.0
+    ]
+   ]
+  },
+  {
+   "kind": "residential",
+   "height": 12.2,
+   "footprint": [
+    [
+     -79.0,
+     252.0
+    ],
+    [
+     -55.0,
+     252.0
+    ],
+    [
+     -55.0,
+     291.0
+    ],
+    [
+     -79.0,
+     291.0
+    ]
+   ]
+  },
+  {
+   "kind": "residential",
+   "height": 11.8,
+   "footprint": [
+    [
+     -23.0,
+     252.0
+    ],
+    [
+     1.0,
+     252.0
+    ],
+    [
+     1.0,
+     291.0
+    ],
+    [
+     -23.0,
+     291.0
+    ]
+   ]
+  },
+  {
+   "kind": "commercial",
+   "height": 7.1,
+   "footprint": [
+    [
+     -109.0,
+     309.0
+    ],
+    [
+     -83.0,
+     309.0
+    ],
+    [
+     -83.0,
+     342.0
+    ],
+    [
+     -109.0,
+     342.0
+    ]
+   ]
+  },
+  {
+   "kind": "commercial",
+   "height": 9.7,
+   "footprint": [
+    [
+     -79.0,
+     309.0
+    ],
+    [
+     -55.0,
+     309.0
+    ],
+    [
+     -55.0,
+     342.0
+    ],
+    [
+     -79.0,
+     342.0
+    ]
+   ]
+  },
+  {
+   "kind": "residential",
+   "height": 6.0,
+   "footprint": [
+    [
+     -51.0,
+     309.0
+    ],
+    [
+     -27.0,
+     309.0
+    ],
+    [
+     -27.0,
+     342.0
+    ],
+    [
+     -51.0,
+     342.0
+    ]
+   ]
+  },
+  {
+   "kind": "commercial",
+   "height": 7.1,
+   "footprint": [
+    [
+     -23.0,
+     309.0
+    ],
+    [
+     1.0,
+     309.0
+    ],
+    [
+     1.0,
+     342.0
+    ],
+    [
+     -23.0,
+     342.0
+    ]
+   ]
+  },
+  {
+   "kind": "commercial",
+   "height": 9.6,
+   "footprint": [
+    [
+     -109.0,
+     346.0
+    ],
+    [
+     -83.0,
+     346.0
+    ],
+    [
+     -83.0,
+     379.0
+    ],
+    [
+     -109.0,
+     379.0
+    ]
+   ]
+  },
+  {
+   "kind": "commercial",
+   "height": 7.6,
+   "footprint": [
+    [
+     -79.0,
+     346.0
+    ],
+    [
+     -55.0,
+     346.0
+    ],
+    [
+     -55.0,
+     379.0
+    ],
+    [
+     -79.0,
+     379.0
+    ]
+   ]
+  },
+  {
+   "kind": "commercial",
+   "height": 9.4,
+   "footprint": [
+    [
+     -51.0,
+     346.0
+    ],
+    [
+     -27.0,
+     346.0
+    ],
+    [
+     -27.0,
+     379.0
+    ],
+    [
+     -51.0,
+     379.0
+    ]
+   ]
+  },
+  {
+   "kind": "commercial",
+   "height": 8.0,
+   "footprint": [
+    [
+     -23.0,
+     346.0
+    ],
+    [
+     1.0,
+     346.0
+    ],
+    [
+     1.0,
+     379.0
+    ],
+    [
+     -23.0,
+     379.0
+    ]
+   ]
+  }
+ ],
+ "ramps": [],
+ "areas": [
+  {
+   "kind": "park",
+   "polygon": [
+    [
+     -110.0,
+     190.0
+    ],
+    [
+     0.0,
+     190.0
+    ],
+    [
+     0.0,
+     128.0
+    ],
+    [
+     -110.0,
+     128.0
+    ]
+   ]
+  }
+ ],
+ "props": [
+  {
+   "type": "tree",
+   "position": [
+    -99.86,
+    152.87
+   ],
+   "size": 0.98
+  },
+  {
+   "type": "tree",
+   "position": [
+    -101.88,
+    150.59
+   ],
+   "size": 0.82
+  },
+  {
+   "type": "tree",
+   "position": [
+    -50.57,
+    176.15
+   ],
+   "size": 0.86
+  },
+  {
+   "type": "tree",
+   "position": [
+    -78.75,
+    160.19
+   ],
+   "size": 1.27
+  },
+  {
+   "type": "tree",
+   "position": [
+    -29.21,
+    141.73
+   ],
+   "size": 1.29
+  },
+  {
+   "type": "tree",
+   "position": [
+    -103.48,
+    178.68
+   ],
+   "size": 0.94
+  },
+  {
+   "type": "tree",
+   "position": [
+    -20.55,
+    139.79
+   ],
+   "size": 1.07
+  },
+  {
+   "type": "tree",
+   "position": [
+    -14.74,
+    144.21
+   ],
+   "size": 0.96
+  },
+  {
+   "type": "tree",
+   "position": [
+    -28.02,
+    146.25
+   ],
+   "size": 0.95
+  },
+  {
+   "type": "tree",
+   "position": [
+    -29.58,
+    152.02
+   ],
+   "size": 1.24
+  },
+  {
+   "type": "tree",
+   "position": [
+    -7.88,
+    133.04
+   ],
+   "size": 1.29
+  },
+  {
+   "type": "tree",
+   "position": [
+    -93.47,
+    143.45
+   ],
+   "size": 1.18
+  },
+  {
+   "type": "tree",
+   "position": [
+    -88.72,
+    149.12
+   ],
+   "size": 0.82
+  },
+  {
+   "type": "tree",
+   "position": [
+    -16.45,
+    171.17
+   ],
+   "size": 1.09
+  },
+  {
+   "type": "tree",
+   "position": [
+    -26.79,
+    156.39
+   ],
+   "size": 1.03
+  },
+  {
+   "type": "tree",
+   "position": [
+    -55.27,
+    179.71
+   ],
+   "size": 0.84
+  },
+  {
+   "type": "tree",
+   "position": [
+    -47.11,
+    153.96
+   ],
+   "size": 1.24
+  },
+  {
+   "type": "tree",
+   "position": [
+    -51.86,
+    138.7
+   ],
+   "size": 1.24
+  },
+  {
+   "type": "tree",
+   "position": [
+    -77.53,
+    128.67
+   ],
+   "size": 1.04
+  },
+  {
+   "type": "tree",
+   "position": [
+    -27.52,
+    131.02
+   ],
+   "size": 0.8
+  },
+  {
+   "type": "tree",
+   "position": [
+    -30.71,
+    186.25
+   ],
+   "size": 1.15
+  },
+  {
+   "type": "tree",
+   "position": [
+    -37.83,
+    159.41
+   ],
+   "size": 1.14
+  },
+  {
+   "type": "tree",
+   "position": [
+    -102.44,
+    181.96
+   ],
+   "size": 1.19
+  },
+  {
+   "type": "tree",
+   "position": [
+    -61.37,
+    139.13
+   ],
+   "size": 0.86
+  },
+  {
+   "type": "tree",
+   "position": [
+    -44.76,
+    148.71
+   ],
+   "size": 0.84
+  },
+  {
+   "type": "tree",
+   "position": [
+    -95.69,
+    137.41
+   ],
+   "size": 0.93
+  },
+  {
+   "type": "tree",
+   "position": [
+    -106.77,
+    186.08
+   ],
+   "size": 1.06
+  },
+  {
+   "type": "tree",
+   "position": [
+    -89.48,
+    153.45
+   ],
+   "size": 0.81
+  },
+  {
+   "type": "tree",
+   "position": [
+    -36.06,
+    188.28
+   ],
+   "size": 1.23
+  },
+  {
+   "type": "tree",
+   "position": [
+    -12.53,
+    130.89
+   ],
+   "size": 0.98
+  },
+  {
+   "type": "tree",
+   "position": [
+    -86.61,
+    171.76
+   ],
+   "size": 1.07
+  },
+  {
+   "type": "tree",
+   "position": [
+    -0.93,
+    136.37
+   ],
+   "size": 0.91
+  },
+  {
+   "type": "tree",
+   "position": [
+    -6.42,
+    128.14
+   ],
+   "size": 1.06
+  },
+  {
+   "type": "tree",
+   "position": [
+    -106.09,
+    132.35
+   ],
+   "size": 0.93
+  },
+  {
+   "type": "tree",
+   "position": [
+    -13.05,
+    186.52
+   ],
+   "size": 1.02
+  },
+  {
+   "type": "tree",
+   "position": [
+    -22.63,
+    182.02
+   ],
+   "size": 1.22
+  },
+  {
+   "type": "tree",
+   "position": [
+    -42.87,
+    162.24
+   ],
+   "size": 1.2
+  },
+  {
+   "type": "tree",
+   "position": [
+    -98.13,
+    162.85
+   ],
+   "size": 1.25
+  },
+  {
+   "type": "tree",
+   "position": [
+    -0.48,
+    170.01
+   ],
+   "size": 1.04
+  },
+  {
+   "type": "tree",
+   "position": [
+    -63.45,
+    174.07
+   ],
+   "size": 1.29
+  },
+  {
+   "type": "tree",
+   "position": [
+    -54.58,
+    142.11
+   ],
+   "size": 1.27
+  },
+  {
+   "type": "tree",
+   "position": [
+    -88.84,
+    182.39
+   ],
+   "size": 1.2
+  },
+  {
+   "type": "tree",
+   "position": [
+    -89.54,
+    176.12
+   ],
+   "size": 1.29
+  },
+  {
+   "type": "tree",
+   "position": [
+    -17.98,
+    138.03
+   ],
+   "size": 1.07
+  },
+  {
+   "type": "tree",
+   "position": [
+    -74.74,
+    133.44
+   ],
+   "size": 0.92
+  },
+  {
+   "type": "tree",
+   "position": [
+    -60.47,
+    146.65
+   ],
+   "size": 1.09
+  },
+  {
+   "type": "tree",
+   "position": [
+    -39.77,
+    152.55
+   ],
+   "size": 1.06
+  },
+  {
+   "type": "tree",
+   "position": [
+    -107.38,
+    145.21
+   ],
+   "size": 0.89
+  },
+  {
+   "type": "tree",
+   "position": [
+    -85.87,
+    147.88
+   ],
+   "size": 1.16
+  },
+  {
+   "type": "tree",
+   "position": [
+    -32.09,
+    136.08
+   ],
+   "size": 1.06
+  },
+  {
+   "type": "tree",
+   "position": [
+    -32.24,
+    172.74
+   ],
+   "size": 0.85
+  },
+  {
+   "type": "tree",
+   "position": [
+    -31.56,
+    129.88
+   ],
+   "size": 0.94
+  },
+  {
+   "type": "tree",
+   "position": [
+    -1.88,
+    150.62
+   ],
+   "size": 1.08
+  },
+  {
+   "type": "tree",
+   "position": [
+    -3.6,
+    183.0
+   ],
+   "size": 1.02
+  },
+  {
+   "type": "tree",
+   "position": [
+    -24.25,
+    150.44
+   ],
+   "size": 1.06
+  },
+  {
+   "type": "tree",
+   "position": [
+    -35.34,
+    148.24
+   ],
+   "size": 1.27
+  },
+  {
+   "type": "tree",
+   "position": [
+    -12.11,
+    180.12
+   ],
+   "size": 1.27
+  },
+  {
+   "type": "tree",
+   "position": [
+    -73.66,
+    154.76
+   ],
+   "size": 1.27
+  },
+  {
+   "type": "tree",
+   "position": [
+    -0.25,
+    181.76
+   ],
+   "size": 0.88
+  },
+  {
+   "type": "tree",
+   "position": [
+    -9.74,
+    162.82
+   ],
+   "size": 0.87
+  },
+  {
+   "type": "tree",
+   "position": [
+    -49.59,
+    151.25
+   ],
+   "size": 0.97
+  },
+  {
+   "type": "tree",
+   "position": [
+    -82.6,
+    135.48
+   ],
+   "size": 1.16
+  },
+  {
+   "type": "lamp",
+   "position": [
+    -234.0,
+    152.5
+   ],
+   "heading_deg": 90.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    -246.0,
+    187.5
+   ],
+   "heading_deg": -90.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    -246.0,
+    217.5
+   ],
+   "heading_deg": -90.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    -246.0,
+    287.5
+   ],
+   "heading_deg": -90.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    -246.0,
+    317.5
+   ],
+   "heading_deg": -90.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    -234.0,
+    352.5
+   ],
+   "heading_deg": 90.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    -112.0,
+    152.5
+   ],
+   "heading_deg": 90.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    -128.0,
+    187.5
+   ],
+   "heading_deg": -90.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    -128.0,
+    217.5
+   ],
+   "heading_deg": -90.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    -112.0,
+    252.5
+   ],
+   "heading_deg": 90.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    -128.0,
+    287.5
+   ],
+   "heading_deg": -90.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    -128.0,
+    317.5
+   ],
+   "heading_deg": -90.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    -112.0,
+    352.5
+   ],
+   "heading_deg": 90.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    -222.5,
+    206.0
+   ],
+   "heading_deg": -0.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    -187.5,
+    194.0
+   ],
+   "heading_deg": 180.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    -152.5,
+    206.0
+   ],
+   "heading_deg": -0.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    -102.5,
+    206.0
+   ],
+   "heading_deg": -0.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    -67.5,
+    194.0
+   ],
+   "heading_deg": 180.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    -32.5,
+    206.0
+   ],
+   "heading_deg": -0.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    -222.5,
+    306.0
+   ],
+   "heading_deg": -0.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    -187.5,
+    294.0
+   ],
+   "heading_deg": 180.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    -152.5,
+    306.0
+   ],
+   "heading_deg": -0.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    -102.5,
+    306.0
+   ],
+   "heading_deg": -0.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    -67.5,
+    294.0
+   ],
+   "heading_deg": 180.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    -32.5,
+    306.0
+   ],
+   "heading_deg": -0.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    -187.5,
+    382.0
+   ],
+   "heading_deg": 180.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    -67.5,
+    382.0
+   ],
+   "heading_deg": 180.0
+  },
+  {
+   "type": "awning",
+   "position": [
+    -215.33,
+    191.05
+   ],
+   "heading_deg": 180.0,
+   "width": 4.7,
+   "label": "BAKERY",
+   "color": "#ff7a3d"
+  },
+  {
+   "type": "awning",
+   "position": [
+    -181.0,
+    191.05
+   ],
+   "heading_deg": 180.0,
+   "width": 4.9,
+   "label": "FASHION",
+   "color": "#ff7a3d"
+  },
+  {
+   "type": "awning",
+   "position": [
+    -219.5,
+    308.95
+   ],
+   "heading_deg": 0.0,
+   "width": 4.5,
+   "label": "BOOKS",
+   "color": "#ff7a3d"
+  },
+  {
+   "type": "awning",
+   "position": [
+    -168.5,
+    308.95
+   ],
+   "heading_deg": 0.0,
+   "width": 5.0,
+   "label": "SHOES",
+   "color": "#2ec4b6"
+  },
+  {
+   "type": "awning",
+   "position": [
+    -142.5,
+    308.95
+   ],
+   "heading_deg": 0.0,
+   "width": 4.3,
+   "label": "FRUIT",
+   "color": "#ff2d55"
+  },
+  {
+   "type": "awning",
+   "position": [
+    -219.5,
+    379.05
+   ],
+   "heading_deg": 180.0,
+   "width": 4.7,
+   "label": "FRUIT",
+   "color": "#1e90ff"
+  },
+  {
+   "type": "awning",
+   "position": [
+    -193.5,
+    379.05
+   ],
+   "heading_deg": 180.0,
+   "width": 4.1,
+   "label": "FRUIT",
+   "color": "#ffd400"
+  },
+  {
+   "type": "awning",
+   "position": [
+    -168.5,
+    379.05
+   ],
+   "heading_deg": 180.0,
+   "width": 4.1,
+   "label": "BOOKS",
+   "color": "#ff2d55"
+  },
+  {
+   "type": "awning",
+   "position": [
+    -142.5,
+    379.05
+   ],
+   "heading_deg": 180.0,
+   "width": 4.2,
+   "label": "PETS",
+   "color": "#ff7a3d"
+  },
+  {
+   "type": "awning",
+   "position": [
+    -67.0,
+    208.95
+   ],
+   "heading_deg": 0.0,
+   "width": 3.8,
+   "label": "TOOLS",
+   "color": "#2ec4b6"
+  },
+  {
+   "type": "awning",
+   "position": [
+    -67.0,
+    291.05
+   ],
+   "heading_deg": 180.0,
+   "width": 4.1,
+   "label": "CAFE",
+   "color": "#ff2d55"
+  },
+  {
+   "type": "awning",
+   "position": [
+    -11.0,
+    308.95
+   ],
+   "heading_deg": 0.0,
+   "width": 3.6,
+   "label": "ICE CREAM",
+   "color": "#8f5cff"
+  },
+  {
+   "type": "awning",
+   "position": [
+    -96.0,
+    379.05
+   ],
+   "heading_deg": 180.0,
+   "width": 4.1,
+   "label": "TOOLS",
+   "color": "#ffd400"
+  },
+  {
+   "type": "awning",
+   "position": [
+    -67.0,
+    379.05
+   ],
+   "heading_deg": 180.0,
+   "width": 3.5,
+   "label": "PETS",
+   "color": "#2ec4b6"
+  },
+  {
+   "type": "awning",
+   "position": [
+    -11.0,
+    379.05
+   ],
+   "heading_deg": 180.0,
+   "width": 4.6,
+   "label": "PETS",
+   "color": "#1e90ff"
+  },
+  {
+   "type": "crossing",
+   "position": [
+    -110.0,
+    200.0
+   ],
+   "heading_deg": 90.0,
+   "width": 10.0
+  },
+  {
+   "type": "crossing",
+   "position": [
+    -130.0,
+    200.0
+   ],
+   "heading_deg": 90.0,
+   "width": 10.0
+  },
+  {
+   "type": "crossing",
+   "position": [
+    -120.0,
+    208.0
+   ],
+   "heading_deg": 0.0,
+   "width": 14.0
+  },
+  {
+   "type": "crossing",
+   "position": [
+    -120.0,
+    192.0
+   ],
+   "heading_deg": 0.0,
+   "width": 14.0
+  },
+  {
+   "type": "crossing",
+   "position": [
+    -110.0,
+    300.0
+   ],
+   "heading_deg": 90.0,
+   "width": 10.0
+  },
+  {
+   "type": "crossing",
+   "position": [
+    -130.0,
+    300.0
+   ],
+   "heading_deg": 90.0,
+   "width": 10.0
+  },
+  {
+   "type": "crossing",
+   "position": [
+    -120.0,
+    308.0
+   ],
+   "heading_deg": 0.0,
+   "width": 14.0
+  },
+  {
+   "type": "crossing",
+   "position": [
+    -120.0,
+    292.0
+   ],
+   "heading_deg": 0.0,
+   "width": 14.0
+  }
+ ],
+ "rails": []
+}

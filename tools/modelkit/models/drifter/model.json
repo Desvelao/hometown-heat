@@ -1,0 +1,65 @@
+{
+  "output": "models/comic3d/drifter.glb",
+  "forward": "-Z",
+  "slots": [
+    {
+      "name": "skin",
+      "preview": "#8d5524"
+    },
+    {
+      "name": "shirt",
+      "preview": "#a5713f"
+    },
+    {
+      "name": "trousers",
+      "preview": "#24524a"
+    },
+    {
+      "name": "hair",
+      "preview": "#9a9a9a"
+    },
+    {
+      "name": "shoes",
+      "preview": "#3b2417"
+    },
+    {
+      "name": "accent",
+      "preview": "#d9b77a"
+    }
+  ],
+  "budgets": {
+    "max_triangles": 1400,
+    "max_bones": 16,
+    "max_surfaces": 1,
+    "height": [
+      1.65,
+      1.75
+    ],
+    "floor_tolerance": 0.02,
+    "animations": [
+      "idle",
+      "walk",
+      "run",
+      "down",
+      "ride",
+      "stand"
+    ]
+  },
+  "review": {
+    "frames": 6,
+    "once": [
+      "down"
+    ],
+    "target_camera": {
+      "pitch_deg": 76,
+      "distance": 43.3,
+      "fov_deg": 50,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "crop": 72,
+      "zoom": 6
+    }
+  }
+}

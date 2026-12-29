@@ -1,0 +1,44 @@
+{
+  "id": "molino_2",
+  "crew": "molino",
+  "title": "A Dead Engine",
+  "giver": "boss",
+  "requires": {
+    "done": [
+      "molino_1"
+    ]
+  },
+  "objectives": [
+    {
+      "type": "get_car",
+      "class": "tow",
+      "place": {
+        "anchor": "garage_north"
+      },
+      "text": "Borrow the tow truck from the station garage"
+    },
+    {
+      "type": "tow",
+      "place": {
+        "road": {
+          "min": 150,
+          "max": 300
+        }
+      },
+      "to": {
+        "anchor": "garage_north"
+      },
+      "text": "Winch Teo's old car and tow it to the garage"
+    }
+  ],
+  "fail_if": [
+    "wasted",
+    "busted"
+  ],
+  "reward": {
+    "money": 900,
+    "respect": {
+      "molino": 10
+    }
+  }
+}

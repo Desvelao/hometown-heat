@@ -1,0 +1,38 @@
+{
+  "id": "molino_1",
+  "crew": "molino",
+  "title": "Runaway Melons",
+  "giver": "boss",
+  "objectives": [
+    {
+      "type": "collect",
+      "place": {
+        "road": {
+          "min": 60,
+          "max": 220
+        }
+      },
+      "count": 5,
+      "time": 180,
+      "text": "Pick up the melons that fell off the cart"
+    },
+    {
+      "type": "goto",
+      "place": {
+        "crew_home": "molino"
+      },
+      "radius": 9,
+      "text": "Take them back to Teo"
+    }
+  ],
+  "fail_if": [
+    "wasted",
+    "busted"
+  ],
+  "reward": {
+    "money": 500,
+    "respect": {
+      "molino": 10
+    }
+  }
+}

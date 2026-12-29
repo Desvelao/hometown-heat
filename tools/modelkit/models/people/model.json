@@ -1,0 +1,24 @@
+{
+  "output": "models/comic3d/people.glb",
+  "forward": "-Z",
+  "slots": [
+    {"name": "skin", "preview": "#f1c27d"},
+    {"name": "shirt", "preview": "#ff2d55"},
+    {"name": "trousers", "preview": "#2b3a67"},
+    {"name": "hair", "preview": "#3b2417"},
+    {"name": "shoes", "preview": "#1c1c1c"}
+  ],
+  "budgets": {
+    "max_triangles": 1100,
+    "max_bones": 16,
+    "max_surfaces": 1,
+    "height": [1.65, 1.75],
+    "floor_tolerance": 0.02,
+    "animations": ["idle", "walk", "run", "down", "ride", "stand"]
+  },
+  "review": {
+    "frames": 6,
+    "once": ["down"],
+    "target_camera": {"pitch_deg": 76, "distance": 43.3, "fov_deg": 50, "resolution": [1920, 1080], "crop": 72, "zoom": 6}
+  }
+}

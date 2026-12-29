@@ -1,0 +1,611 @@
+{
+ "roads": [
+  {
+   "kind": "street",
+   "width": 10.0,
+   "points": [
+    [
+     300.0,
+     -320.0
+    ],
+    [
+     300.0,
+     -200.0
+    ]
+   ],
+   "name": "Ribera Este"
+  },
+  {
+   "kind": "street",
+   "width": 10.0,
+   "points": [
+    [
+     300.0,
+     -200.0
+    ],
+    [
+     300.0,
+     -128.0
+    ]
+   ],
+   "name": "Ribera Este"
+  },
+  {
+   "kind": "avenue",
+   "width": 14.0,
+   "points": [
+    [
+     440.0,
+     -320.0
+    ],
+    [
+     440.0,
+     -200.0
+    ]
+   ],
+   "name": "Avenida de las Gr\u00faas"
+  },
+  {
+   "kind": "avenue",
+   "width": 14.0,
+   "points": [
+    [
+     440.0,
+     -200.0
+    ],
+    [
+     440.0,
+     -128.0
+    ]
+   ],
+   "name": "Avenida de las Gr\u00faas"
+  },
+  {
+   "kind": "street",
+   "width": 10.0,
+   "points": [
+    [
+     300.0,
+     -320.0
+    ],
+    [
+     440.0,
+     -320.0
+    ]
+   ],
+   "name": "Calle de la Estaci\u00f3n"
+  },
+  {
+   "kind": "street",
+   "width": 10.0,
+   "points": [
+    [
+     440.0,
+     -320.0
+    ],
+    [
+     512.0,
+     -320.0
+    ]
+   ],
+   "name": "Calle de la Estaci\u00f3n"
+  },
+  {
+   "kind": "street",
+   "width": 10.0,
+   "points": [
+    [
+     256.0,
+     -200.0
+    ],
+    [
+     300.0,
+     -200.0
+    ]
+   ],
+   "name": "Calle de los Olmos",
+   "bridge": true
+  },
+  {
+   "kind": "street",
+   "width": 10.0,
+   "points": [
+    [
+     300.0,
+     -200.0
+    ],
+    [
+     440.0,
+     -200.0
+    ]
+   ],
+   "name": "Calle de los Olmos"
+  },
+  {
+   "kind": "street",
+   "width": 10.0,
+   "points": [
+    [
+     440.0,
+     -200.0
+    ],
+    [
+     512.0,
+     -200.0
+    ]
+   ],
+   "name": "Calle de los Olmos"
+  },
+  {
+   "kind": "street",
+   "width": 10.0,
+   "points": [
+    [
+     440.0,
+     -384.0
+    ],
+    [
+     440.0,
+     -320.0
+    ]
+   ],
+   "name": "Camino de la Ronda"
+  }
+ ],
+ "buildings": [
+  {
+   "kind": "industrial",
+   "height": 7.4,
+   "footprint": [
+    [
+     309.0,
+     -311.0
+    ],
+    [
+     365.0,
+     -311.0
+    ],
+    [
+     365.0,
+     -264.0
+    ],
+    [
+     309.0,
+     -264.0
+    ]
+   ]
+  },
+  {
+   "kind": "industrial",
+   "height": 9.6,
+   "footprint": [
+    [
+     373.0,
+     -311.0
+    ],
+    [
+     429.0,
+     -311.0
+    ],
+    [
+     429.0,
+     -264.0
+    ],
+    [
+     373.0,
+     -264.0
+    ]
+   ]
+  },
+  {
+   "kind": "industrial",
+   "height": 8.8,
+   "footprint": [
+    [
+     309.0,
+     -256.0
+    ],
+    [
+     365.0,
+     -256.0
+    ],
+    [
+     365.0,
+     -209.0
+    ],
+    [
+     309.0,
+     -209.0
+    ]
+   ]
+  },
+  {
+   "kind": "industrial",
+   "height": 9.6,
+   "footprint": [
+    [
+     373.0,
+     -256.0
+    ],
+    [
+     429.0,
+     -256.0
+    ],
+    [
+     429.0,
+     -209.0
+    ],
+    [
+     373.0,
+     -209.0
+    ]
+   ]
+  },
+  {
+   "kind": "industrial",
+   "height": 7.1,
+   "footprint": [
+    [
+     309.0,
+     -191.0
+    ],
+    [
+     365.0,
+     -191.0
+    ],
+    [
+     365.0,
+     -154.0
+    ],
+    [
+     309.0,
+     -154.0
+    ]
+   ]
+  },
+  {
+   "kind": "industrial",
+   "height": 7.9,
+   "footprint": [
+    [
+     373.0,
+     -191.0
+    ],
+    [
+     429.0,
+     -191.0
+    ],
+    [
+     429.0,
+     -154.0
+    ],
+    [
+     373.0,
+     -154.0
+    ]
+   ]
+  },
+  {
+   "kind": "industrial",
+   "height": 9.2,
+   "footprint": [
+    [
+     451.0,
+     -311.0
+    ],
+    [
+     493.67,
+     -311.0
+    ],
+    [
+     493.67,
+     -264.0
+    ],
+    [
+     451.0,
+     -264.0
+    ]
+   ]
+  },
+  {
+   "kind": "industrial",
+   "height": 7.2,
+   "footprint": [
+    [
+     451.0,
+     -191.0
+    ],
+    [
+     493.67,
+     -191.0
+    ],
+    [
+     493.67,
+     -154.0
+    ],
+    [
+     451.0,
+     -154.0
+    ]
+   ]
+  }
+ ],
+ "ramps": [],
+ "areas": [
+  {
+   "kind": "water",
+   "polygon": [
+    [
+     275.0,
+     -384.0
+    ],
+    [
+     256.0,
+     -384.0
+    ],
+    [
+     256.0,
+     -128.0
+    ],
+    [
+     275.0,
+     -128.0
+    ]
+   ]
+  }
+ ],
+ "props": [
+  {
+   "type": "lamp",
+   "position": [
+    294.0,
+    -302.5
+   ],
+   "heading_deg": -90.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    306.0,
+    -267.5
+   ],
+   "heading_deg": 90.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    294.0,
+    -232.5
+   ],
+   "heading_deg": -90.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    294.0,
+    -182.5
+   ],
+   "heading_deg": -90.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    306.0,
+    -147.5
+   ],
+   "heading_deg": 90.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    432.0,
+    -302.5
+   ],
+   "heading_deg": -90.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    448.0,
+    -267.5
+   ],
+   "heading_deg": 90.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    432.0,
+    -232.5
+   ],
+   "heading_deg": -90.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    432.0,
+    -182.5
+   ],
+   "heading_deg": -90.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    448.0,
+    -147.5
+   ],
+   "heading_deg": 90.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    317.5,
+    -314.0
+   ],
+   "heading_deg": -0.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    352.5,
+    -326.0
+   ],
+   "heading_deg": 180.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    387.5,
+    -314.0
+   ],
+   "heading_deg": -0.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    422.5,
+    -326.0
+   ],
+   "heading_deg": 180.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    457.5,
+    -314.0
+   ],
+   "heading_deg": -0.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    492.5,
+    -326.0
+   ],
+   "heading_deg": 180.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    287.5,
+    -194.0
+   ],
+   "heading_deg": -0.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    317.5,
+    -194.0
+   ],
+   "heading_deg": -0.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    352.5,
+    -206.0
+   ],
+   "heading_deg": 180.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    387.5,
+    -194.0
+   ],
+   "heading_deg": -0.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    422.5,
+    -206.0
+   ],
+   "heading_deg": 180.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    457.5,
+    -194.0
+   ],
+   "heading_deg": -0.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    492.5,
+    -206.0
+   ],
+   "heading_deg": 180.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    446.0,
+    -377.5
+   ],
+   "heading_deg": 90.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    434.0,
+    -342.5
+   ],
+   "heading_deg": -90.0
+  },
+  {
+   "type": "crossing",
+   "position": [
+    450.0,
+    -200.0
+   ],
+   "heading_deg": 90.0,
+   "width": 10.0
+  },
+  {
+   "type": "crossing",
+   "position": [
+    430.0,
+    -200.0
+   ],
+   "heading_deg": 90.0,
+   "width": 10.0
+  },
+  {
+   "type": "crossing",
+   "position": [
+    440.0,
+    -192.0
+   ],
+   "heading_deg": 0.0,
+   "width": 14.0
+  },
+  {
+   "type": "crossing",
+   "position": [
+    440.0,
+    -208.0
+   ],
+   "heading_deg": 0.0,
+   "width": 14.0
+  }
+ ],
+ "rails": [
+  {
+   "id": "rail1",
+   "kind": "rail",
+   "points": [
+    [
+     256.0,
+     -370.0
+    ],
+    [
+     512.0,
+     -370.0
+    ]
+   ]
+  }
+ ]
+}

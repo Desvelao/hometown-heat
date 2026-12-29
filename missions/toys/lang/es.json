@@ -1,0 +1,22 @@
+{
+  "Remote Control": "Control remoto",
+  "Six jobs with Gus from the hobby shop: race an RC car, send it with a parcel, blow up targets with it, and scout with a drone. Plays on any map with roads.": "Seis encargos con Gus, de la tienda de aficiones: carreras con un coche RC, enviar un paquete, volar objetivos con él y explorar con un dron. Se juega en cualquier mapa con carreteras.",
+  "Toy Cars": "Cochecitos",
+  "Race the RC car through four gates on the street. Stay close: the signal fades.": "Pasa el coche RC por cuatro puertas en la calle. Quédate cerca: la señal se pierde.",
+  "Drive the RC car through every gate: {accelerate} {brake} {steer_left} {steer_right}": "Pasa el coche RC por todas las puertas: {accelerate} {brake} {steer_left} {steer_right}",
+  "Special Delivery": "Entrega especial",
+  "Send a parcel down the street with the RC car, then bring it back.": "Envía un paquete calle abajo con el coche RC y tráelo de vuelta.",
+  "Drive the parcel to the mark and back to you": "Lleva el paquete hasta la marca y de vuelta hasta ti",
+  "Remote Demolition": "Demolición remota",
+  "Park the RC car's payload under a rival's parked car and blow it up.": "Lleva la carga del coche RC bajo el coche aparcado de un rival y hazlo volar.",
+  "Drive the RC car under the marked car, then {horn} to blow it up": "Lleva el coche RC bajo el coche marcado y pulsa {horn} para volarlo",
+  "Eye in the Sky": "Ojo en el cielo",
+  "Scout three spots with the drone.": "Explora tres puntos con el dron.",
+  "Fly over each mark, 5 m up or more, and hold it. {handbrake} climbs, {horn} descends": "Sobrevuela cada marca a 5 m o más y mantente ahí. {handbrake} sube, {horn} baja",
+  "Watched Rooftops": "Tejados vigilados",
+  "Scout two spots where watchers shoot at low drones.": "Explora dos puntos donde los vigilantes disparan a los drones bajos.",
+  "Scout both spots, but stay high: the watchers shoot low drones": "Explora ambos puntos, pero vuela alto: los vigilantes disparan a los drones bajos",
+  "Hot Zone": "Zona caliente",
+  "Blow up a gang's guards with the RC car.": "Vuela a los guardias de una banda con el coche RC.",
+  "Drive the RC car into the guards, then {horn}": "Lleva el coche RC hasta los guardias y pulsa {horn}"
+}

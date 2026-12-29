@@ -1,0 +1,75 @@
+{
+  "output": "models/comic3d/rc.glb",
+  "forward": "-Z",
+  "slots": [
+    {
+      "name": "paint",
+      "preview": "#e8c547"
+    },
+    {
+      "name": "cabin",
+      "preview": "#ae9335"
+    },
+    {
+      "name": "glass",
+      "preview": "#5fd3ff"
+    },
+    {
+      "name": "tyre",
+      "preview": "#1c1c1c"
+    },
+    {
+      "name": "lamp",
+      "preview": "#fff6c8"
+    },
+    {
+      "name": "trim",
+      "preview": "#3a3d44"
+    },
+    {
+      "name": "accent",
+      "preview": "#f4f4f4"
+    },
+    {
+      "name": "tail",
+      "preview": "#ff2d55"
+    }
+  ],
+  "budgets": {
+    "max_triangles": 600,
+    "max_surfaces": 1,
+    "floor_tolerance": 0.01,
+    "width": [
+      0.44,
+      0.46
+    ],
+    "height": [
+      0.29,
+      0.31
+    ],
+    "depth": [
+      0.79,
+      0.81
+    ]
+  },
+  "review": {
+    "turntable": [
+      "front",
+      "three_quarter",
+      "side",
+      "back",
+      "top"
+    ],
+    "target_camera": {
+      "pitch_deg": 76,
+      "distance": 43.3,
+      "fov_deg": 50,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "crop": 200,
+      "zoom": 2
+    }
+  }
+}

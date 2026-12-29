@@ -1,0 +1,43 @@
+{
+  "id": "faro_3",
+  "crew": "faro",
+  "title": "Night Ferry",
+  "giver": "boss",
+  "requires": {
+    "done": [
+      "faro_2"
+    ]
+  },
+  "objectives": [
+    {
+      "type": "passenger",
+      "place": {
+        "anchor": "warehouse"
+      },
+      "to": {
+        "anchor": "home_villa"
+      },
+      "name": "Iris",
+      "min_condition": 0.7,
+      "text": "Meet Iris off the ferry and take her up to the villa"
+    },
+    {
+      "type": "goto",
+      "place": {
+        "crew_home": "faro"
+      },
+      "radius": 8,
+      "text": "Tell Nora she got home"
+    }
+  ],
+  "fail_if": [
+    "wasted",
+    "busted"
+  ],
+  "reward": {
+    "money": 1100,
+    "respect": {
+      "faro": 10
+    }
+  }
+}

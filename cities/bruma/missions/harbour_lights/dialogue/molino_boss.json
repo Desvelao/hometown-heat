@@ -1,0 +1,199 @@
+{
+  "id": "molino_boss",
+  "speaker": {
+    "name": "Old Teo",
+    "portrait": {
+      "initials": "TE",
+      "color": "#5a8f29"
+    }
+  },
+  "nodes": {
+    "start": {
+      "lines": [
+        {
+          "text": "Mind the furrows! I'm Teo. These fields were here before your road.",
+          "mood": "neutral"
+        },
+        {
+          "text": "My legs are slow and my cart is slower. You look quick.",
+          "mood": "happy"
+        }
+      ],
+      "choices": [
+        {
+          "text": "Need something done?",
+          "if": {
+            "not_done": [
+              "molino_1"
+            ]
+          },
+          "next": "molino_1"
+        },
+        {
+          "text": "More trouble?",
+          "if": {
+            "not_done": [
+              "molino_2"
+            ],
+            "done": [
+              "molino_1"
+            ]
+          },
+          "next": "molino_2"
+        },
+        {
+          "text": "What's that smell?",
+          "if": {
+            "not_done": [
+              "molino_3"
+            ],
+            "done": [
+              "molino_2"
+            ]
+          },
+          "next": "molino_3"
+        },
+        {
+          "text": "Ready for market day?",
+          "if": {
+            "not_done": [
+              "molino_4"
+            ],
+            "done": [
+              "molino_3"
+            ]
+          },
+          "next": "molino_4"
+        },
+        {
+          "text": "Just passing by.",
+          "do": [
+            {
+              "end": true
+            }
+          ]
+        }
+      ]
+    },
+    "molino_1": {
+      "lines": [
+        {
+          "text": "The cart hit a hole on the way to town. There are melons all over the road.",
+          "mood": "angry"
+        }
+      ],
+      "choices": [
+        {
+          "text": "I'm in.",
+          "do": [
+            {
+              "start_mission": "molino_1"
+            },
+            {
+              "end": true
+            }
+          ]
+        },
+        {
+          "text": "Not now.",
+          "do": [
+            {
+              "end": true
+            }
+          ]
+        }
+      ]
+    },
+    "molino_2": {
+      "lines": [
+        {
+          "text": "My old car has given up. The garage by the station lends a tow truck to anyone who asks nicely.",
+          "mood": "neutral"
+        }
+      ],
+      "choices": [
+        {
+          "text": "I'm in.",
+          "do": [
+            {
+              "start_mission": "molino_2"
+            },
+            {
+              "end": true
+            }
+          ]
+        },
+        {
+          "text": "Not now.",
+          "do": [
+            {
+              "end": true
+            }
+          ]
+        }
+      ]
+    },
+    "molino_3": {
+      "lines": [
+        {
+          "text": "Burning! Some fool left cars in the stubble over at La Huerta. Fetch the fire truck, run!",
+          "mood": "serious"
+        }
+      ],
+      "choices": [
+        {
+          "text": "I'm in.",
+          "do": [
+            {
+              "start_mission": "molino_3"
+            },
+            {
+              "end": true
+            }
+          ]
+        },
+        {
+          "text": "Not now.",
+          "do": [
+            {
+              "end": true
+            }
+          ]
+        }
+      ]
+    },
+    "molino_4": {
+      "lines": [
+        {
+          "text": "A whole year's harvest in one truck. Last time, some lads tried to tip it over.",
+          "mood": "serious"
+        },
+        {
+          "text": "Stay close to it and nobody will dare.",
+          "mood": "smug"
+        }
+      ],
+      "choices": [
+        {
+          "text": "I'm in.",
+          "do": [
+            {
+              "start_mission": "molino_4"
+            },
+            {
+              "end": true
+            }
+          ]
+        },
+        {
+          "text": "Not now.",
+          "do": [
+            {
+              "end": true
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

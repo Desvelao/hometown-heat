@@ -1,0 +1,22 @@
+[
+  {"id": "paramedic", "title": "Paramedic", "vehicle": "ambulance",
+   "spawn": {"type": ["hospital"], "fallback": ["road"]},
+   "rounds_per_level": 3, "max_level": 10, "pay": {"base": 150, "per_level": 50},
+   "reward": {"money": 5000, "perk": "regen", "perk_text": "YOUR HEALTH SLOWLY REFILLS"}},
+  {"id": "firefighter", "title": "Firefighter", "vehicle": "firetruck",
+   "spawn": {"type": ["fire_station", "hospital"], "fallback": ["road"]},
+   "rounds_per_level": 3, "max_level": 10, "pay": {"base": 180, "per_level": 60},
+   "reward": {"money": 5000, "perk": "fireproof", "perk_text": "YOUR CARS NEVER BURN"}},
+  {"id": "vigilante", "title": "Vigilante", "vehicle": "police",
+   "spawn": {"type": ["police"], "fallback": ["road"]},
+   "rounds_per_level": 3, "max_level": 10, "pay": {"base": 200, "per_level": 60},
+   "reward": {"money": 5000, "vehicle": "police", "perk": "armour", "perk_text": "YOU START EVERY JOB WITH ARMOUR"}},
+  {"id": "trucker", "title": "Trucker", "vehicle": "truck",
+   "spawn": {"type": ["market", "garage"], "fallback": ["road"]},
+   "rounds_per_level": 3, "max_level": 10, "pay": {"base": 220, "per_level": 70},
+   "reward": {"money": 5000, "vehicle": "truck", "perk": "haul", "perk_text": "EVERY JOB PAYS 25% MORE"}},
+  {"id": "tow_operator", "title": "Tow Operator", "vehicle": "tow",
+   "spawn": {"type": ["garage", "respray", "fuel"], "fallback": ["road"]},
+   "rounds_per_level": 3, "max_level": 10, "pay": {"base": 170, "per_level": 55},
+   "reward": {"money": 5000, "vehicle": "tow", "perk": "respray", "perk_text": "RESPRAYS ARE FREE"}}
+]

@@ -1,0 +1,811 @@
+{
+  "id": "bruma",
+  "name": "Port Bruma",
+  "attribution": "Invented city (no map data)",
+  "bounds": {
+    "min": [
+      -768.0,
+      -640.0
+    ],
+    "max": [
+      768.0,
+      640.0
+    ]
+  },
+  "chunk_size": 256.0,
+  "chunks": [
+    {
+      "id": "0_0",
+      "file": "chunks/0_0.json",
+      "bounds": {
+        "min": [
+          -768.0,
+          -640.0
+        ],
+        "max": [
+          -512.0,
+          -384.0
+        ]
+      },
+      "density": 0.05,
+      "industrial": 0.54
+    },
+    {
+      "id": "0_1",
+      "file": "chunks/0_1.json",
+      "bounds": {
+        "min": [
+          -768.0,
+          -384.0
+        ],
+        "max": [
+          -512.0,
+          -128.0
+        ]
+      },
+      "density": 0.18,
+      "industrial": 0.0
+    },
+    {
+      "id": "0_2",
+      "file": "chunks/0_2.json",
+      "bounds": {
+        "min": [
+          -768.0,
+          -128.0
+        ],
+        "max": [
+          -512.0,
+          128.0
+        ]
+      },
+      "density": 0.27,
+      "industrial": 0.0
+    },
+    {
+      "id": "0_3",
+      "file": "chunks/0_3.json",
+      "bounds": {
+        "min": [
+          -768.0,
+          128.0
+        ],
+        "max": [
+          -512.0,
+          384.0
+        ]
+      },
+      "density": 0.31,
+      "industrial": 0.0
+    },
+    {
+      "id": "0_4",
+      "file": "chunks/0_4.json",
+      "bounds": {
+        "min": [
+          -768.0,
+          384.0
+        ],
+        "max": [
+          -512.0,
+          640.0
+        ]
+      },
+      "density": 0.05,
+      "industrial": 0.0
+    },
+    {
+      "id": "1_0",
+      "file": "chunks/1_0.json",
+      "bounds": {
+        "min": [
+          -512.0,
+          -640.0
+        ],
+        "max": [
+          -256.0,
+          -384.0
+        ]
+      },
+      "density": 0.05,
+      "industrial": 1.0
+    },
+    {
+      "id": "1_1",
+      "file": "chunks/1_1.json",
+      "bounds": {
+        "min": [
+          -512.0,
+          -384.0
+        ],
+        "max": [
+          -256.0,
+          -128.0
+        ]
+      },
+      "density": 0.7,
+      "industrial": 0.0
+    },
+    {
+      "id": "1_2",
+      "file": "chunks/1_2.json",
+      "bounds": {
+        "min": [
+          -512.0,
+          -128.0
+        ],
+        "max": [
+          -256.0,
+          128.0
+        ]
+      },
+      "density": 0.78,
+      "industrial": 0.0
+    },
+    {
+      "id": "1_3",
+      "file": "chunks/1_3.json",
+      "bounds": {
+        "min": [
+          -512.0,
+          128.0
+        ],
+        "max": [
+          -256.0,
+          384.0
+        ]
+      },
+      "density": 0.78,
+      "industrial": 0.0
+    },
+    {
+      "id": "1_4",
+      "file": "chunks/1_4.json",
+      "bounds": {
+        "min": [
+          -512.0,
+          384.0
+        ],
+        "max": [
+          -256.0,
+          640.0
+        ]
+      },
+      "density": 0.05,
+      "industrial": 0.0
+    },
+    {
+      "id": "2_0",
+      "file": "chunks/2_0.json",
+      "bounds": {
+        "min": [
+          -256.0,
+          -640.0
+        ],
+        "max": [
+          0.0,
+          -384.0
+        ]
+      },
+      "density": 0.05,
+      "industrial": 0.0
+    },
+    {
+      "id": "2_1",
+      "file": "chunks/2_1.json",
+      "bounds": {
+        "min": [
+          -256.0,
+          -384.0
+        ],
+        "max": [
+          0.0,
+          -128.0
+        ]
+      },
+      "density": 0.73,
+      "industrial": 0.0
+    },
+    {
+      "id": "2_2",
+      "file": "chunks/2_2.json",
+      "bounds": {
+        "min": [
+          -256.0,
+          -128.0
+        ],
+        "max": [
+          0.0,
+          128.0
+        ]
+      },
+      "density": 0.65,
+      "industrial": 0.0
+    },
+    {
+      "id": "2_3",
+      "file": "chunks/2_3.json",
+      "bounds": {
+        "min": [
+          -256.0,
+          128.0
+        ],
+        "max": [
+          0.0,
+          384.0
+        ]
+      },
+      "density": 0.74,
+      "industrial": 0.0
+    },
+    {
+      "id": "2_4",
+      "file": "chunks/2_4.json",
+      "bounds": {
+        "min": [
+          -256.0,
+          384.0
+        ],
+        "max": [
+          0.0,
+          640.0
+        ]
+      },
+      "density": 0.05,
+      "industrial": 0.0
+    },
+    {
+      "id": "3_0",
+      "file": "chunks/3_0.json",
+      "bounds": {
+        "min": [
+          0.0,
+          -640.0
+        ],
+        "max": [
+          256.0,
+          -384.0
+        ]
+      },
+      "density": 0.05,
+      "industrial": 0.74
+    },
+    {
+      "id": "3_1",
+      "file": "chunks/3_1.json",
+      "bounds": {
+        "min": [
+          0.0,
+          -384.0
+        ],
+        "max": [
+          256.0,
+          -128.0
+        ]
+      },
+      "density": 0.12,
+      "industrial": 0.0
+    },
+    {
+      "id": "3_2",
+      "file": "chunks/3_2.json",
+      "bounds": {
+        "min": [
+          0.0,
+          -128.0
+        ],
+        "max": [
+          256.0,
+          128.0
+        ]
+      },
+      "density": 0.57,
+      "industrial": 0.0
+    },
+    {
+      "id": "3_3",
+      "file": "chunks/3_3.json",
+      "bounds": {
+        "min": [
+          0.0,
+          128.0
+        ],
+        "max": [
+          256.0,
+          384.0
+        ]
+      },
+      "density": 0.71,
+      "industrial": 0.0
+    },
+    {
+      "id": "3_4",
+      "file": "chunks/3_4.json",
+      "bounds": {
+        "min": [
+          0.0,
+          384.0
+        ],
+        "max": [
+          256.0,
+          640.0
+        ]
+      },
+      "density": 0.05,
+      "industrial": 0.0
+    },
+    {
+      "id": "4_0",
+      "file": "chunks/4_0.json",
+      "bounds": {
+        "min": [
+          256.0,
+          -640.0
+        ],
+        "max": [
+          512.0,
+          -384.0
+        ]
+      },
+      "density": 0.05,
+      "industrial": 0.0
+    },
+    {
+      "id": "4_1",
+      "file": "chunks/4_1.json",
+      "bounds": {
+        "min": [
+          256.0,
+          -384.0
+        ],
+        "max": [
+          512.0,
+          -128.0
+        ]
+      },
+      "density": 0.42,
+      "industrial": 1.0
+    },
+    {
+      "id": "4_2",
+      "file": "chunks/4_2.json",
+      "bounds": {
+        "min": [
+          256.0,
+          -128.0
+        ],
+        "max": [
+          512.0,
+          128.0
+        ]
+      },
+      "density": 0.62,
+      "industrial": 0.21
+    },
+    {
+      "id": "4_3",
+      "file": "chunks/4_3.json",
+      "bounds": {
+        "min": [
+          256.0,
+          128.0
+        ],
+        "max": [
+          512.0,
+          384.0
+        ]
+      },
+      "density": 0.77,
+      "industrial": 0.0
+    },
+    {
+      "id": "4_4",
+      "file": "chunks/4_4.json",
+      "bounds": {
+        "min": [
+          256.0,
+          384.0
+        ],
+        "max": [
+          512.0,
+          640.0
+        ]
+      },
+      "density": 0.05,
+      "industrial": 0.0
+    },
+    {
+      "id": "5_0",
+      "file": "chunks/5_0.json",
+      "bounds": {
+        "min": [
+          512.0,
+          -640.0
+        ],
+        "max": [
+          768.0,
+          -384.0
+        ]
+      },
+      "density": 0.05,
+      "industrial": 0.0
+    },
+    {
+      "id": "5_1",
+      "file": "chunks/5_1.json",
+      "bounds": {
+        "min": [
+          512.0,
+          -384.0
+        ],
+        "max": [
+          768.0,
+          -128.0
+        ]
+      },
+      "density": 0.24,
+      "industrial": 1.0
+    },
+    {
+      "id": "5_2",
+      "file": "chunks/5_2.json",
+      "bounds": {
+        "min": [
+          512.0,
+          -128.0
+        ],
+        "max": [
+          768.0,
+          128.0
+        ]
+      },
+      "density": 0.33,
+      "industrial": 0.21
+    },
+    {
+      "id": "5_3",
+      "file": "chunks/5_3.json",
+      "bounds": {
+        "min": [
+          512.0,
+          128.0
+        ],
+        "max": [
+          768.0,
+          384.0
+        ]
+      },
+      "density": 0.35,
+      "industrial": 0.0
+    },
+    {
+      "id": "5_4",
+      "file": "chunks/5_4.json",
+      "bounds": {
+        "min": [
+          512.0,
+          384.0
+        ],
+        "max": [
+          768.0,
+          640.0
+        ]
+      },
+      "density": 0.05,
+      "industrial": 0.0
+    }
+  ],
+  "spawn": {
+    "position": [
+      40.0,
+      1.0,
+      40.0
+    ],
+    "heading_deg": 0.0
+  },
+  "anchors": [
+    {
+      "id": "police_central",
+      "type": "police",
+      "name": "Comisar\u00eda Central",
+      "position": [
+        31.0,
+        -50.0
+      ]
+    },
+    {
+      "id": "police_east",
+      "type": "police",
+      "name": "Comisar\u00eda del Puerto",
+      "position": [
+        431.0,
+        250.0
+      ]
+    },
+    {
+      "id": "hospital",
+      "type": "hospital",
+      "name": "Hospital de la Bruma",
+      "position": [
+        -247.0,
+        -150.0
+      ]
+    },
+    {
+      "id": "fire",
+      "type": "fire_station",
+      "name": "Parque de Bomberos",
+      "position": [
+        307.0,
+        -60.0
+      ]
+    },
+    {
+      "id": "fuel_west",
+      "type": "fuel",
+      "name": "Gasolinera Poniente",
+      "position": [
+        -607.0,
+        -150.0
+      ]
+    },
+    {
+      "id": "fuel_east",
+      "type": "fuel",
+      "name": "Gasolinera Levante",
+      "position": [
+        607.0,
+        60.0
+      ]
+    },
+    {
+      "id": "fuel_north",
+      "type": "fuel",
+      "name": "Gasolinera Ronda",
+      "position": [
+        -113.0,
+        -360.0
+      ]
+    },
+    {
+      "id": "respray_old",
+      "type": "respray",
+      "name": "Chapa y Pintura Cordeleros",
+      "position": [
+        -367.0,
+        -60.0
+      ]
+    },
+    {
+      "id": "respray_east",
+      "type": "respray",
+      "name": "Pinturas Levante",
+      "position": [
+        593.0,
+        150.0
+      ]
+    },
+    {
+      "id": "garage_north",
+      "type": "garage",
+      "name": "Taller Estaci\u00f3n",
+      "position": [
+        449.0,
+        -260.0
+      ]
+    },
+    {
+      "id": "garage_river",
+      "type": "garage",
+      "name": "Taller Ribera",
+      "position": [
+        193.0,
+        250.0
+      ]
+    },
+    {
+      "id": "market",
+      "type": "market",
+      "name": "Mercado de Abastos",
+      "position": [
+        -247.0,
+        150.0
+      ]
+    },
+    {
+      "id": "docks",
+      "type": "harbour",
+      "name": "Lonja del Puerto",
+      "position": [
+        -240.0,
+        399.0
+      ]
+    },
+    {
+      "id": "warehouse",
+      "type": "harbour",
+      "name": "Muelle de Carga",
+      "position": [
+        -66.0,
+        470.0
+      ]
+    },
+    {
+      "id": "shop_old",
+      "type": "shop",
+      "name": "Ultramarinos",
+      "position": [
+        -473.0,
+        270.0
+      ]
+    },
+    {
+      "id": "shop_down",
+      "type": "shop",
+      "name": "Bazar Central",
+      "position": [
+        -111.0,
+        -40.0
+      ]
+    },
+    {
+      "id": "shop_east",
+      "type": "shop",
+      "name": "Ferreter\u00eda",
+      "position": [
+        307.0,
+        150.0
+      ]
+    },
+    {
+      "id": "shop_north",
+      "type": "shop",
+      "name": "Economato",
+      "position": [
+        -487.0,
+        -260.0
+      ]
+    },
+    {
+      "id": "toyshop",
+      "type": "toyshop",
+      "name": "Juguetes Cometa",
+      "position": [
+        47.0,
+        60.0
+      ]
+    },
+    {
+      "id": "bar_faro",
+      "type": "bar",
+      "name": "Bar El Faro",
+      "position": [
+        -129.0,
+        250.0
+      ]
+    },
+    {
+      "id": "bar_redes",
+      "type": "bar",
+      "name": "Taberna Las Redes",
+      "position": [
+        -420.0,
+        207.0
+      ]
+    },
+    {
+      "id": "butcher",
+      "type": "butcher",
+      "name": "Carnicer\u00eda Don Lino",
+      "position": [
+        -367.0,
+        150.0
+      ]
+    },
+    {
+      "id": "farm_huerta",
+      "type": "farm",
+      "name": "Finca La Huerta",
+      "position": [
+        -473.0,
+        -500.0
+      ]
+    },
+    {
+      "id": "farm_molino",
+      "type": "farm",
+      "name": "Finca El Molino",
+      "position": [
+        -113.0,
+        -505.0
+      ]
+    },
+    {
+      "id": "dealer",
+      "type": "dealer",
+      "name": "Coches Bruma",
+      "position": [
+        449.0,
+        60.0
+      ]
+    },
+    {
+      "id": "home_flat",
+      "type": "safehouse",
+      "name": "\u00c1tico de la Calle Mayor",
+      "position": [
+        33.0,
+        55.0
+      ]
+    },
+    {
+      "id": "home_loft",
+      "type": "safehouse",
+      "name": "Loft Cordeleros",
+      "position": [
+        -353.0,
+        340.0
+      ],
+      "price": 2500,
+      "slots": 3
+    },
+    {
+      "id": "home_villa",
+      "type": "safehouse",
+      "name": "Villa del Levante",
+      "position": [
+        607.0,
+        -150.0
+      ],
+      "price": 8000,
+      "slots": 5
+    },
+    {
+      "id": "phone_square",
+      "type": "payphone",
+      "name": "Cabina de la Plaza",
+      "position": [
+        -473.0,
+        93.0
+      ]
+    },
+    {
+      "id": "phone_mayor",
+      "type": "payphone",
+      "name": "Cabina de la Calle Mayor",
+      "position": [
+        33.0,
+        9.0
+      ]
+    },
+    {
+      "id": "phone_north",
+      "type": "payphone",
+      "name": "Cabina de la Estaci\u00f3n",
+      "position": [
+        -233.0,
+        -313.0
+      ]
+    },
+    {
+      "id": "phone_port",
+      "type": "payphone",
+      "name": "Cabina del Puerto",
+      "position": [
+        -360.0,
+        399.0
+      ]
+    },
+    {
+      "id": "phone_east",
+      "type": "payphone",
+      "name": "Cabina de las Gr\u00faas",
+      "position": [
+        431.0,
+        -107.0
+      ]
+    }
+  ],
+  "format": 1,
+  "graph": "graph.json"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "lesson_3",
+  "crew": "academy",
+  "title": "Reverse",
+  "giver": "boss",
+  "requires": {
+    "done": [
+      "lesson_2"
+    ]
+  },
+  "objectives": [
+    {
+      "type": "drill",
+      "skill": "reverse",
+      "amount": 30,
+      "text": "Stop, then keep holding {brake} to reverse"
+    },
+    {
+      "type": "wait",
+      "place": {
+        "crew_home": "academy"
+      },
+      "seconds": 2,
+      "radius": 3,
+      "text": "Back into the garage spot and wait"
+    }
+  ],
+  "fail_if": [
+    "car_destroyed",
+    "busted",
+    "wasted"
+  ],
+  "reward": {
+    "money": 350,
+    "respect": {
+      "academy": 3
+    }
+  }
+}

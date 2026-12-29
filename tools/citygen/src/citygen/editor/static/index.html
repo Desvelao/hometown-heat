@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>citygen editor</title>
+<link rel="stylesheet" href="/static/vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <strong>citygen</strong>
+  <nav id="modules" aria-label="Modules"></nav>
+  <select id="city-select" aria-label="Open city" title="The city every tab works on"></select>
+  <div class="module-bar" data-module="map">
+  <input id="city-name" title="City name shown in the game" aria-label="City name">
+  <nav id="tools" aria-label="Tools">
+    <button data-tool="select" class="active" title="Select and edit (Esc)">Select</button>
+    <button data-tool="poi" title="Click the map to add a point of interest">Add POI</button>
+    <button data-tool="prop" title="Click the map to add a tree, lamp, awning, lantern or crossing">Add prop</button>
+    <button data-tool="spawn" title="Click the map to move the start point">Set spawn</button>
+    <button data-tool="ramp" title="Click the map to add a ramp">Add ramp</button>
+    <button data-tool="block" title="Click corners, then Finish: everything inside is removed">Block area</button>
+    <button data-tool="road" title="Draw a new road: click points, double-click or Enter to finish">Draw road</button>
+    <button data-tool="building" title="Draw a new building: click the corners, double-click or Enter to finish">Draw building</button>
+    <button data-tool="area" title="Draw a park, water or plaza: click the corners, double-click or Enter to finish">Draw area</button>
+  </nav>
+  <span class="spacer"></span>
+  <button id="undo" title="Undo (Ctrl+Z)" disabled>Undo</button>
+  <button id="save" title="Save overrides.json (Ctrl+S)">Save</button>
+  <button id="export" class="primary" title="Save and write the package the game loads">Export</button>
+  </div>
+</header>
+<main data-module="map">
+  <aside id="map-side">
+    <div id="side-tabs" role="tablist"><button data-side="edit" class="active">Edit</button><button data-side="find">Find</button></div>
+    <section data-view="edit">
+      <h2>Layers</h2>
+      <label><input type="checkbox" data-layer="areas" checked> Areas</label>
+      <label><input type="checkbox" data-layer="roads" checked> Roads</label>
+      <label><input type="checkbox" data-layer="buildings" checked> Buildings</label>
+      <label><input type="checkbox" data-layer="anchors" checked> Points of interest</label>
+      <label><input type="checkbox" data-layer="ramps" checked> Ramps and spawn</label>
+      <label><input type="checkbox" data-layer="cast" checked> Characters</label>
+      <label><input type="checkbox" data-layer="props"> Props (trees, lamps, awnings)</label>
+      <label><input type="checkbox" data-layer="signals"> Traffic lights</label>
+      <label><input type="checkbox" id="osm-bg"> OSM background (online)</label>
+      <label><input type="checkbox" id="aerial-bg"> Aerial photo, Spain only (online)</label>
+    </section>
+    <section data-view="edit">
+      <h2>Traffic lights</h2>
+      <label>Road at least <input id="sig-width" type="number" min="3" max="20" step="0.5" value="8" style="width:4em"> m wide</label>
+      <label>Lights at least <input id="sig-spacing" type="number" min="20" max="500" step="10" value="80" style="width:4em"> m apart</label>
+      <button id="sig-auto" title="Put traffic lights at busy junctions: 4-way, on an avenue or on a wide road. Click a light on the map to remove it">Auto-place traffic lights</button>
+      <button id="sig-clear" title="Remove the automatic lights again (your own stay)">Clear automatic lights</button>
+      <p class="hint" id="sig-count">Traffic lights show on the map when the layer is on.</p>
+    </section>
+    <section data-view="edit">
+      <h2>Crosswalks</h2>
+      <label>Crossings at least <input id="cw-spacing" type="number" min="4" max="100" step="1" value="6" style="width:4em"> m apart</label>
+      <button id="cw-auto" title="Put zebra crossings on the arms of busy junctions (lit ones and those on a wide road). Delete one by selecting it on the map">Auto-place crosswalks</button>
+      <button id="cw-clear" title="Remove the automatic crossings again (your own stay)">Clear automatic crosswalks</button>
+    </section>
+    <section data-view="edit">
+      <h2>Road width</h2>
+      <label for="road-scale">All roads: <strong id="road-scale-label">100%</strong> of the original</label>
+      <input id="road-scale" type="range" min="50" max="200" step="5" value="100">
+      <button id="road-reset" title="Back to the original OSM widths: the slider and every road's own width">Reset all roads to original</button>
+      <p class="hint">Buildings and street furniture stay where they were: very wide roads can overlap them.</p>
+    </section>
+    <section data-view="find">
+      <input id="find-q" type="search" placeholder="Name, id, type, character, mission…" aria-label="Search the map">
+      <div class="find-filters">
+        <select id="find-cat" aria-label="Category"><option value="">Everything</option><option value="cast">Characters</option>
+          <option value="anchors">Points of interest</option><option value="props">Props</option><option value="ramps">Ramps and spawn</option></select>
+        <select id="find-type" aria-label="Type"></select>
+        <select id="find-source" aria-label="Source"><option value="">Any source</option><option value="osm">From OpenStreetMap</option>
+          <option value="you">Added or changed by you</option><option value="generated">Generated</option></select>
+        <select id="find-pack" aria-label="Story pack"></select>
+      </div>
+      <label><input type="checkbox" id="find-view"> Only what's in view</label>
+    </section>
+    <section id="panel"></section>
+    <section data-view="find">
+      <h2>Mission route</h2>
+      <select id="route-mission" aria-label="Mission to draw"></select>
+      <div id="route-steps"></div>
+    </section>
+    <section data-view="find"><h2 id="find-count">Results</h2><ul id="find-list"></ul></section>
+    <section data-view="edit">
+      <h2>Edits <span id="edit-count"></span></h2>
+      <ul id="edits"></ul>
+    </section>
+  </aside>
+  <div id="map"></div>
+</main>
+<section id="mis" data-module="missions" hidden>
+  <aside>
+    <h2>Pack</h2>
+    <select id="mis-pack" aria-label="Pack"></select>
+    <div id="mis-compat"></div>
+    <button id="mis-packsettings">Pack settings and crews</button>
+    <button id="mis-newpack">New pack</button>
+    <h2>Missions</h2>
+    <ul id="mis-list"></ul>
+    <button id="mis-new">New mission</button>
+    <p class="hint">A mission whose giver is <code>phone</code> is a side job and is saved in <code>pack.json</code>; the others in <code>missions/&lt;id&gt;.json</code>.</p>
+  </aside>
+  <div id="mis-main">
+    <div id="mis-bar">
+      <span id="mis-title">Pick or create a mission</span>
+      <span class="spacer"></span>
+      <button id="mis-route" hidden title="Its steps, distances and times on the map">Show on map</button>
+      <button id="mis-delete" class="danger" hidden title="Delete this mission (a copy goes to the pack's .trash)">Delete</button>
+      <button id="mis-save" class="primary" disabled>Save</button>
+    </div>
+    <div id="mis-msgs"></div>
+    <div id="mis-body"></div>
+  </div>
+  <div id="mis-mapcol">
+    <label><input type="checkbox" id="mis-osm"> OSM background (online)</label>
+    <div id="mis-map"></div>
+    <p class="hint" id="mis-maphint"></p>
+  </div>
+</section>
+<section id="conv" data-module="conversations" hidden>
+  <aside>
+    <h2>Pack</h2>
+    <select id="conv-pack" aria-label="Pack"></select>
+    <h2>Conversations</h2>
+    <ul id="conv-list"></ul>
+    <button id="conv-new">New conversation</button>
+    <p class="hint">Saved files are the pack's <code>dialogue/&lt;id&gt;.json</code>. Play one in the game with <code>make preview</code>.</p>
+  </aside>
+  <div id="conv-main">
+    <div id="conv-bar">
+      <span id="conv-title">Pick or create a conversation</span>
+      <span class="spacer"></span>
+      <button id="conv-play" hidden title="Play it as the game would, saved or not">▶ Play</button>
+      <button id="conv-delete" class="danger" hidden title="Delete this conversation (a copy goes to the pack's .trash)">Delete</button>
+      <button id="conv-save" class="primary" disabled>Save</button>
+    </div>
+    <div id="conv-msgs"></div>
+    <div id="conv-body"></div>
+  </div>
+</section>
+<dialog id="cv-player" aria-label="Play the conversation">
+  <div class="cp-state">
+    <label>Done <input id="cp-done" placeholder="mission ids, comma separated"></label>
+    <label>Respect <input id="cp-respect" placeholder="crew:10"></label>
+    <label>Money <input id="cp-money" type="number" value="500"></label>
+  </div>
+  <div id="cp-log"></div>
+  <div id="cp-choices"></div>
+  <div class="cp-bar"><button id="cp-restart">Start again</button><button id="cp-close">Close</button></div>
+</dialog>
+<dialog id="play-cmd" aria-label="Play from here">
+  <h3>Play from here</h3>
+  <p class="hint">The editor cannot open the game itself. Run this in the project folder (Linux, X11). Nothing is saved.</p>
+  <p class="hint warn" id="play-warn" hidden>⚠ You have changes the game does not see yet: press Export first.</p>
+  <code id="play-text"></code>
+  <div class="cp-bar"><button id="play-copy">Copy</button><button id="play-close">Close</button></div>
+</dialog>
+<section id="story" data-module="story" hidden>
+  <div id="story-main">
+    <div id="story-bar">
+      <select id="story-pack" aria-label="Pack"></select>
+      <span class="legend"><i class="l-req"></i> needs done <i class="l-conv"></i> offered only after</span>
+      <span class="spacer"></span>
+      <button id="story-zoom-out" title="Zoom out">−</button><button id="story-zoom-in" title="Zoom in">+</button>
+      <button id="story-refresh" title="Read the files again">Refresh</button>
+    </div>
+    <div id="story-issues"></div>
+    <div id="story-graph"></div>
+  </div>
+  <aside id="story-side"><p class="hint">Click a mission to see what it needs and what it unlocks.</p></aside>
+</section>
+<section id="tr" data-module="translations" hidden>
+  <aside>
+    <h2>Pack</h2>
+    <select id="tr-pack" aria-label="Pack"></select>
+    <h2>Language</h2>
+    <select id="tr-lang" aria-label="Language"></select>
+    <button id="tr-newlang">New language</button>
+    <div id="tr-stats"></div>
+    <h2>Show</h2>
+    <label><input type="radio" name="tr-filter" value="all" checked> everything</label>
+    <label><input type="radio" name="tr-filter" value="todo"> still to translate</label>
+    <label><input type="radio" name="tr-filter" value="done"> translated</label>
+    <input id="tr-search" type="search" placeholder="Search…" aria-label="Search">
+    <p class="hint">A text without a translation stays English in the game. Names (crews, speakers) may stay as they are. Keep <code>%s</code>, <code>%d</code> and <code>{action}</code> as in the English. The game offers English and Spanish today; another language also needs adding in the game's settings and <code>i18n/ui.csv</code>.</p>
+  </aside>
+  <div id="tr-main">
+    <div id="tr-bar"><span id="tr-title">Pick a pack and a language</span><span class="spacer"></span><button id="tr-save" class="primary" disabled>Save</button></div>
+    <div id="tr-msgs"></div>
+    <div id="tr-body"></div>
+  </div>
+</section>
+<section id="areas" data-module="areas" hidden>
+  <aside>
+    <h2>1. Find the place</h2>
+    <form id="ar-search-form"><input id="ar-q" type="search" placeholder="A city or neighbourhood…" aria-label="Search a place"><button>Search</button></form>
+    <ul id="ar-results"></ul>
+    <h2>2. Select the area</h2>
+    <div class="ar-row"><button id="ar-draw" title="Drag on the map to draw the area">Draw an area</button>
+      <button id="ar-view" title="Take the area the map shows now">Use this view</button></div>
+    <p class="hint">Drag the two corner handles to adjust it. Only OpenStreetMap data inside it is used.</p>
+    <div id="ar-readout"></div>
+    <h2>3. Generate</h2>
+    <label>Name <input id="ar-name" maxlength="60" placeholder="shown in the game"></label>
+    <label>Id <input id="ar-id" maxlength="40" placeholder="folder name, e.g. gracia"></label>
+    <div id="ar-idmsg" class="hint"></div>
+    <label class="ar-blank"><input type="checkbox" id="ar-blank"> Blank area: no OpenStreetMap download</label>
+    <p class="hint" id="ar-blank-hint" hidden>An empty city of this area, made at once and offline. Draw its roads, buildings and parks in the Map tab (turn on “OSM background” there to trace real streets).</p>
+    <button id="ar-go" class="primary" disabled>Generate city</button>
+    <div id="ar-progress"></div>
+    <p class="hint">This creates a new city. The area of an existing city never changes, because its points of interest are placed relative to it. Data © OpenStreetMap contributors.</p>
+    <h2>Your cities</h2>
+    <ul id="ar-cities"></ul>
+  </aside>
+  <div id="ar-map"></div>
+</section>
+<footer><span id="status">Loading…</span><span id="attribution"></span></footer>
+<script src="/static/vendor/leaflet/leaflet.js"></script>
+<script src="/static/shell.js"></script>
+<script src="/static/app.js"></script>
+<script src="/static/design.js"></script>
+<script src="/static/find.js"></script>
+<script src="/static/missions.js"></script>
+<script src="/static/conversations.js"></script>
+<script src="/static/story.js"></script>
+<script src="/static/translations.js"></script>
+<script src="/static/areas.js"></script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+{
+  "output": "models/comic3d/bus.glb",
+  "forward": "-Z",
+  "slots": [
+    {
+      "name": "paint",
+      "preview": "#3aa76d"
+    },
+    {
+      "name": "cabin",
+      "preview": "#2b7d51"
+    },
+    {
+      "name": "glass",
+      "preview": "#5fd3ff"
+    },
+    {
+      "name": "tyre",
+      "preview": "#1c1c1c"
+    },
+    {
+      "name": "lamp",
+      "preview": "#fff6c8"
+    },
+    {
+      "name": "trim",
+      "preview": "#3a3d44"
+    },
+    {
+      "name": "accent",
+      "preview": "#e8e8e8"
+    },
+    {
+      "name": "tail",
+      "preview": "#ff2d55"
+    }
+  ],
+  "budgets": {
+    "max_triangles": 800,
+    "max_surfaces": 1,
+    "floor_tolerance": 0.02,
+    "width": [
+      2.48,
+      2.52
+    ],
+    "height": [
+      2.98,
+      3.04
+    ],
+    "depth": [
+      10.98,
+      11.02
+    ]
+  },
+  "review": {
+    "turntable": [
+      "front",
+      "three_quarter",
+      "side",
+      "back",
+      "top"
+    ],
+    "target_camera": {
+      "pitch_deg": 76,
+      "distance": 43.3,
+      "fov_deg": 50,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "crop": 320,
+      "zoom": 2
+    }
+  }
+}

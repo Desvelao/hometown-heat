@@ -1,0 +1,3 @@
+[
+  {"id": "rc", "name": "RC car", "max_speed": 13, "reverse_speed": 5, "accel": 14.0, "brake": 24, "steer": 3.2, "grip": 8.0, "drift_grip": 2.5, "toughness": 25, "mass": 6, "size": [0.45, 0.3, 0.8], "color": "#ff9f1a", "security": 0, "blast": 5.0}
+]

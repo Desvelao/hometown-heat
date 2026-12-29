@@ -1,0 +1,41 @@
+{
+  "id": "lesson_7",
+  "crew": "academy",
+  "title": "Handbrake Turn",
+  "giver": "boss",
+  "requires": {
+    "done": [
+      "lesson_6"
+    ],
+    "respect": {
+      "academy": 6
+    }
+  },
+  "objectives": [
+    {
+      "type": "drill",
+      "skill": "handbrake_turn",
+      "amount": 2,
+      "text": "At speed, steer hard and tap {drift} to spin 180 degrees, twice"
+    },
+    {
+      "type": "race",
+      "checkpoints": 3,
+      "spacing": 50,
+      "time": "auto",
+      "need_car": true,
+      "text": "Now a short course, drifting round the corners"
+    }
+  ],
+  "fail_if": [
+    "car_destroyed",
+    "busted",
+    "wasted"
+  ],
+  "reward": {
+    "money": 600,
+    "respect": {
+      "academy": 3
+    }
+  }
+}

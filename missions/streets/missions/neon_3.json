@@ -1,0 +1,36 @@
+{
+  "id": "neon_3",
+  "crew": "neon",
+  "title": "Heat Wave",
+  "giver": "boss",
+  "requires": {
+    "done": [
+      "neon_2"
+    ]
+  },
+  "objectives": [
+    {
+      "type": "escape",
+      "stars": 3,
+      "text": "Three stars on your tail. Shake them."
+    },
+    {
+      "type": "goto",
+      "place": {
+        "crew_home": "neon"
+      },
+      "radius": 8,
+      "text": "Back to Vex"
+    }
+  ],
+  "fail_if": [
+    "busted",
+    "wasted"
+  ],
+  "reward": {
+    "money": 2000,
+    "respect": {
+      "neon": 10
+    }
+  }
+}

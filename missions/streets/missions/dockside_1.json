@@ -1,0 +1,11 @@
+{
+  "id": "dockside_1", "crew": "dockside", "title": "Fragile Goods", "giver": "boss",
+  "requires": {"done": ["wrong_number"]},
+  "objectives": [
+    {"type": "goto", "place": {"type": ["market"], "fallback": ["shop", "fuel", "road"], "pick": "far"}, "radius": 8, "need_car": true, "text": "Pick up the crates at the market"},
+    {"type": "deliver", "place": {"crew_home": "dockside"}, "min_condition": 0.9, "time": "auto", "text": "Bring the crates back. They break easily!"}
+  ],
+  "fail_if": ["car_destroyed", "busted", "wasted"],
+  "bonus": {"money": 300, "min_condition": 0.98},
+  "reward": {"money": 1200, "respect": {"dockside": 10}}
+}

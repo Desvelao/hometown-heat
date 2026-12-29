@@ -1,0 +1,396 @@
+{
+  "id": "academy_boss",
+  "speaker": {
+    "name": "Coach Nina",
+    "portrait": {
+      "initials": "CN",
+      "color": "#ffc400"
+    }
+  },
+  "nodes": {
+    "start": {
+      "lines": [
+        {
+          "text": "Rev Academy. We teach people to drive like they mean it.",
+          "mood": "happy"
+        }
+      ],
+      "choices": [
+        {
+          "text": "Start my first lesson.",
+          "if": {
+            "not_done": [
+              "lesson_1"
+            ]
+          },
+          "next": "job1"
+        },
+        {
+          "text": "Next lesson, please.",
+          "if": {
+            "not_done": [
+              "lesson_2"
+            ],
+            "done": [
+              "lesson_1"
+            ]
+          },
+          "next": "job2"
+        },
+        {
+          "text": "Next lesson, please.",
+          "if": {
+            "not_done": [
+              "lesson_3"
+            ],
+            "done": [
+              "lesson_2"
+            ]
+          },
+          "next": "job3"
+        },
+        {
+          "text": "Next lesson, please.",
+          "if": {
+            "not_done": [
+              "lesson_4"
+            ],
+            "done": [
+              "lesson_3"
+            ]
+          },
+          "next": "job4"
+        },
+        {
+          "text": "Next lesson, please.",
+          "if": {
+            "not_done": [
+              "lesson_5"
+            ],
+            "done": [
+              "lesson_4"
+            ]
+          },
+          "next": "job5"
+        },
+        {
+          "text": "Next lesson, please.",
+          "if": {
+            "not_done": [
+              "lesson_6"
+            ],
+            "done": [
+              "lesson_5"
+            ]
+          },
+          "next": "job6"
+        },
+        {
+          "text": "Next lesson, please.",
+          "if": {
+            "not_done": [
+              "lesson_7"
+            ],
+            "done": [
+              "lesson_6"
+            ]
+          },
+          "next": "job7"
+        },
+        {
+          "text": "Next lesson, please.",
+          "if": {
+            "not_done": [
+              "lesson_8"
+            ],
+            "done": [
+              "lesson_7"
+            ]
+          },
+          "next": "job8"
+        },
+        {
+          "text": "I want to graduate.",
+          "if": {
+            "not_done": [
+              "lesson_9"
+            ],
+            "done": [
+              "lesson_8"
+            ]
+          },
+          "next": "job9"
+        },
+        {
+          "text": "Just passing by.",
+          "do": [
+            {
+              "end": true
+            }
+          ]
+        }
+      ]
+    },
+    "job1": {
+      "lines": [
+        {
+          "text": "Welcome to Rev Academy. First rule: the pedal on the right makes it go. Let's start with that.",
+          "mood": "happy"
+        }
+      ],
+      "choices": [
+        {
+          "text": "I'm in.",
+          "do": [
+            {
+              "start_mission": "lesson_1"
+            },
+            {
+              "end": true
+            }
+          ]
+        },
+        {
+          "text": "Not now.",
+          "do": [
+            {
+              "end": true
+            }
+          ]
+        }
+      ]
+    },
+    "job2": {
+      "lines": [
+        {
+          "text": "Going fast is easy. Stopping is the lesson. Brake early, brake smooth.",
+          "mood": "serious"
+        }
+      ],
+      "choices": [
+        {
+          "text": "I'm in.",
+          "do": [
+            {
+              "start_mission": "lesson_2"
+            },
+            {
+              "end": true
+            }
+          ]
+        },
+        {
+          "text": "Not now.",
+          "do": [
+            {
+              "end": true
+            }
+          ]
+        }
+      ]
+    },
+    "job3": {
+      "lines": [
+        {
+          "text": "Everything has a reverse. Today you back it up without hitting the wall.",
+          "mood": "neutral"
+        }
+      ],
+      "choices": [
+        {
+          "text": "I'm in.",
+          "do": [
+            {
+              "start_mission": "lesson_3"
+            },
+            {
+              "end": true
+            }
+          ]
+        },
+        {
+          "text": "Not now.",
+          "do": [
+            {
+              "end": true
+            }
+          ]
+        }
+      ]
+    },
+    "job4": {
+      "lines": [
+        {
+          "text": "Corners: slow in, fast out. Collect every checkpoint and keep the paint on the car.",
+          "mood": "serious"
+        }
+      ],
+      "choices": [
+        {
+          "text": "I'm in.",
+          "do": [
+            {
+              "start_mission": "lesson_4"
+            },
+            {
+              "end": true
+            }
+          ]
+        },
+        {
+          "text": "Not now.",
+          "do": [
+            {
+              "end": true
+            }
+          ]
+        }
+      ]
+    },
+    "job5": {
+      "lines": [
+        {
+          "text": "The small stuff: horn, radio, phone and map. Real drivers use all of them.",
+          "mood": "happy"
+        }
+      ],
+      "choices": [
+        {
+          "text": "I'm in.",
+          "do": [
+            {
+              "start_mission": "lesson_5"
+            },
+            {
+              "end": true
+            }
+          ]
+        },
+        {
+          "text": "Not now.",
+          "do": [
+            {
+              "end": true
+            }
+          ]
+        }
+      ]
+    },
+    "job6": {
+      "lines": [
+        {
+          "text": "Now the fun part. The handbrake locks the rear wheels and the car slides. Controlled sliding.",
+          "mood": "smug"
+        }
+      ],
+      "choices": [
+        {
+          "text": "I'm in.",
+          "do": [
+            {
+              "start_mission": "lesson_6"
+            },
+            {
+              "end": true
+            }
+          ]
+        },
+        {
+          "text": "Not now.",
+          "do": [
+            {
+              "end": true
+            }
+          ]
+        }
+      ]
+    },
+    "job7": {
+      "lines": [
+        {
+          "text": "A handbrake turn: full speed, one flick, and you face the other way. Do not wreck my car.",
+          "mood": "serious"
+        }
+      ],
+      "choices": [
+        {
+          "text": "I'm in.",
+          "do": [
+            {
+              "start_mission": "lesson_7"
+            },
+            {
+              "end": true
+            }
+          ]
+        },
+        {
+          "text": "Not now.",
+          "do": [
+            {
+              "end": true
+            }
+          ]
+        }
+      ]
+    },
+    "job8": {
+      "lines": [
+        {
+          "text": "Sometimes you follow, sometimes you are followed. Learn both.",
+          "mood": "neutral"
+        }
+      ],
+      "choices": [
+        {
+          "text": "I'm in.",
+          "do": [
+            {
+              "start_mission": "lesson_8"
+            },
+            {
+              "end": true
+            }
+          ]
+        },
+        {
+          "text": "Not now.",
+          "do": [
+            {
+              "end": true
+            }
+          ]
+        }
+      ]
+    },
+    "job9": {
+      "lines": [
+        {
+          "text": "Graduation. You will get the police on your tail. Lose them and the sports car is yours.",
+          "mood": "angry"
+        }
+      ],
+      "choices": [
+        {
+          "text": "I'm in.",
+          "do": [
+            {
+              "start_mission": "lesson_9"
+            },
+            {
+              "end": true
+            }
+          ]
+        },
+        {
+          "text": "Not now.",
+          "do": [
+            {
+              "end": true
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

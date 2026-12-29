@@ -1,0 +1,181 @@
+{
+ "roads": [
+  {
+   "kind": "street",
+   "width": 10.0,
+   "points": [
+    [
+     -240.0,
+     384.0
+    ],
+    [
+     -240.0,
+     390.0
+    ]
+   ],
+   "name": "Calle del Reloj"
+  },
+  {
+   "kind": "avenue",
+   "width": 14.0,
+   "points": [
+    [
+     -120.0,
+     384.0
+    ],
+    [
+     -120.0,
+     390.0
+    ]
+   ],
+   "name": "Avenida del Faro"
+  },
+  {
+   "kind": "avenue",
+   "width": 14.0,
+   "points": [
+    [
+     -256.0,
+     390.0
+    ],
+    [
+     -240.0,
+     390.0
+    ]
+   ],
+   "name": "Paseo Mar\u00edtimo"
+  },
+  {
+   "kind": "avenue",
+   "width": 14.0,
+   "points": [
+    [
+     -240.0,
+     390.0
+    ],
+    [
+     -120.0,
+     390.0
+    ]
+   ],
+   "name": "Paseo Mar\u00edtimo"
+  },
+  {
+   "kind": "avenue",
+   "width": 14.0,
+   "points": [
+    [
+     -120.0,
+     390.0
+    ],
+    [
+     0.0,
+     390.0
+    ]
+   ],
+   "name": "Paseo Mar\u00edtimo"
+  },
+  {
+   "kind": "path",
+   "width": 12.0,
+   "points": [
+    [
+     -240.0,
+     390.0
+    ],
+    [
+     -240.0,
+     540.0
+    ]
+   ],
+   "name": "Muelle 2"
+  },
+  {
+   "kind": "path",
+   "width": 12.0,
+   "points": [
+    [
+     -60.0,
+     390.0
+    ],
+    [
+     -60.0,
+     540.0
+    ]
+   ],
+   "name": "Muelle 3"
+  }
+ ],
+ "buildings": [],
+ "ramps": [
+  {
+   "position": [
+    -60.0,
+    470.0
+   ],
+   "heading_deg": 180.0,
+   "length": 12.0,
+   "width": 7.0,
+   "height": 1.8,
+   "id": "ramp4"
+  }
+ ],
+ "areas": [
+  {
+   "kind": "water",
+   "polygon": [
+    [
+     0.0,
+     640.0
+    ],
+    [
+     0.0,
+     430.0
+    ],
+    [
+     -256.0,
+     430.0
+    ],
+    [
+     -256.0,
+     640.0
+    ]
+   ]
+  }
+ ],
+ "props": [
+  {
+   "type": "lamp",
+   "position": [
+    -222.5,
+    398.0
+   ],
+   "heading_deg": -0.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    -152.5,
+    398.0
+   ],
+   "heading_deg": -0.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    -102.5,
+    398.0
+   ],
+   "heading_deg": -0.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    -32.5,
+    398.0
+   ],
+   "heading_deg": -0.0
+  }
+ ],
+ "rails": []
+}

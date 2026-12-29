@@ -1,0 +1,70 @@
+x-dev: &dev
+  build: .
+  image: city-missions-godot
+  user: "${HOST_UID:-1000}:${HOST_GID:-1000}"
+  volumes:
+    - .:/workspace
+
+services:
+  dev:
+    <<: *dev
+    network_mode: host          # lets the container's adb reach a device or emulator on the host (Linux only)
+    environment:
+      # Build parameters (all optional; see app.properties and scripts/app_props.py)
+      - APP_VERSION_NAME
+      - APP_VERSION_CODE
+      # Release signing (see README, Release signing)
+      - GODOT_ANDROID_KEYSTORE_RELEASE_PATH
+      - GODOT_ANDROID_KEYSTORE_RELEASE_USER
+      - GODOT_ANDROID_KEYSTORE_RELEASE_PASSWORD
+    volumes:
+      - .:/workspace
+      - gradle-cache:/home/dev/.gradle   # Gradle download for the AAB build, kept between runs
+
+  # Godot editor in a window on the host's X11 display (Linux). `make editor` allows the local connection.
+  editor:
+    <<: *dev
+    environment:
+      - DISPLAY
+      - PULSE_SERVER=unix:/tmp/pulse/native # sound through the host's PulseAudio / PipeWire
+      - GAME_DATA_DIR # where the game keeps its data and looks for packs (docs/packs.md)
+      - GAME_PACKS_DIR
+    devices:
+      - /dev/dri:/dev/dri
+    volumes:
+      - .:/workspace
+      - /tmp/.X11-unix:/tmp/.X11-unix:ro
+      - ${XDG_RUNTIME_DIR:-/run/user/1000}/pulse:/tmp/pulse:ro
+    command: ["godot", "--editor", "--path", "/workspace"]
+
+  # Offline Python tool (tools/citygen): make tool ARGS="..." / make tool-test
+  tool:
+    build: ./tools/citygen
+    image: city-missions-citygen
+    user: "${HOST_UID:-1000}:${HOST_GID:-1000}"
+    working_dir: /workspace
+    environment:
+      - PYTHONPATH=/workspace/tools/citygen/src
+      - PYTHONDONTWRITEBYTECODE=1
+      - HOME=/tmp
+    volumes:
+      - .:/workspace
+    ports:
+      - "127.0.0.1:8765:8765"   # citygen editor (make citygen-edit); used only with --service-ports
+    command: ["python", "-m", "citygen", "--help"]
+
+  # Builds and serves the documentation site (mkdocs.yml): make docs, make docs-serve.
+  docs:
+    build: ./tools/docs
+    image: city-missions-docs
+    user: "${HOST_UID:-1000}:${HOST_GID:-1000}"
+    network_mode: host
+    environment:
+      - HOME=/tmp
+      - APP_NAME
+      - DOCS_SITE_URL
+    volumes:
+      - .:/workspace
+
+volumes:
+  gradle-cache:

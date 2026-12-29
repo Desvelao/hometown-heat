@@ -1,0 +1,8 @@
+[
+  {"id": "default", "name": "ROOKIE", "price": 0, "colors": {"skin": "#f1c27d", "shirt": "#ff2d55", "trousers": "#2b3a67", "hair": "#3b2417", "shoes": "#1c1c1c", "accent": "#f4f4f4"}},
+  {"id": "skater", "name": "SKATER", "price": 0, "colors": {"skin": "#c68642", "shirt": "#1e90ff", "trousers": "#6b5b45", "hair": "#151515", "shoes": "#f4f4f4", "accent": "#ffd400"}},
+  {"id": "spark", "name": "SPARK", "price": 0, "colors": {"skin": "#ffdbac", "shirt": "#7ed957", "trousers": "#3f3f46", "hair": "#c4481f", "shoes": "#1c1c1c", "accent": "#ff4fd8"}},
+  {"id": "punk", "name": "PUNK", "price": 200, "colors": {"skin": "#e0ac69", "shirt": "#26262c", "trousers": "#7a2333", "hair": "#151515", "shoes": "#1c1c1c", "accent": "#3dffd2"}},
+  {"id": "drifter", "name": "DRIFTER", "price": 400, "colors": {"skin": "#8d5524", "shirt": "#a5713f", "trousers": "#24524a", "hair": "#9a9a9a", "shoes": "#3b2417", "accent": "#d9b77a"}},
+  {"id": "boss", "name": "BOSS", "price": 600, "colors": {"skin": "#e0ac69", "shirt": "#f4f4f4", "trousers": "#1d2a4a", "hair": "#151515", "shoes": "#3b2417", "accent": "#ffc400"}}
+]

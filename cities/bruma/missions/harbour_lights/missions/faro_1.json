@@ -1,0 +1,34 @@
+{
+  "id": "faro_1",
+  "crew": "faro",
+  "title": "Last Orders",
+  "giver": "boss",
+  "objectives": [
+    {
+      "type": "get_car",
+      "class": "van",
+      "place": {
+        "anchor": "docks"
+      },
+      "text": "Fetch Nora's van from the fish market"
+    },
+    {
+      "type": "deliver",
+      "place": {
+        "crew_home": "faro"
+      },
+      "min_condition": 0.6,
+      "text": "Drive the order back to the bar"
+    }
+  ],
+  "fail_if": [
+    "wasted",
+    "busted"
+  ],
+  "reward": {
+    "money": 600,
+    "respect": {
+      "faro": 10
+    }
+  }
+}

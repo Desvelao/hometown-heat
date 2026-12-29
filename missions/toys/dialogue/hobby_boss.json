@@ -1,0 +1,273 @@
+{
+  "id": "hobby_boss",
+  "speaker": {
+    "name": "Gus",
+    "portrait": {
+      "initials": "GU",
+      "color": "#ff9f1a"
+    }
+  },
+  "nodes": {
+    "start": {
+      "lines": [
+        {
+          "text": "Welcome to the hobby shop! Batteries, props and the odd explosive hobby.",
+          "mood": "happy"
+        }
+      ],
+      "choices": [
+        {
+          "text": "Next job: Toy Cars.",
+          "if": {
+            "not_done": [
+              "toy_1"
+            ]
+          },
+          "next": "job1"
+        },
+        {
+          "text": "Next job: Special Delivery.",
+          "if": {
+            "not_done": [
+              "toy_2"
+            ],
+            "done": [
+              "toy_1"
+            ]
+          },
+          "next": "job2"
+        },
+        {
+          "text": "Next job: Remote Demolition.",
+          "if": {
+            "not_done": [
+              "toy_3"
+            ],
+            "done": [
+              "toy_2"
+            ]
+          },
+          "next": "job3"
+        },
+        {
+          "text": "Next job: Eye in the Sky.",
+          "if": {
+            "not_done": [
+              "toy_4"
+            ],
+            "done": [
+              "toy_3"
+            ]
+          },
+          "next": "job4"
+        },
+        {
+          "text": "Next job: Watched Rooftops.",
+          "if": {
+            "not_done": [
+              "toy_5"
+            ],
+            "done": [
+              "toy_4"
+            ]
+          },
+          "next": "job5"
+        },
+        {
+          "text": "Next job: Hot Zone.",
+          "if": {
+            "not_done": [
+              "toy_6"
+            ],
+            "done": [
+              "toy_5"
+            ]
+          },
+          "next": "job6"
+        },
+        {
+          "text": "Just looking.",
+          "do": [
+            {
+              "end": true
+            }
+          ]
+        }
+      ]
+    },
+    "job1": {
+      "lines": [
+        {
+          "text": "Racing first. The signal reaches about ninety metres, so keep close. If you leave the range, the toy dies.",
+          "mood": "happy"
+        }
+      ],
+      "choices": [
+        {
+          "text": "I'm in.",
+          "do": [
+            {
+              "start_mission": "toy_1"
+            },
+            {
+              "end": true
+            }
+          ]
+        },
+        {
+          "text": "Not now.",
+          "do": [
+            {
+              "end": true
+            }
+          ]
+        }
+      ]
+    },
+    "job2": {
+      "lines": [
+        {
+          "text": "Parcels now. A customer wants this one sent down the street and brought back, no hands.",
+          "mood": "happy"
+        }
+      ],
+      "choices": [
+        {
+          "text": "I'm in.",
+          "do": [
+            {
+              "start_mission": "toy_2"
+            },
+            {
+              "end": true
+            }
+          ]
+        },
+        {
+          "text": "Not now.",
+          "do": [
+            {
+              "end": true
+            }
+          ]
+        }
+      ]
+    },
+    "job3": {
+      "lines": [
+        {
+          "text": "A rival parked his car right outside my shop. The RC car has a little surprise inside. Blow it where it counts.",
+          "mood": "smug"
+        }
+      ],
+      "choices": [
+        {
+          "text": "I'm in.",
+          "do": [
+            {
+              "start_mission": "toy_3"
+            },
+            {
+              "end": true
+            }
+          ]
+        },
+        {
+          "text": "Not now.",
+          "do": [
+            {
+              "end": true
+            }
+          ]
+        }
+      ]
+    },
+    "job4": {
+      "lines": [
+        {
+          "text": "The drone is new. Fly above five metres over each spot and hold it there. Let go of up and it sinks.",
+          "mood": "happy"
+        }
+      ],
+      "choices": [
+        {
+          "text": "I'm in.",
+          "do": [
+            {
+              "start_mission": "toy_4"
+            },
+            {
+              "end": true
+            }
+          ]
+        },
+        {
+          "text": "Not now.",
+          "do": [
+            {
+              "end": true
+            }
+          ]
+        }
+      ]
+    },
+    "job5": {
+      "lines": [
+        {
+          "text": "Some people watch the roofs. Keep the drone high, or they will shoot it down.",
+          "mood": "happy"
+        }
+      ],
+      "choices": [
+        {
+          "text": "I'm in.",
+          "do": [
+            {
+              "start_mission": "toy_5"
+            },
+            {
+              "end": true
+            }
+          ]
+        },
+        {
+          "text": "Not now.",
+          "do": [
+            {
+              "end": true
+            }
+          ]
+        }
+      ]
+    },
+    "job6": {
+      "lines": [
+        {
+          "text": "A gang's guards. The RC car and its surprise will do. Your own body stays put, so stay out of sight.",
+          "mood": "smug"
+        }
+      ],
+      "choices": [
+        {
+          "text": "I'm in.",
+          "do": [
+            {
+              "start_mission": "toy_6"
+            },
+            {
+              "end": true
+            }
+          ]
+        },
+        {
+          "text": "Not now.",
+          "do": [
+            {
+              "end": true
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

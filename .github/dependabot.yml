@@ -1,0 +1,15 @@
+# Weekly update pull requests for the pinned actions, base images and Python packages.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+  - package-ecosystem: docker
+    directories: ["/", "/tools/citygen", "/tools/modelkit"]
+    schedule:
+      interval: weekly
+  - package-ecosystem: pip
+    directory: /tools/citygen
+    schedule:
+      interval: weekly

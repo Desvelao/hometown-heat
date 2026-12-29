@@ -1,0 +1,42 @@
+{
+  "id": "lesson_2",
+  "crew": "academy",
+  "title": "Brakes",
+  "giver": "boss",
+  "requires": {
+    "done": [
+      "lesson_1"
+    ]
+  },
+  "objectives": [
+    {
+      "type": "drill",
+      "skill": "brake_stop",
+      "amount": 15,
+      "text": "Speed up, then hold {brake} to stop dead"
+    },
+    {
+      "type": "wait",
+      "place": {
+        "road": {
+          "min": 60,
+          "max": 120
+        }
+      },
+      "seconds": 2,
+      "radius": 4,
+      "text": "Park on the mark and hold still"
+    }
+  ],
+  "fail_if": [
+    "car_destroyed",
+    "busted",
+    "wasted"
+  ],
+  "reward": {
+    "money": 300,
+    "respect": {
+      "academy": 3
+    }
+  }
+}

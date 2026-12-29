@@ -1,0 +1,12 @@
+{
+  "head_radius": 0.28,
+  "head_z": 1.4,
+  "shoulder_x": 0.34,
+  "shoulder_z": 1.03,
+  "hand_x": 0.51,
+  "hand_z": 0.55,
+  "leg_x": 0.13,
+  "hip_z": 0.6,
+  "knee_z": 0.34,
+  "torso_radius": 0.29
+}

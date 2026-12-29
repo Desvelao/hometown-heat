@@ -1,0 +1,161 @@
+{
+ "roads": [
+  {
+   "kind": "street",
+   "width": 10.0,
+   "points": [
+    [
+     300.0,
+     384.0
+    ],
+    [
+     300.0,
+     390.0
+    ]
+   ],
+   "name": "Ribera Este"
+  },
+  {
+   "kind": "avenue",
+   "width": 14.0,
+   "points": [
+    [
+     440.0,
+     384.0
+    ],
+    [
+     440.0,
+     390.0
+    ]
+   ],
+   "name": "Avenida de las Gr\u00faas"
+  },
+  {
+   "kind": "avenue",
+   "width": 14.0,
+   "points": [
+    [
+     256.0,
+     390.0
+    ],
+    [
+     300.0,
+     390.0
+    ]
+   ],
+   "name": "Paseo Mar\u00edtimo",
+   "bridge": true
+  },
+  {
+   "kind": "avenue",
+   "width": 14.0,
+   "points": [
+    [
+     300.0,
+     390.0
+    ],
+    [
+     440.0,
+     390.0
+    ]
+   ],
+   "name": "Paseo Mar\u00edtimo"
+  },
+  {
+   "kind": "avenue",
+   "width": 14.0,
+   "points": [
+    [
+     440.0,
+     390.0
+    ],
+    [
+     512.0,
+     390.0
+    ]
+   ],
+   "name": "Paseo Mar\u00edtimo"
+  }
+ ],
+ "buildings": [],
+ "ramps": [],
+ "areas": [
+  {
+   "kind": "water",
+   "polygon": [
+    [
+     512.0,
+     640.0
+    ],
+    [
+     512.0,
+     430.0
+    ],
+    [
+     256.0,
+     430.0
+    ],
+    [
+     256.0,
+     640.0
+    ]
+   ]
+  },
+  {
+   "kind": "water",
+   "polygon": [
+    [
+     275.0,
+     430.0
+    ],
+    [
+     275.0,
+     384.0
+    ],
+    [
+     256.0,
+     384.0
+    ],
+    [
+     256.0,
+     430.0
+    ]
+   ]
+  }
+ ],
+ "props": [
+  {
+   "type": "lamp",
+   "position": [
+    287.5,
+    398.0
+   ],
+   "heading_deg": -0.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    317.5,
+    398.0
+   ],
+   "heading_deg": -0.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    387.5,
+    398.0
+   ],
+   "heading_deg": -0.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    457.5,
+    398.0
+   ],
+   "heading_deg": -0.0
+  }
+ ],
+ "rails": []
+}

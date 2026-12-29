@@ -1,0 +1,51 @@
+# Godot
+.godot/
+# compiled from i18n/ui.csv by the import
+i18n/*.translation
+android/
+export_credentials.cfg
+
+# Build outputs (make dev / release)
+dist/
+build/
+
+# Signing (never commit)
+*.keystore
+*.jks
+keystore.env
+
+# Content packs: local only (personal content and real maps), and the tests of what is in them
+packs/
+tests/unit/test_local_*
+tests/integration/test_local_*
+tools/citygen/tests/test_local_*
+
+# citygen download cache and intermediate data (rebuilt by `citygen build`)
+cities/*/source/
+cities/_downloads/
+
+# Editor trash: copies of what the citygen editor deleted from a mission pack
+missions/**/.trash/
+cities/*/missions/**/.trash/
+cities/.trash/
+
+# Python tool
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Editors and OS
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.log
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
+.claude/settings.local.json

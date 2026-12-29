@@ -1,0 +1,75 @@
+{
+  "output": "models/comic3d/sedan.glb",
+  "forward": "-Z",
+  "slots": [
+    {
+      "name": "paint",
+      "preview": "#4d8fd6"
+    },
+    {
+      "name": "cabin",
+      "preview": "#396ba0"
+    },
+    {
+      "name": "glass",
+      "preview": "#5fd3ff"
+    },
+    {
+      "name": "tyre",
+      "preview": "#1c1c1c"
+    },
+    {
+      "name": "lamp",
+      "preview": "#fff6c8"
+    },
+    {
+      "name": "trim",
+      "preview": "#3a3d44"
+    },
+    {
+      "name": "accent",
+      "preview": "#f4f4f4"
+    },
+    {
+      "name": "tail",
+      "preview": "#ff2d55"
+    }
+  ],
+  "budgets": {
+    "max_triangles": 800,
+    "max_surfaces": 1,
+    "floor_tolerance": 0.02,
+    "width": [
+      1.83,
+      1.87
+    ],
+    "height": [
+      1.43,
+      1.49
+    ],
+    "depth": [
+      4.58,
+      4.619999999999999
+    ]
+  },
+  "review": {
+    "turntable": [
+      "front",
+      "three_quarter",
+      "side",
+      "back",
+      "top"
+    ],
+    "target_camera": {
+      "pitch_deg": 76,
+      "distance": 43.3,
+      "fov_deg": 50,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "crop": 200,
+      "zoom": 2
+    }
+  }
+}

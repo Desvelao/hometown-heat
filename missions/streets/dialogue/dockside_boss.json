@@ -1,0 +1,198 @@
+{
+  "id": "dockside_boss",
+  "speaker": {
+    "name": "Big Tano",
+    "portrait": {
+      "initials": "BT",
+      "color": "#2ec4b6"
+    }
+  },
+  "nodes": {
+    "start": {
+      "lines": [
+        {
+          "text": "Dockside Union. We move things. Quietly.",
+          "mood": "serious"
+        },
+        {
+          "text": "You look like someone who can carry a box without dropping it.",
+          "mood": "neutral"
+        }
+      ],
+      "choices": [
+        {
+          "text": "Got work for me?",
+          "if": {
+            "not_done": [
+              "dockside_1"
+            ],
+            "done": [
+              "wrong_number"
+            ]
+          },
+          "next": "job1"
+        },
+        {
+          "text": "Anything else?",
+          "if": {
+            "not_done": [
+              "dockside_2"
+            ],
+            "done": [
+              "dockside_1"
+            ]
+          },
+          "next": "job2"
+        },
+        {
+          "text": "Got anything bigger?",
+          "if": {
+            "not_done": [
+              "dockside_3"
+            ],
+            "done": [
+              "dockside_2"
+            ]
+          },
+          "next": "job3"
+        },
+        {
+          "text": "One last thing?",
+          "if": {
+            "not_done": [
+              "dockside_4"
+            ],
+            "done": [
+              "dockside_3"
+            ]
+          },
+          "next": "job4"
+        },
+        {
+          "text": "Just passing by.",
+          "do": [
+            {
+              "end": true
+            }
+          ]
+        }
+      ]
+    },
+    "job1": {
+      "lines": [
+        {
+          "text": "Crates at the market. Fragile. Get them here fast and in one piece.",
+          "mood": "serious"
+        }
+      ],
+      "choices": [
+        {
+          "text": "I'm in.",
+          "do": [
+            {
+              "start_mission": "dockside_1"
+            },
+            {
+              "end": true
+            }
+          ]
+        },
+        {
+          "text": "Not now.",
+          "do": [
+            {
+              "end": true
+            }
+          ]
+        }
+      ]
+    },
+    "job2": {
+      "lines": [
+        {
+          "text": "A van keeps sniffing round my business. Follow it. Don't let it see you, don't lose it.",
+          "mood": "angry"
+        }
+      ],
+      "choices": [
+        {
+          "text": "I'm in.",
+          "do": [
+            {
+              "start_mission": "dockside_2"
+            },
+            {
+              "end": true
+            }
+          ]
+        },
+        {
+          "text": "Not now.",
+          "do": [
+            {
+              "end": true
+            }
+          ]
+        }
+      ]
+    },
+    "job3": {
+      "lines": [
+        {
+          "text": "This van's cargo is... lively. Drive like you're carrying eggs. Explosive eggs.",
+          "mood": "smug"
+        }
+      ],
+      "choices": [
+        {
+          "text": "I'm in.",
+          "do": [
+            {
+              "start_mission": "dockside_3"
+            },
+            {
+              "end": true
+            }
+          ]
+        },
+        {
+          "text": "Not now.",
+          "do": [
+            {
+              "end": true
+            }
+          ]
+        }
+      ]
+    },
+    "job4": {
+      "lines": [
+        {
+          "text": "Rosa's people will hit the market van tonight. Hold them off until help comes.",
+          "mood": "angry"
+        }
+      ],
+      "choices": [
+        {
+          "text": "I'm in.",
+          "do": [
+            {
+              "start_mission": "dockside_4"
+            },
+            {
+              "end": true
+            }
+          ]
+        },
+        {
+          "text": "Not now.",
+          "do": [
+            {
+              "end": true
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

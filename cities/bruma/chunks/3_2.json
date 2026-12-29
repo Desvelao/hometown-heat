@@ -1,0 +1,1376 @@
+{
+ "roads": [
+  {
+   "kind": "street",
+   "width": 10.0,
+   "points": [
+    [
+     40.0,
+     -128.0
+    ],
+    [
+     40.0,
+     -100.0
+    ]
+   ],
+   "name": "Calle Mayor"
+  },
+  {
+   "kind": "street",
+   "width": 10.0,
+   "points": [
+    [
+     40.0,
+     -100.0
+    ],
+    [
+     40.0,
+     0.0
+    ]
+   ],
+   "name": "Calle Mayor"
+  },
+  {
+   "kind": "street",
+   "width": 10.0,
+   "points": [
+    [
+     40.0,
+     0.0
+    ],
+    [
+     40.0,
+     100.0
+    ]
+   ],
+   "name": "Calle Mayor"
+  },
+  {
+   "kind": "street",
+   "width": 10.0,
+   "points": [
+    [
+     40.0,
+     100.0
+    ],
+    [
+     40.0,
+     128.0
+    ]
+   ],
+   "name": "Calle Mayor"
+  },
+  {
+   "kind": "street",
+   "width": 10.0,
+   "points": [
+    [
+     200.0,
+     -128.0
+    ],
+    [
+     200.0,
+     -100.0
+    ]
+   ],
+   "name": "Ribera Oeste"
+  },
+  {
+   "kind": "street",
+   "width": 10.0,
+   "points": [
+    [
+     200.0,
+     -100.0
+    ],
+    [
+     200.0,
+     0.0
+    ]
+   ],
+   "name": "Ribera Oeste"
+  },
+  {
+   "kind": "street",
+   "width": 10.0,
+   "points": [
+    [
+     200.0,
+     0.0
+    ],
+    [
+     200.0,
+     100.0
+    ]
+   ],
+   "name": "Ribera Oeste"
+  },
+  {
+   "kind": "street",
+   "width": 10.0,
+   "points": [
+    [
+     200.0,
+     100.0
+    ],
+    [
+     200.0,
+     128.0
+    ]
+   ],
+   "name": "Ribera Oeste"
+  },
+  {
+   "kind": "street",
+   "width": 10.0,
+   "points": [
+    [
+     0.0,
+     -100.0
+    ],
+    [
+     40.0,
+     -100.0
+    ]
+   ],
+   "name": "Calle Imprenta"
+  },
+  {
+   "kind": "street",
+   "width": 10.0,
+   "points": [
+    [
+     40.0,
+     -100.0
+    ],
+    [
+     200.0,
+     -100.0
+    ]
+   ],
+   "name": "Calle Imprenta"
+  },
+  {
+   "kind": "avenue",
+   "width": 14.0,
+   "points": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     40.0,
+     0.0
+    ]
+   ],
+   "name": "Gran V\u00eda de la Bruma"
+  },
+  {
+   "kind": "avenue",
+   "width": 14.0,
+   "points": [
+    [
+     40.0,
+     0.0
+    ],
+    [
+     200.0,
+     0.0
+    ]
+   ],
+   "name": "Gran V\u00eda de la Bruma"
+  },
+  {
+   "kind": "avenue",
+   "width": 14.0,
+   "points": [
+    [
+     200.0,
+     0.0
+    ],
+    [
+     256.0,
+     0.0
+    ]
+   ],
+   "name": "Gran V\u00eda de la Bruma",
+   "bridge": true
+  },
+  {
+   "kind": "street",
+   "width": 10.0,
+   "points": [
+    [
+     0.0,
+     100.0
+    ],
+    [
+     40.0,
+     100.0
+    ]
+   ],
+   "name": "Calle del Pozo"
+  },
+  {
+   "kind": "street",
+   "width": 10.0,
+   "points": [
+    [
+     40.0,
+     100.0
+    ],
+    [
+     200.0,
+     100.0
+    ]
+   ],
+   "name": "Calle del Pozo"
+  }
+ ],
+ "buildings": [
+  {
+   "kind": "commercial",
+   "height": 26.7,
+   "footprint": [
+    [
+     -2.0,
+     -91.0
+    ],
+    [
+     31.0,
+     -91.0
+    ],
+    [
+     31.0,
+     -53.0
+    ],
+    [
+     -2.0,
+     -53.0
+    ]
+   ]
+  },
+  {
+   "kind": "office",
+   "height": 21.3,
+   "footprint": [
+    [
+     -2.0,
+     -49.0
+    ],
+    [
+     31.0,
+     -49.0
+    ],
+    [
+     31.0,
+     -11.0
+    ],
+    [
+     -2.0,
+     -11.0
+    ]
+   ]
+  },
+  {
+   "kind": "office",
+   "height": 16.8,
+   "footprint": [
+    [
+     -2.0,
+     11.0
+    ],
+    [
+     31.0,
+     11.0
+    ],
+    [
+     31.0,
+     49.0
+    ],
+    [
+     -2.0,
+     49.0
+    ]
+   ]
+  },
+  {
+   "kind": "office",
+   "height": 27.3,
+   "footprint": [
+    [
+     -2.0,
+     53.0
+    ],
+    [
+     31.0,
+     53.0
+    ],
+    [
+     31.0,
+     91.0
+    ],
+    [
+     -2.0,
+     91.0
+    ]
+   ]
+  },
+  {
+   "kind": "office",
+   "height": 15.0,
+   "footprint": [
+    [
+     49.0,
+     -91.0
+    ],
+    [
+     82.5,
+     -91.0
+    ],
+    [
+     82.5,
+     -53.0
+    ],
+    [
+     49.0,
+     -53.0
+    ]
+   ]
+  },
+  {
+   "kind": "commercial",
+   "height": 23.0,
+   "footprint": [
+    [
+     86.5,
+     -91.0
+    ],
+    [
+     118.0,
+     -91.0
+    ],
+    [
+     118.0,
+     -53.0
+    ],
+    [
+     86.5,
+     -53.0
+    ]
+   ]
+  },
+  {
+   "kind": "commercial",
+   "height": 17.3,
+   "footprint": [
+    [
+     122.0,
+     -91.0
+    ],
+    [
+     153.5,
+     -91.0
+    ],
+    [
+     153.5,
+     -53.0
+    ],
+    [
+     122.0,
+     -53.0
+    ]
+   ]
+  },
+  {
+   "kind": "office",
+   "height": 25.5,
+   "footprint": [
+    [
+     157.5,
+     -91.0
+    ],
+    [
+     191.0,
+     -91.0
+    ],
+    [
+     191.0,
+     -53.0
+    ],
+    [
+     157.5,
+     -53.0
+    ]
+   ]
+  },
+  {
+   "kind": "office",
+   "height": 24.7,
+   "footprint": [
+    [
+     49.0,
+     -49.0
+    ],
+    [
+     82.5,
+     -49.0
+    ],
+    [
+     82.5,
+     -11.0
+    ],
+    [
+     49.0,
+     -11.0
+    ]
+   ]
+  },
+  {
+   "kind": "commercial",
+   "height": 25.5,
+   "footprint": [
+    [
+     86.5,
+     -49.0
+    ],
+    [
+     118.0,
+     -49.0
+    ],
+    [
+     118.0,
+     -11.0
+    ],
+    [
+     86.5,
+     -11.0
+    ]
+   ]
+  },
+  {
+   "kind": "commercial",
+   "height": 23.2,
+   "footprint": [
+    [
+     122.0,
+     -49.0
+    ],
+    [
+     153.5,
+     -49.0
+    ],
+    [
+     153.5,
+     -11.0
+    ],
+    [
+     122.0,
+     -11.0
+    ]
+   ]
+  },
+  {
+   "kind": "office",
+   "height": 14.9,
+   "footprint": [
+    [
+     157.5,
+     -49.0
+    ],
+    [
+     191.0,
+     -49.0
+    ],
+    [
+     191.0,
+     -11.0
+    ],
+    [
+     157.5,
+     -11.0
+    ]
+   ]
+  },
+  {
+   "kind": "office",
+   "height": 23.8,
+   "footprint": [
+    [
+     49.0,
+     11.0
+    ],
+    [
+     82.5,
+     11.0
+    ],
+    [
+     82.5,
+     49.0
+    ],
+    [
+     49.0,
+     49.0
+    ]
+   ]
+  },
+  {
+   "kind": "office",
+   "height": 15.8,
+   "footprint": [
+    [
+     86.5,
+     11.0
+    ],
+    [
+     118.0,
+     11.0
+    ],
+    [
+     118.0,
+     49.0
+    ],
+    [
+     86.5,
+     49.0
+    ]
+   ]
+  },
+  {
+   "kind": "commercial",
+   "height": 27.8,
+   "footprint": [
+    [
+     122.0,
+     11.0
+    ],
+    [
+     153.5,
+     11.0
+    ],
+    [
+     153.5,
+     49.0
+    ],
+    [
+     122.0,
+     49.0
+    ]
+   ]
+  },
+  {
+   "kind": "office",
+   "height": 17.4,
+   "footprint": [
+    [
+     157.5,
+     11.0
+    ],
+    [
+     191.0,
+     11.0
+    ],
+    [
+     191.0,
+     49.0
+    ],
+    [
+     157.5,
+     49.0
+    ]
+   ]
+  },
+  {
+   "kind": "office",
+   "height": 15.3,
+   "footprint": [
+    [
+     49.0,
+     53.0
+    ],
+    [
+     82.5,
+     53.0
+    ],
+    [
+     82.5,
+     91.0
+    ],
+    [
+     49.0,
+     91.0
+    ]
+   ]
+  },
+  {
+   "kind": "office",
+   "height": 19.9,
+   "footprint": [
+    [
+     86.5,
+     53.0
+    ],
+    [
+     118.0,
+     53.0
+    ],
+    [
+     118.0,
+     91.0
+    ],
+    [
+     86.5,
+     91.0
+    ]
+   ]
+  },
+  {
+   "kind": "commercial",
+   "height": 22.6,
+   "footprint": [
+    [
+     122.0,
+     53.0
+    ],
+    [
+     153.5,
+     53.0
+    ],
+    [
+     153.5,
+     91.0
+    ],
+    [
+     122.0,
+     91.0
+    ]
+   ]
+  },
+  {
+   "kind": "office",
+   "height": 20.5,
+   "footprint": [
+    [
+     157.5,
+     53.0
+    ],
+    [
+     191.0,
+     53.0
+    ],
+    [
+     191.0,
+     91.0
+    ],
+    [
+     157.5,
+     91.0
+    ]
+   ]
+  }
+ ],
+ "ramps": [],
+ "areas": [
+  {
+   "kind": "water",
+   "polygon": [
+    [
+     225.0,
+     128.0
+    ],
+    [
+     256.0,
+     128.0
+    ],
+    [
+     256.0,
+     -128.0
+    ],
+    [
+     225.0,
+     -128.0
+    ]
+   ]
+  },
+  {
+   "kind": "park",
+   "polygon": [
+    [
+     30.0,
+     110.0
+    ],
+    [
+     0.0,
+     110.0
+    ],
+    [
+     0.0,
+     128.0
+    ],
+    [
+     30.0,
+     128.0
+    ]
+   ]
+  },
+  {
+   "kind": "park",
+   "polygon": [
+    [
+     50.0,
+     -110.0
+    ],
+    [
+     190.0,
+     -110.0
+    ],
+    [
+     190.0,
+     -128.0
+    ],
+    [
+     50.0,
+     -128.0
+    ]
+   ]
+  }
+ ],
+ "props": [
+  {
+   "type": "tree",
+   "position": [
+    4.26,
+    124.46
+   ],
+   "size": 1.09
+  },
+  {
+   "type": "tree",
+   "position": [
+    24.08,
+    122.07
+   ],
+   "size": 0.89
+  },
+  {
+   "type": "tree",
+   "position": [
+    7.6,
+    120.97
+   ],
+   "size": 0.86
+  },
+  {
+   "type": "tree",
+   "position": [
+    91.29,
+    -113.85
+   ],
+   "size": 1.05
+  },
+  {
+   "type": "tree",
+   "position": [
+    143.14,
+    -114.1
+   ],
+   "size": 0.87
+  },
+  {
+   "type": "tree",
+   "position": [
+    105.07,
+    -118.15
+   ],
+   "size": 1.24
+  },
+  {
+   "type": "tree",
+   "position": [
+    67.32,
+    -112.86
+   ],
+   "size": 0.9
+  },
+  {
+   "type": "tree",
+   "position": [
+    99.93,
+    -124.27
+   ],
+   "size": 1.21
+  },
+  {
+   "type": "tree",
+   "position": [
+    102.18,
+    -116.44
+   ],
+   "size": 0.9
+  },
+  {
+   "type": "tree",
+   "position": [
+    58.76,
+    -116.39
+   ],
+   "size": 0.93
+  },
+  {
+   "type": "tree",
+   "position": [
+    154.62,
+    -118.12
+   ],
+   "size": 0.97
+  },
+  {
+   "type": "tree",
+   "position": [
+    88.12,
+    -113.38
+   ],
+   "size": 1.11
+  },
+  {
+   "type": "tree",
+   "position": [
+    138.76,
+    -114.54
+   ],
+   "size": 0.81
+  },
+  {
+   "type": "tree",
+   "position": [
+    75.61,
+    -125.79
+   ],
+   "size": 1.17
+  },
+  {
+   "type": "tree",
+   "position": [
+    187.24,
+    -119.32
+   ],
+   "size": 1.29
+  },
+  {
+   "type": "tree",
+   "position": [
+    82.39,
+    -125.32
+   ],
+   "size": 1.13
+  },
+  {
+   "type": "tree",
+   "position": [
+    116.47,
+    -124.47
+   ],
+   "size": 1.22
+  },
+  {
+   "type": "tree",
+   "position": [
+    131.65,
+    -115.59
+   ],
+   "size": 0.99
+  },
+  {
+   "type": "tree",
+   "position": [
+    158.89,
+    -114.34
+   ],
+   "size": 0.85
+  },
+  {
+   "type": "tree",
+   "position": [
+    109.33,
+    -124.37
+   ],
+   "size": 1.0
+  },
+  {
+   "type": "tree",
+   "position": [
+    122.96,
+    -115.96
+   ],
+   "size": 0.85
+  },
+  {
+   "type": "tree",
+   "position": [
+    182.03,
+    -111.96
+   ],
+   "size": 1.04
+  },
+  {
+   "type": "tree",
+   "position": [
+    136.85,
+    -124.04
+   ],
+   "size": 0.88
+  },
+  {
+   "type": "tree",
+   "position": [
+    168.49,
+    -123.66
+   ],
+   "size": 0.89
+  },
+  {
+   "type": "tree",
+   "position": [
+    156.9,
+    -127.6
+   ],
+   "size": 1.03
+  },
+  {
+   "type": "tree",
+   "position": [
+    152.69,
+    -127.79
+   ],
+   "size": 1.06
+  },
+  {
+   "type": "tree",
+   "position": [
+    118.86,
+    -113.47
+   ],
+   "size": 1.26
+  },
+  {
+   "type": "tree",
+   "position": [
+    88.5,
+    -124.75
+   ],
+   "size": 0.87
+  },
+  {
+   "type": "tree",
+   "position": [
+    72.57,
+    -115.09
+   ],
+   "size": 1.14
+  },
+  {
+   "type": "lamp",
+   "position": [
+    34.0,
+    -112.5
+   ],
+   "heading_deg": -90.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    34.0,
+    -82.5
+   ],
+   "heading_deg": -90.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    46.0,
+    -47.5
+   ],
+   "heading_deg": 90.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    34.0,
+    -12.5
+   ],
+   "heading_deg": -90.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    34.0,
+    17.5
+   ],
+   "heading_deg": -90.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    46.0,
+    52.5
+   ],
+   "heading_deg": 90.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    34.0,
+    87.5
+   ],
+   "heading_deg": -90.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    34.0,
+    117.5
+   ],
+   "heading_deg": -90.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    194.0,
+    -112.5
+   ],
+   "heading_deg": -90.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    194.0,
+    -82.5
+   ],
+   "heading_deg": -90.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    206.0,
+    -47.5
+   ],
+   "heading_deg": 90.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    194.0,
+    -12.5
+   ],
+   "heading_deg": -90.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    194.0,
+    17.5
+   ],
+   "heading_deg": -90.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    206.0,
+    52.5
+   ],
+   "heading_deg": 90.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    194.0,
+    87.5
+   ],
+   "heading_deg": -90.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    194.0,
+    117.5
+   ],
+   "heading_deg": -90.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    2.5,
+    -106.0
+   ],
+   "heading_deg": 180.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    57.5,
+    -94.0
+   ],
+   "heading_deg": -0.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    92.5,
+    -106.0
+   ],
+   "heading_deg": 180.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    127.5,
+    -94.0
+   ],
+   "heading_deg": -0.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    162.5,
+    -106.0
+   ],
+   "heading_deg": 180.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    2.5,
+    -8.0
+   ],
+   "heading_deg": 180.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    57.5,
+    8.0
+   ],
+   "heading_deg": -0.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    92.5,
+    -8.0
+   ],
+   "heading_deg": 180.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    127.5,
+    8.0
+   ],
+   "heading_deg": -0.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    162.5,
+    -8.0
+   ],
+   "heading_deg": 180.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    217.5,
+    8.0
+   ],
+   "heading_deg": -0.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    252.5,
+    -8.0
+   ],
+   "heading_deg": 180.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    2.5,
+    94.0
+   ],
+   "heading_deg": 180.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    57.5,
+    106.0
+   ],
+   "heading_deg": -0.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    92.5,
+    94.0
+   ],
+   "heading_deg": 180.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    127.5,
+    106.0
+   ],
+   "heading_deg": -0.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    162.5,
+    94.0
+   ],
+   "heading_deg": 180.0
+  },
+  {
+   "type": "awning",
+   "position": [
+    14.5,
+    -10.95
+   ],
+   "heading_deg": 180.0,
+   "width": 3.0,
+   "label": "TOOLS",
+   "color": "#2ec4b6"
+  },
+  {
+   "type": "awning",
+   "position": [
+    137.75,
+    -91.05
+   ],
+   "heading_deg": 0.0,
+   "width": 3.9,
+   "label": "FRUIT",
+   "color": "#ff7a3d"
+  },
+  {
+   "type": "awning",
+   "position": [
+    102.25,
+    -10.95
+   ],
+   "heading_deg": 180.0,
+   "width": 3.5,
+   "label": "BIKES",
+   "color": "#8f5cff"
+  },
+  {
+   "type": "awning",
+   "position": [
+    137.75,
+    10.95
+   ],
+   "heading_deg": 0.0,
+   "width": 4.0,
+   "label": "TOOLS",
+   "color": "#ff2d55"
+  },
+  {
+   "type": "awning",
+   "position": [
+    102.25,
+    91.05
+   ],
+   "heading_deg": 180.0,
+   "width": 4.4,
+   "label": "BUTCHER",
+   "color": "#ff7a3d"
+  },
+  {
+   "type": "awning",
+   "position": [
+    137.75,
+    91.05
+   ],
+   "heading_deg": 180.0,
+   "width": 4.1,
+   "label": "BAR",
+   "color": "#2ec4b6"
+  },
+  {
+   "type": "awning",
+   "position": [
+    102.25,
+    108.95
+   ],
+   "heading_deg": 0.0,
+   "width": 4.5,
+   "label": "BUTCHER",
+   "color": "#1e90ff"
+  },
+  {
+   "type": "awning",
+   "position": [
+    174.25,
+    108.95
+   ],
+   "heading_deg": 0.0,
+   "width": 3.8,
+   "label": "BOOKS",
+   "color": "#ff2d55"
+  },
+  {
+   "type": "crossing",
+   "position": [
+    48.0,
+    0.0
+   ],
+   "heading_deg": 90.0,
+   "width": 14.0
+  },
+  {
+   "type": "crossing",
+   "position": [
+    32.0,
+    0.0
+   ],
+   "heading_deg": 90.0,
+   "width": 14.0
+  },
+  {
+   "type": "crossing",
+   "position": [
+    40.0,
+    10.0
+   ],
+   "heading_deg": 0.0,
+   "width": 10.0
+  },
+  {
+   "type": "crossing",
+   "position": [
+    40.0,
+    -10.0
+   ],
+   "heading_deg": 0.0,
+   "width": 10.0
+  }
+ ],
+ "rails": [
+  {
+   "id": "tram1",
+   "kind": "tram",
+   "points": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     256.0,
+     0.0
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "lesson_6",
+  "crew": "academy",
+  "title": "Handbrake Drift",
+  "giver": "boss",
+  "requires": {
+    "done": [
+      "lesson_5"
+    ],
+    "respect": {
+      "academy": 3
+    }
+  },
+  "objectives": [
+    {
+      "type": "stunt",
+      "amount": 60,
+      "unit": "metres",
+      "text": "Hold {drift} in a turn to slide: drift 60 m"
+    },
+    {
+      "type": "stunt",
+      "amount": 4,
+      "unit": "seconds",
+      "text": "Now keep it sliding for 4 seconds"
+    }
+  ],
+  "fail_if": [
+    "car_destroyed",
+    "busted",
+    "wasted"
+  ],
+  "reward": {
+    "money": 500,
+    "respect": {
+      "academy": 3
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "lesson_1",
+  "crew": "academy",
+  "title": "Gas and Steering",
+  "giver": "boss",
+  "requires": {},
+  "objectives": [
+    {
+      "type": "get_car",
+      "class": "compact",
+      "place": {
+        "road": {
+          "min": 40,
+          "max": 120
+        }
+      },
+      "text": "Get in the training car: {enter_exit} next to it"
+    },
+    {
+      "type": "goto",
+      "place": {
+        "road": {
+          "min": 150,
+          "max": 250
+        }
+      },
+      "radius": 8,
+      "need_car": true,
+      "text": "Hold {accelerate} and steer to reach the cone"
+    },
+    {
+      "type": "drill",
+      "skill": "top_speed",
+      "amount": 15,
+      "text": "Floor it: reach 54 km/h"
+    },
+    {
+      "type": "goto",
+      "place": {
+        "crew_home": "academy"
+      },
+      "radius": 8,
+      "need_car": true,
+      "text": "Drive back to Coach Nina"
+    }
+  ],
+  "fail_if": [
+    "car_destroyed",
+    "busted",
+    "wasted"
+  ],
+  "reward": {
+    "money": 300,
+    "respect": {
+      "academy": 3
+    }
+  }
+}

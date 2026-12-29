@@ -1,0 +1,351 @@
+{
+ "roads": [
+  {
+   "kind": "street",
+   "width": 10.0,
+   "points": [
+    [
+     600.0,
+     -320.0
+    ],
+    [
+     600.0,
+     -200.0
+    ]
+   ],
+   "name": "Calle del Levante"
+  },
+  {
+   "kind": "street",
+   "width": 10.0,
+   "points": [
+    [
+     600.0,
+     -200.0
+    ],
+    [
+     600.0,
+     -128.0
+    ]
+   ],
+   "name": "Calle del Levante"
+  },
+  {
+   "kind": "street",
+   "width": 10.0,
+   "points": [
+    [
+     512.0,
+     -320.0
+    ],
+    [
+     600.0,
+     -320.0
+    ]
+   ],
+   "name": "Calle de la Estaci\u00f3n"
+  },
+  {
+   "kind": "street",
+   "width": 10.0,
+   "points": [
+    [
+     512.0,
+     -200.0
+    ],
+    [
+     600.0,
+     -200.0
+    ]
+   ],
+   "name": "Calle de los Olmos"
+  },
+  {
+   "kind": "highway",
+   "width": 22.0,
+   "points": [
+    [
+     690.0,
+     -384.0
+    ],
+    [
+     690.0,
+     -200.0
+    ]
+   ],
+   "name": "Ronda Este"
+  },
+  {
+   "kind": "highway",
+   "width": 22.0,
+   "points": [
+    [
+     690.0,
+     -200.0
+    ],
+    [
+     690.0,
+     -128.0
+    ]
+   ],
+   "name": "Ronda Este"
+  },
+  {
+   "kind": "street",
+   "width": 10.0,
+   "points": [
+    [
+     600.0,
+     -200.0
+    ],
+    [
+     690.0,
+     -200.0
+    ]
+   ],
+   "name": "Calle de los Olmos"
+  }
+ ],
+ "buildings": [
+  {
+   "kind": "industrial",
+   "height": 9.7,
+   "footprint": [
+    [
+     501.67,
+     -311.0
+    ],
+    [
+     540.33,
+     -311.0
+    ],
+    [
+     540.33,
+     -264.0
+    ],
+    [
+     501.67,
+     -264.0
+    ]
+   ]
+  },
+  {
+   "kind": "industrial",
+   "height": 7.0,
+   "footprint": [
+    [
+     548.33,
+     -311.0
+    ],
+    [
+     591.0,
+     -311.0
+    ],
+    [
+     591.0,
+     -264.0
+    ],
+    [
+     548.33,
+     -264.0
+    ]
+   ]
+  },
+  {
+   "kind": "industrial",
+   "height": 7.3,
+   "footprint": [
+    [
+     501.67,
+     -256.0
+    ],
+    [
+     540.33,
+     -256.0
+    ],
+    [
+     540.33,
+     -209.0
+    ],
+    [
+     501.67,
+     -209.0
+    ]
+   ]
+  },
+  {
+   "kind": "industrial",
+   "height": 9.2,
+   "footprint": [
+    [
+     548.33,
+     -256.0
+    ],
+    [
+     591.0,
+     -256.0
+    ],
+    [
+     591.0,
+     -209.0
+    ],
+    [
+     548.33,
+     -209.0
+    ]
+   ]
+  },
+  {
+   "kind": "industrial",
+   "height": 7.1,
+   "footprint": [
+    [
+     501.67,
+     -191.0
+    ],
+    [
+     540.33,
+     -191.0
+    ],
+    [
+     540.33,
+     -154.0
+    ],
+    [
+     501.67,
+     -154.0
+    ]
+   ]
+  },
+  {
+   "kind": "industrial",
+   "height": 9.0,
+   "footprint": [
+    [
+     548.33,
+     -191.0
+    ],
+    [
+     591.0,
+     -191.0
+    ],
+    [
+     591.0,
+     -154.0
+    ],
+    [
+     548.33,
+     -154.0
+    ]
+   ]
+  }
+ ],
+ "ramps": [],
+ "areas": [],
+ "props": [
+  {
+   "type": "lamp",
+   "position": [
+    594.0,
+    -302.5
+   ],
+   "heading_deg": -90.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    606.0,
+    -267.5
+   ],
+   "heading_deg": 90.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    594.0,
+    -232.5
+   ],
+   "heading_deg": -90.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    594.0,
+    -182.5
+   ],
+   "heading_deg": -90.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    606.0,
+    -147.5
+   ],
+   "heading_deg": 90.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    527.5,
+    -314.0
+   ],
+   "heading_deg": -0.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    562.5,
+    -326.0
+   ],
+   "heading_deg": 180.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    527.5,
+    -194.0
+   ],
+   "heading_deg": -0.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    562.5,
+    -206.0
+   ],
+   "heading_deg": 180.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    617.5,
+    -194.0
+   ],
+   "heading_deg": -0.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    652.5,
+    -206.0
+   ],
+   "heading_deg": 180.0
+  }
+ ],
+ "rails": [
+  {
+   "id": "rail1",
+   "kind": "rail",
+   "points": [
+    [
+     512.0,
+     -370.0
+    ],
+    [
+     768.0,
+     -370.0
+    ]
+   ]
+  }
+ ]
+}

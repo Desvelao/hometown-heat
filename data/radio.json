@@ -1,0 +1,5 @@
+[
+  {"id": "pow", "name": "RADIO POW!", "bpm": 132, "root": 45, "scale": "minor", "seed": 11, "wave": "square"},
+  {"id": "neon", "name": "NEON FM", "bpm": 100, "root": 41, "scale": "dorian", "seed": 23, "wave": "saw"},
+  {"id": "dock", "name": "DOCK 88", "bpm": 88, "root": 43, "scale": "major", "seed": 37, "wave": "triangle"}
+]

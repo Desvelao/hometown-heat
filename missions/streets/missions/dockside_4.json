@@ -1,0 +1,50 @@
+{
+  "id": "dockside_4",
+  "crew": "dockside",
+  "title": "Hold the Line",
+  "giver": "boss",
+  "requires": {
+    "done": [
+      "dockside_3"
+    ]
+  },
+  "objectives": [
+    {
+      "type": "defend",
+      "class": "van",
+      "place": {
+        "type": [
+          "market"
+        ],
+        "fallback": [
+          "shop",
+          "road"
+        ],
+        "pick": "far"
+      },
+      "seconds": 60,
+      "waves": 3,
+      "per_wave": 3,
+      "text": "Rosa's crew wants the market back. Keep the van in one piece"
+    },
+    {
+      "type": "goto",
+      "place": {
+        "crew_home": "dockside"
+      },
+      "radius": 8,
+      "text": "Report to Big Tano"
+    }
+  ],
+  "fail_if": [
+    "busted",
+    "wasted"
+  ],
+  "reward": {
+    "money": 3000,
+    "respect": {
+      "dockside": 15,
+      "velvet": -10
+    }
+  }
+}

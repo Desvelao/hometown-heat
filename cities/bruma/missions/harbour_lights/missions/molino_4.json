@@ -1,0 +1,44 @@
+{
+  "id": "molino_4",
+  "crew": "molino",
+  "title": "Market Day",
+  "giver": "boss",
+  "requires": {
+    "done": [
+      "molino_3"
+    ]
+  },
+  "objectives": [
+    {
+      "type": "escort",
+      "class": "truck",
+      "place": {
+        "crew_home": "molino"
+      },
+      "to": {
+        "anchor": "market"
+      },
+      "waves": 1,
+      "per_wave": 2,
+      "text": "See Teo's harvest truck safely to the market"
+    },
+    {
+      "type": "goto",
+      "place": {
+        "crew_home": "molino"
+      },
+      "radius": 9,
+      "text": "Go back to the farm to be paid"
+    }
+  ],
+  "fail_if": [
+    "wasted",
+    "busted"
+  ],
+  "reward": {
+    "money": 2200,
+    "respect": {
+      "molino": 10
+    }
+  }
+}

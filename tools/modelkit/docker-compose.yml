@@ -1,0 +1,17 @@
+name: city-missions-modelkit
+
+services:
+  blender:
+    build: .
+    image: city-missions-modelkit
+    user: "${HOST_UID:-1000}:${HOST_GID:-1000}"
+    network_mode: none
+    working_dir: /kit
+    environment:
+      - HOME=/tmp
+      - PYTHONDONTWRITEBYTECODE=1
+      - PROJECT_DIR=/project
+      - REVIEW_DIR=build/models
+    volumes:
+      - .:/kit
+      - ../..:/project

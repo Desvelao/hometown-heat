@@ -1,0 +1,37 @@
+{
+  "id": "toy_6",
+  "crew": "hobby",
+  "title": "Hot Zone",
+  "giver": "boss",
+  "requires": {
+    "done": [
+      "toy_5"
+    ]
+  },
+  "objectives": [
+    {
+      "type": "rc_bomb",
+      "targets": "thugs",
+      "count": 3,
+      "radius": 6,
+      "place": {
+        "road": {
+          "min": 40,
+          "max": 65
+        }
+      },
+      "time": 120,
+      "text": "Drive the RC car into the guards, then {horn}"
+    }
+  ],
+  "fail_if": [
+    "busted",
+    "wasted"
+  ],
+  "reward": {
+    "money": 1200,
+    "respect": {
+      "hobby": 5
+    }
+  }
+}

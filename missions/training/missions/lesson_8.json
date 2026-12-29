@@ -1,0 +1,48 @@
+{
+  "id": "lesson_8",
+  "crew": "academy",
+  "title": "Tailing and Shaking",
+  "giver": "boss",
+  "requires": {
+    "done": [
+      "lesson_7"
+    ],
+    "respect": {
+      "academy": 9
+    }
+  },
+  "objectives": [
+    {
+      "type": "tail",
+      "class": "sedan",
+      "place": {
+        "road": {
+          "min": 60,
+          "max": 120
+        }
+      },
+      "seconds": 30,
+      "min": 15,
+      "max": 70,
+      "text": "Follow the sedan without being noticed"
+    },
+    {
+      "type": "shake",
+      "class": "sedan",
+      "distance": 90,
+      "seconds": 8,
+      "text": "Now someone follows you: lose them"
+    }
+  ],
+  "fail_if": [
+    "car_destroyed",
+    "busted",
+    "wasted"
+  ],
+  "reward": {
+    "money": 700,
+    "respect": {
+      "academy": 3
+    }
+  }
+}

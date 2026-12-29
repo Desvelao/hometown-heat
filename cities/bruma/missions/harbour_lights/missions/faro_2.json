@@ -1,0 +1,52 @@
+{
+  "id": "faro_2",
+  "crew": "faro",
+  "title": "Dry Stock",
+  "giver": "boss",
+  "requires": {
+    "done": [
+      "faro_1"
+    ]
+  },
+  "objectives": [
+    {
+      "type": "get_car",
+      "class": "van",
+      "place": {
+        "road": {
+          "min": 60,
+          "max": 180
+        }
+      },
+      "text": "Take the delivery van"
+    },
+    {
+      "type": "multi_drop",
+      "place": {
+        "type": [
+          "shop",
+          "market",
+          "bar"
+        ],
+        "fallback": [
+          "road"
+        ],
+        "pick": "random"
+      },
+      "count": 3,
+      "min_condition": 0.6,
+      "time": 240,
+      "text": "Drop a crate at three places around town"
+    }
+  ],
+  "fail_if": [
+    "wasted",
+    "busted"
+  ],
+  "reward": {
+    "money": 900,
+    "respect": {
+      "faro": 10
+    }
+  }
+}

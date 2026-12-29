@@ -1,0 +1,47 @@
+{
+  "name": "COMIC 3D",
+  "people": "people.glb",
+  "pet": "pet.glb",
+  "characters": {
+    "default": "people.glb",
+    "skater": "skater.glb",
+    "spark": "spark.glb",
+    "punk": "punk.glb",
+    "drifter": "drifter.glb",
+    "boss": "boss.glb"
+  },
+  "vehicles": {
+    "rc": "rc.glb",
+    "compact": "compact.glb",
+    "sedan": "sedan.glb",
+    "sports": "sports.glb",
+    "van": "van.glb",
+    "taxi": "taxi.glb",
+    "police": "police.glb",
+    "swat": "swat.glb",
+    "bus": "bus.glb",
+    "ambulance": "ambulance.glb",
+    "firetruck": "firetruck.glb",
+    "truck": "truck.glb",
+    "tow": "tow.glb",
+    "scooter": "scooter.glb",
+    "motorbike": "motorbike.glb"
+  },
+  "accents": {
+    "rc": "#2f343f",
+    "compact": "#f4f4f4",
+    "sedan": "#f4f4f4",
+    "sports": "#f4f4f4",
+    "van": "#9aa0a8",
+    "taxi": "#f4f4f4",
+    "police": "#1d2a4a",
+    "swat": "#6c7480",
+    "bus": "#e8e8e8",
+    "ambulance": "#e0223a",
+    "firetruck": "#f4f4f4",
+    "truck": "#e9edf2",
+    "tow": "#ffd400",
+    "scooter": "#f4f4f4",
+    "motorbike": "#f4f4f4"
+  }
+}

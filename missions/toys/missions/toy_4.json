@@ -1,0 +1,36 @@
+{
+  "id": "toy_4",
+  "crew": "hobby",
+  "title": "Eye in the Sky",
+  "giver": "boss",
+  "requires": {
+    "done": [
+      "toy_3"
+    ]
+  },
+  "objectives": [
+    {
+      "type": "drone_recon",
+      "count": 3,
+      "seconds": 3,
+      "place": {
+        "road": {
+          "min": 40,
+          "max": 100
+        }
+      },
+      "time": 150,
+      "text": "Fly over each mark, 5 m up or more, and hold it. {handbrake} climbs, {horn} descends"
+    }
+  ],
+  "fail_if": [
+    "busted",
+    "wasted"
+  ],
+  "reward": {
+    "money": 700,
+    "respect": {
+      "hobby": 5
+    }
+  }
+}

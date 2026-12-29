@@ -1,0 +1,19 @@
+{
+  "id": "tour",
+  "title": "Testtown Tour",
+  "kind": "city:testtown",
+  "primary": false,
+  "description": "A map-specific pack: it uses Testtown's own places by id, so it only plays here.",
+  "crews": [],
+  "side_jobs": [
+    {"id": "tour_sights", "title": "Sightseeing", "giver": "phone", "repeat": true,
+     "objectives": [
+       {"type": "all_of", "time": 180, "text": "See the sights", "objectives": [
+       {"type": "goto", "place": {"anchor": "station"}, "radius": 8, "text": "See the Central Precinct"},
+       {"type": "goto", "place": {"anchor": "clinic"}, "radius": 8, "text": "See the General Hospital"},
+       {"type": "goto", "place": {"anchor": "fuel1"}, "radius": 8, "text": "Fill up at the fuel station"}
+     ]}
+     ],
+     "reward": {"money": 300}}
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "id": "testtown",
+  "name": "Testtown",
+  "attribution": "Hand-made test map (no map data)",
+  "bounds": {
+    "min": [
+      -250.0,
+      -250.0
+    ],
+    "max": [
+      250.0,
+      250.0
+    ]
+  },
+  "chunk_size": 512,
+  "spawn": {
+    "position": [
+      0.0,
+      1.0,
+      40.0
+    ],
+    "heading_deg": 0.0
+  },
+  "anchors": [
+    {
+      "id": "station",
+      "type": "police",
+      "name": "Central Precinct",
+      "position": [
+        150.0,
+        -60.0
+      ]
+    },
+    {
+      "id": "clinic",
+      "type": "hospital",
+      "name": "General Hospital",
+      "position": [
+        -150.0,
+        -60.0
+      ]
+    },
+    {
+      "id": "fuel1",
+      "type": "fuel",
+      "name": "Fuel",
+      "position": [
+        60.0,
+        60.0
+      ]
+    },
+    {
+      "id": "respray1",
+      "type": "respray",
+      "name": "Respray",
+      "position": [
+        -60.0,
+        160.0
+      ]
+    },
+    {
+      "id": "phone1",
+      "type": "payphone",
+      "name": "Payphone",
+      "position": [
+        8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "home1",
+      "type": "safehouse",
+      "name": "Home",
+      "position": [
+        -15.0,
+        40.0
+      ]
+    },
+    {
+      "id": "home2",
+      "type": "safehouse",
+      "name": "Penthouse",
+      "position": [
+        100.0,
+        160.0
+      ],
+      "price": 3000,
+      "slots": 2
+    },
+    {
+      "id": "dealer1",
+      "type": "dealer",
+      "name": "Car dealer",
+      "position": [
+        -100.0,
+        60.0
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "id": "0_0",
+      "file": "chunks/0_0.json",
+      "bounds": {
+        "min": [
+          -256.0,
+          -256.0
+        ],
+        "max": [
+          256.0,
+          256.0
+        ]
+      },
+      "density": 0.44,
+      "industrial": 0.22
+    }
+  ],
+  "format": 1,
+  "graph": "graph.json"
+}

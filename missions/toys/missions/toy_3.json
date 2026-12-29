@@ -1,0 +1,36 @@
+{
+  "id": "toy_3",
+  "crew": "hobby",
+  "title": "Remote Demolition",
+  "giver": "boss",
+  "requires": {
+    "done": [
+      "toy_2"
+    ]
+  },
+  "objectives": [
+    {
+      "type": "rc_bomb",
+      "targets": "car",
+      "radius": 6,
+      "place": {
+        "road": {
+          "min": 35,
+          "max": 60
+        }
+      },
+      "time": 120,
+      "text": "Drive the RC car under the marked car, then {horn} to blow it up"
+    }
+  ],
+  "fail_if": [
+    "busted",
+    "wasted"
+  ],
+  "reward": {
+    "money": 600,
+    "respect": {
+      "hobby": 5
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "lesson_9",
+  "crew": "academy",
+  "title": "Heat",
+  "giver": "boss",
+  "requires": {
+    "done": [
+      "lesson_8"
+    ],
+    "respect": {
+      "academy": 12
+    }
+  },
+  "objectives": [
+    {
+      "type": "survive",
+      "stars": 1,
+      "seconds": 25,
+      "text": "Stay free until the clock runs out"
+    },
+    {
+      "type": "escape",
+      "stars": 1,
+      "text": "Leave the police search circle and stay out of sight"
+    }
+  ],
+  "fail_if": [
+    "car_destroyed",
+    "busted",
+    "wasted"
+  ],
+  "reward": {
+    "money": 1000,
+    "respect": {
+      "academy": 3
+    },
+    "vehicle": "sports"
+  },
+  "bonus": {
+    "money": 300,
+    "min_condition": 0.7
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "toy_5",
+  "crew": "hobby",
+  "title": "Watched Rooftops",
+  "giver": "boss",
+  "requires": {
+    "done": [
+      "toy_4"
+    ]
+  },
+  "objectives": [
+    {
+      "type": "drone_recon",
+      "count": 2,
+      "seconds": 4,
+      "guards": true,
+      "place": {
+        "road": {
+          "min": 50,
+          "max": 110
+        }
+      },
+      "time": 150,
+      "text": "Scout both spots, but stay high: the watchers shoot low drones"
+    }
+  ],
+  "fail_if": [
+    "busted",
+    "wasted"
+  ],
+  "reward": {
+    "money": 900,
+    "respect": {
+      "hobby": 5
+    }
+  }
+}

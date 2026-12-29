@@ -1,0 +1,198 @@
+{
+  "id": "neon_boss",
+  "speaker": {
+    "name": "Vex",
+    "portrait": {
+      "initials": "VX",
+      "color": "#8f5cff"
+    }
+  },
+  "nodes": {
+    "start": {
+      "lines": [
+        {
+          "text": "Neon Saints. We own the night and the fast lane.",
+          "mood": "smug"
+        },
+        {
+          "text": "Can you drive, or do you just sit in cars?",
+          "mood": "neutral"
+        }
+      ],
+      "choices": [
+        {
+          "text": "Got work for me?",
+          "if": {
+            "not_done": [
+              "neon_1"
+            ],
+            "done": [
+              "wrong_number"
+            ]
+          },
+          "next": "job1"
+        },
+        {
+          "text": "Anything else?",
+          "if": {
+            "not_done": [
+              "neon_2"
+            ],
+            "done": [
+              "neon_1"
+            ]
+          },
+          "next": "job2"
+        },
+        {
+          "text": "Got anything bigger?",
+          "if": {
+            "not_done": [
+              "neon_3"
+            ],
+            "done": [
+              "neon_2"
+            ]
+          },
+          "next": "job3"
+        },
+        {
+          "text": "One last thing?",
+          "if": {
+            "not_done": [
+              "neon_4"
+            ],
+            "done": [
+              "neon_3"
+            ]
+          },
+          "next": "job4"
+        },
+        {
+          "text": "Just passing by.",
+          "do": [
+            {
+              "end": true
+            }
+          ]
+        }
+      ]
+    },
+    "job1": {
+      "lines": [
+        {
+          "text": "Run my route through the checkpoints. Beat my time and we'll talk.",
+          "mood": "serious"
+        }
+      ],
+      "choices": [
+        {
+          "text": "I'm in.",
+          "do": [
+            {
+              "start_mission": "neon_1"
+            },
+            {
+              "end": true
+            }
+          ]
+        },
+        {
+          "text": "Not now.",
+          "do": [
+            {
+              "end": true
+            }
+          ]
+        }
+      ]
+    },
+    "job2": {
+      "lines": [
+        {
+          "text": "A Dockside courier thinks these are his streets. Turn his car into scrap.",
+          "mood": "angry"
+        }
+      ],
+      "choices": [
+        {
+          "text": "I'm in.",
+          "do": [
+            {
+              "start_mission": "neon_2"
+            },
+            {
+              "end": true
+            }
+          ]
+        },
+        {
+          "text": "Not now.",
+          "do": [
+            {
+              "end": true
+            }
+          ]
+        }
+      ]
+    },
+    "job3": {
+      "lines": [
+        {
+          "text": "Let's see you dance with the cops. Three stars, then come home free.",
+          "mood": "smug"
+        }
+      ],
+      "choices": [
+        {
+          "text": "I'm in.",
+          "do": [
+            {
+              "start_mission": "neon_3"
+            },
+            {
+              "end": true
+            }
+          ]
+        },
+        {
+          "text": "Not now.",
+          "do": [
+            {
+              "end": true
+            }
+          ]
+        }
+      ]
+    },
+    "job4": {
+      "lines": [
+        {
+          "text": "The big race. Win it, then deal with the sore loser.",
+          "mood": "angry"
+        }
+      ],
+      "choices": [
+        {
+          "text": "I'm in.",
+          "do": [
+            {
+              "start_mission": "neon_4"
+            },
+            {
+              "end": true
+            }
+          ]
+        },
+        {
+          "text": "Not now.",
+          "do": [
+            {
+              "end": true
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

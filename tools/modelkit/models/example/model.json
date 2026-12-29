@@ -1,0 +1,19 @@
+{
+  "forward": "-Z",
+  "slots": [
+    {"name": "body", "preview": "#34a0a4"},
+    {"name": "eye", "preview": "#1a1a1a"}
+  ],
+  "budgets": {
+    "max_triangles": 500,
+    "max_bones": 4,
+    "max_surfaces": 1,
+    "height": [0.7, 0.9],
+    "floor_tolerance": 0.02,
+    "animations": ["idle", "hop"]
+  },
+  "review": {
+    "frames": 4,
+    "target_camera": {"pitch_deg": 30, "distance": 8, "fov_deg": 50, "resolution": [1280, 720], "crop": 96, "zoom": 3}
+  }
+}

@@ -1,0 +1,154 @@
+{
+ "roads": [
+  {
+   "kind": "street",
+   "width": 10.0,
+   "points": [
+    [
+     -480.0,
+     384.0
+    ],
+    [
+     -480.0,
+     390.0
+    ]
+   ],
+   "name": "Calle de la Era"
+  },
+  {
+   "kind": "street",
+   "width": 10.0,
+   "points": [
+    [
+     -360.0,
+     384.0
+    ],
+    [
+     -360.0,
+     390.0
+    ]
+   ],
+   "name": "Calle Cordeleros"
+  },
+  {
+   "kind": "avenue",
+   "width": 14.0,
+   "points": [
+    [
+     -512.0,
+     390.0
+    ],
+    [
+     -480.0,
+     390.0
+    ]
+   ],
+   "name": "Paseo Mar\u00edtimo"
+  },
+  {
+   "kind": "avenue",
+   "width": 14.0,
+   "points": [
+    [
+     -480.0,
+     390.0
+    ],
+    [
+     -360.0,
+     390.0
+    ]
+   ],
+   "name": "Paseo Mar\u00edtimo"
+  },
+  {
+   "kind": "avenue",
+   "width": 14.0,
+   "points": [
+    [
+     -360.0,
+     390.0
+    ],
+    [
+     -256.0,
+     390.0
+    ]
+   ],
+   "name": "Paseo Mar\u00edtimo"
+  },
+  {
+   "kind": "path",
+   "width": 12.0,
+   "points": [
+    [
+     -420.0,
+     390.0
+    ],
+    [
+     -420.0,
+     540.0
+    ]
+   ],
+   "name": "Muelle 1"
+  }
+ ],
+ "buildings": [],
+ "ramps": [],
+ "areas": [
+  {
+   "kind": "water",
+   "polygon": [
+    [
+     -256.0,
+     640.0
+    ],
+    [
+     -256.0,
+     430.0
+    ],
+    [
+     -512.0,
+     430.0
+    ],
+    [
+     -512.0,
+     640.0
+    ]
+   ]
+  }
+ ],
+ "props": [
+  {
+   "type": "lamp",
+   "position": [
+    -462.5,
+    398.0
+   ],
+   "heading_deg": -0.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    -392.5,
+    398.0
+   ],
+   "heading_deg": -0.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    -342.5,
+    398.0
+   ],
+   "heading_deg": -0.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    -272.5,
+    398.0
+   ],
+   "heading_deg": -0.0
+  }
+ ],
+ "rails": []
+}

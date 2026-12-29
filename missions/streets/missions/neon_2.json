@@ -1,0 +1,9 @@
+{
+  "id": "neon_2", "crew": "neon", "title": "Scrap Metal", "giver": "boss",
+  "requires": {"done": ["neon_1"]},
+  "objectives": [
+    {"type": "wreck", "class": "sedan", "place": {"road": {"min": 100, "max": 220}}, "text": "Wreck the Dockside courier's car"}
+  ],
+  "fail_if": ["busted", "wasted"],
+  "reward": {"money": 1200, "respect": {"neon": 10, "dockside": -5}}
+}

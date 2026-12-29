@@ -1,0 +1,36 @@
+name: CI
+
+# Same Docker images and make targets as on a developer machine: checks, tests, a debug APK and PC builds (Linux also as .tar.gz, .deb and .rpm),
+# and the documentation site (broken links fail).
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+
+      - name: Build images
+        run: make image
+
+      - name: Check, test and build
+        # STAMP is a date (the version code is cut from it); the commit is in the artifact's name.
+        run: make ci STAMP=$(date -u +%Y%m%d%H%M)
+
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: ${{ github.event.repository.name }}-${{ github.sha }}
+          path: dist/*
+          if-no-files-found: error

@@ -1,0 +1,9 @@
+{
+  "id": "neon_1", "crew": "neon", "title": "Midnight Run", "giver": "boss",
+  "requires": {"done": ["wrong_number"]},
+  "objectives": [
+    {"type": "rivals", "checkpoints": 6, "spacing": 120, "rivals": 1, "need_car": true, "hour": 0, "text": "Beat Vex's time through the checkpoints"}
+  ],
+  "fail_if": ["car_destroyed", "busted", "wasted"],
+  "reward": {"money": 1000, "respect": {"neon": 10}}
+}

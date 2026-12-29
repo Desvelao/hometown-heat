@@ -1,0 +1,36 @@
+{
+  "id": "lesson_4",
+  "crew": "academy",
+  "title": "Corners",
+  "giver": "boss",
+  "requires": {
+    "done": [
+      "lesson_3"
+    ]
+  },
+  "objectives": [
+    {
+      "type": "race",
+      "checkpoints": 5,
+      "spacing": 45,
+      "time": "auto",
+      "need_car": true,
+      "text": "Ease off before the bends: take every checkpoint"
+    }
+  ],
+  "fail_if": [
+    "car_destroyed",
+    "busted",
+    "wasted"
+  ],
+  "reward": {
+    "money": 400,
+    "respect": {
+      "academy": 3
+    }
+  },
+  "bonus": {
+    "money": 150,
+    "min_condition": 0.95
+  }
+}

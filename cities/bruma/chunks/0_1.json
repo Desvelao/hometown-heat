@@ -1,0 +1,411 @@
+{
+ "roads": [
+  {
+   "kind": "street",
+   "width": 10.0,
+   "points": [
+    [
+     -600.0,
+     -320.0
+    ],
+    [
+     -600.0,
+     -200.0
+    ]
+   ],
+   "name": "Calle del Poniente"
+  },
+  {
+   "kind": "street",
+   "width": 10.0,
+   "points": [
+    [
+     -600.0,
+     -200.0
+    ],
+    [
+     -600.0,
+     -128.0
+    ]
+   ],
+   "name": "Calle del Poniente"
+  },
+  {
+   "kind": "street",
+   "width": 10.0,
+   "points": [
+    [
+     -600.0,
+     -320.0
+    ],
+    [
+     -512.0,
+     -320.0
+    ]
+   ],
+   "name": "Calle de la Estaci\u00f3n"
+  },
+  {
+   "kind": "street",
+   "width": 10.0,
+   "points": [
+    [
+     -600.0,
+     -200.0
+    ],
+    [
+     -512.0,
+     -200.0
+    ]
+   ],
+   "name": "Calle de los Olmos"
+  },
+  {
+   "kind": "highway",
+   "width": 22.0,
+   "points": [
+    [
+     -690.0,
+     -384.0
+    ],
+    [
+     -690.0,
+     -200.0
+    ]
+   ],
+   "name": "Ronda Oeste"
+  },
+  {
+   "kind": "highway",
+   "width": 22.0,
+   "points": [
+    [
+     -690.0,
+     -200.0
+    ],
+    [
+     -690.0,
+     -128.0
+    ]
+   ],
+   "name": "Ronda Oeste"
+  },
+  {
+   "kind": "street",
+   "width": 10.0,
+   "points": [
+    [
+     -690.0,
+     -200.0
+    ],
+    [
+     -600.0,
+     -200.0
+    ]
+   ],
+   "name": "Calle de los Olmos"
+  }
+ ],
+ "buildings": [
+  {
+   "kind": "commercial",
+   "height": 12.1,
+   "footprint": [
+    [
+     -591.0,
+     -311.0
+    ],
+    [
+     -567.5,
+     -311.0
+    ],
+    [
+     -567.5,
+     -262.0
+    ],
+    [
+     -591.0,
+     -262.0
+    ]
+   ]
+  },
+  {
+   "kind": "commercial",
+   "height": 13.7,
+   "footprint": [
+    [
+     -563.5,
+     -311.0
+    ],
+    [
+     -542.0,
+     -311.0
+    ],
+    [
+     -542.0,
+     -262.0
+    ],
+    [
+     -563.5,
+     -262.0
+    ]
+   ]
+  },
+  {
+   "kind": "commercial",
+   "height": 16.7,
+   "footprint": [
+    [
+     -591.0,
+     -258.0
+    ],
+    [
+     -567.5,
+     -258.0
+    ],
+    [
+     -567.5,
+     -209.0
+    ],
+    [
+     -591.0,
+     -209.0
+    ]
+   ]
+  },
+  {
+   "kind": "residential",
+   "height": 13.6,
+   "footprint": [
+    [
+     -563.5,
+     -258.0
+    ],
+    [
+     -542.0,
+     -258.0
+    ],
+    [
+     -542.0,
+     -209.0
+    ],
+    [
+     -563.5,
+     -209.0
+    ]
+   ]
+  },
+  {
+   "kind": "residential",
+   "height": 15.0,
+   "footprint": [
+    [
+     -591.0,
+     -191.0
+    ],
+    [
+     -567.5,
+     -191.0
+    ],
+    [
+     -567.5,
+     -152.0
+    ],
+    [
+     -591.0,
+     -152.0
+    ]
+   ]
+  },
+  {
+   "kind": "residential",
+   "height": 12.7,
+   "footprint": [
+    [
+     -563.5,
+     -191.0
+    ],
+    [
+     -542.0,
+     -191.0
+    ],
+    [
+     -542.0,
+     -152.0
+    ],
+    [
+     -563.5,
+     -152.0
+    ]
+   ]
+  },
+  {
+   "kind": "residential",
+   "height": 12.1,
+   "footprint": [
+    [
+     -538.0,
+     -191.0
+    ],
+    [
+     -516.5,
+     -191.0
+    ],
+    [
+     -516.5,
+     -152.0
+    ],
+    [
+     -538.0,
+     -152.0
+    ]
+   ]
+  },
+  {
+   "kind": "residential",
+   "height": 8.3,
+   "footprint": [
+    [
+     -591.0,
+     -148.0
+    ],
+    [
+     -567.5,
+     -148.0
+    ],
+    [
+     -567.5,
+     -109.0
+    ],
+    [
+     -591.0,
+     -109.0
+    ]
+   ]
+  }
+ ],
+ "ramps": [],
+ "areas": [],
+ "props": [
+  {
+   "type": "lamp",
+   "position": [
+    -606.0,
+    -302.5
+   ],
+   "heading_deg": -90.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    -594.0,
+    -267.5
+   ],
+   "heading_deg": 90.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    -606.0,
+    -232.5
+   ],
+   "heading_deg": -90.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    -606.0,
+    -182.5
+   ],
+   "heading_deg": -90.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    -594.0,
+    -147.5
+   ],
+   "heading_deg": 90.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    -582.5,
+    -314.0
+   ],
+   "heading_deg": -0.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    -547.5,
+    -326.0
+   ],
+   "heading_deg": 180.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    -512.5,
+    -314.0
+   ],
+   "heading_deg": -0.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    -582.5,
+    -194.0
+   ],
+   "heading_deg": -0.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    -547.5,
+    -206.0
+   ],
+   "heading_deg": 180.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    -512.5,
+    -194.0
+   ],
+   "heading_deg": -0.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    -672.5,
+    -194.0
+   ],
+   "heading_deg": -0.0
+  },
+  {
+   "type": "lamp",
+   "position": [
+    -637.5,
+    -206.0
+   ],
+   "heading_deg": 180.0
+  }
+ ],
+ "rails": [
+  {
+   "id": "rail1",
+   "kind": "rail",
+   "points": [
+    [
+     -768.0,
+     -370.0
+    ],
+    [
+     -512.0,
+     -370.0
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "lesson_5",
+  "crew": "academy",
+  "title": "Radio and Horn",
+  "giver": "boss",
+  "requires": {
+    "done": [
+      "lesson_4"
+    ]
+  },
+  "objectives": [
+    {
+      "type": "drill",
+      "skill": "horn",
+      "amount": 2,
+      "text": "Sound the horn twice: {horn}"
+    },
+    {
+      "type": "drill",
+      "skill": "radio",
+      "amount": 2,
+      "text": "Change the radio station twice: {radio}"
+    },
+    {
+      "type": "goto",
+      "place": {
+        "road": {
+          "min": 100,
+          "max": 200
+        }
+      },
+      "radius": 8,
+      "need_car": true,
+      "text": "Open the phone with {phone} and follow the map route"
+    }
+  ],
+  "fail_if": [
+    "car_destroyed",
+    "busted",
+    "wasted"
+  ],
+  "reward": {
+    "money": 350,
+    "respect": {
+      "academy": 3
+    }
+  }
+}

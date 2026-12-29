@@ -1,0 +1,57 @@
+{
+  "id": "dockside_3",
+  "crew": "dockside",
+  "title": "Hot Cargo",
+  "giver": "boss",
+  "requires": {
+    "done": [
+      "dockside_2"
+    ]
+  },
+  "objectives": [
+    {
+      "type": "get_car",
+      "class": "van",
+      "place": {
+        "road": {
+          "min": 120,
+          "max": 250
+        }
+      },
+      "text": "Get in the van. Gently."
+    },
+    {
+      "type": "deliver",
+      "place": {
+        "type": [
+          "harbour"
+        ],
+        "fallback": [
+          "market",
+          "shop",
+          "road"
+        ],
+        "pick": "far"
+      },
+      "min_condition": 0.85,
+      "explosive": true,
+      "time": "auto",
+      "text": "Explosive cargo: one bad bump and it blows"
+    }
+  ],
+  "fail_if": [
+    "car_destroyed",
+    "busted",
+    "wasted"
+  ],
+  "reward": {
+    "money": 2000,
+    "respect": {
+      "dockside": 10
+    }
+  },
+  "bonus": {
+    "money": 400,
+    "min_condition": 0.97
+  }
+}
